@@ -1,8 +1,10 @@
+import Container from "@mui/material/Container";
+import Stack from "@mui/material/Stack";
+import Typography from "@mui/material/Typography";
 import { getTranslations } from "next-intl/server";
 
+import { LinkButton } from "@/components/link-button";
 import { SiteHeader } from "@/components/site-header";
-import { buttonVariants } from "@/components/ui/button";
-import { Link } from "@/i18n/navigation";
 
 export default async function NotFoundPage() {
   const t = await getTranslations("NotFound");
@@ -11,18 +13,42 @@ export default async function NotFoundPage() {
     <>
       <SiteHeader />
 
-      <main className="flex flex-1 flex-col items-center justify-center gap-4 px-4 py-24 text-center">
-        <p className="text-sm font-medium tracking-widest text-muted-foreground">
-          404
-        </p>
-        <h1 className="text-2xl font-semibold tracking-tight">{t("title")}</h1>
-        <p className="max-w-sm text-sm leading-6 text-muted-foreground">
-          {t("body")}
-        </p>
-        <Link href="/" className={buttonVariants({ size: "lg" })}>
-          {t("cta")}
-        </Link>
-      </main>
+      <Container maxWidth="sm" sx={{ flexGrow: 1 }}>
+        <Stack
+          component="main"
+          spacing={2}
+          sx={{
+            alignItems: "center",
+            justifyContent: "center",
+            minHeight: "100%",
+            py: 12,
+            textAlign: "center",
+          }}
+        >
+          <Typography variant="overline" color="text.secondary">
+            404
+          </Typography>
+          <Typography variant="h5" component="h1" sx={{ fontWeight: 600 }}>
+            {t("title")}
+          </Typography>
+          <Typography
+            variant="body2"
+            color="text.secondary"
+            sx={{ maxWidth: 360, lineHeight: 1.75 }}
+          >
+            {t("body")}
+          </Typography>
+          <LinkButton
+            href="/"
+            variant="contained"
+            size="large"
+            disableElevation
+            sx={{ mt: 1 }}
+          >
+            {t("cta")}
+          </LinkButton>
+        </Stack>
+      </Container>
     </>
   );
 }

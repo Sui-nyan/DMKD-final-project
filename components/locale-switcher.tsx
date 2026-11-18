@@ -1,10 +1,11 @@
 "use client";
 
+import ToggleButton from "@mui/material/ToggleButton";
+import ToggleButtonGroup from "@mui/material/ToggleButtonGroup";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Link, usePathname } from "@/i18n/navigation";
 import { routing, type AppLocale } from "@/i18n/routing";
-import { cn } from "@/lib/utils";
 
 const labels: Record<AppLocale, string> = {
   en: "EN",
@@ -17,30 +18,56 @@ export function LocaleSwitcher() {
   const pathname = usePathname();
 
   return (
-    <nav
+    <ToggleButtonGroup
+      exclusive
+      size="small"
+      value={activeLocale}
       aria-label={t("language")}
-      className="flex items-center gap-1 rounded-full border border-border/70 bg-muted/40 p-1"
+      sx={{
+        gap: 0.25,
+        p: 0.5,
+        borderRadius: 999,
+        bgcolor: "action.hover",
+        "& .MuiToggleButton-root": {
+          border: 0,
+          borderRadius: "999px !important",
+          px: 1.25,
+          py: 0.25,
+          color: "text.secondary",
+          typography: "caption",
+          fontWeight: 500,
+          lineHeight: 1.6,
+          "&:hover": {
+            bgcolor: "action.selected",
+            color: "text.primary",
+          },
+          "&.Mui-selected": {
+            bgcolor: "background.paper",
+            color: "text.primary",
+            boxShadow: 1,
+            "&:hover": {
+              bgcolor: "background.paper",
+            },
+          },
+        },
+      }}
     >
       {routing.locales.map((locale) => {
         const isActive = locale === activeLocale;
 
         return (
-          <Link
+          <ToggleButton
             key={locale}
+            value={locale}
+            component={Link}
             href={pathname}
             locale={locale}
             aria-current={isActive ? "true" : undefined}
-            className={cn(
-              "rounded-full px-2.5 py-1 text-xs font-medium transition-colors",
-              isActive
-                ? "bg-background text-foreground shadow-sm"
-                : "text-muted-foreground hover:text-foreground",
-            )}
           >
             {labels[locale]}
-          </Link>
+          </ToggleButton>
         );
       })}
-    </nav>
+    </ToggleButtonGroup>
   );
 }

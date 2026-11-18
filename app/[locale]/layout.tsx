@@ -1,9 +1,11 @@
+import { AppRouterCacheProvider } from "@mui/material-nextjs/v16-appRouter";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 
+import { AppThemeProvider } from "@/components/app-theme-provider";
 import { routing, resolveLocale } from "@/i18n/routing";
 
 import "../globals.css";
@@ -59,8 +61,12 @@ export default async function LocaleLayout({
       lang={htmlLang[locale] ?? locale}
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="flex min-h-dvh flex-col bg-background text-foreground">
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+      <body className="flex min-h-dvh flex-col">
+        <AppRouterCacheProvider>
+          <AppThemeProvider>
+            <NextIntlClientProvider>{children}</NextIntlClientProvider>
+          </AppThemeProvider>
+        </AppRouterCacheProvider>
       </body>
     </html>
   );
