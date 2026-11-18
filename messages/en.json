@@ -1,0 +1,59 @@
+{
+  "Metadata": {
+    "title": "HomeMatch — Find the home that fits your life",
+    "description": "Talk to a real-estate assistant that turns your needs into a shortlist of Taipei homes, each ready to explore in a 360° tour."
+  },
+  "Common": {
+    "brand": "HomeMatch",
+    "brandTagline": "AI home-matching assistant",
+    "language": "Language",
+    "english": "English",
+    "traditionalChinese": "繁體中文",
+    "comingSoon": "Coming soon",
+    "milestone": "Milestone"
+  },
+  "Home": {
+    "badge": "AI-guided home search",
+    "title": "Tell us how you want to live. We'll find the address.",
+    "subtitle": "A short conversation about budget, commute and must-haves becomes a ranked shortlist — and every match opens in an immersive 360° tour.",
+    "primaryCta": "Start the conversation",
+    "primaryCtaNote": "Chat goes live in milestone 3",
+    "preview": {
+      "assistantName": "Home assistant",
+      "status": "Online",
+      "greeting": "Hi! Are you looking to buy or rent in Taipei?",
+      "followUp": "What budget range are you working with?",
+      "sampleAnswer": "Buying — around NT$25M, near an MRT station.",
+      "inputPlaceholder": "Type your answer…",
+      "noteTitle": "Scaffold preview",
+      "noteBody": "This is the interface shell. The live conversation is wired up in milestone 3."
+    },
+    "steps": {
+      "title": "How it works",
+      "talk": {
+        "title": "1 · Talk",
+        "body": "The assistant asks a few focused questions — no forty-field form."
+      },
+      "match": {
+        "title": "2 · Match",
+        "body": "Your criteria filter the listing database first, then rank the remainder by fit."
+      },
+      "tour": {
+        "title": "3 · Tour",
+        "body": "Open a matched home in an iStaging 360° tour and keep asking questions beside it."
+      }
+    },
+    "disclaimer": "Prototype — listings are sample data, not offers to sell or lease."
+  },
+  "Tour": {
+    "title": "Property tour",
+    "subtitle": "The 360° viewer and the property-scoped chat arrive in milestone 4.",
+    "slugLabel": "Property slug",
+    "backToChat": "Back to the chat"
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "body": "That link doesn't lead anywhere.",
+    "cta": "Go home"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "Metadata": {
+    "title": "HomeMatch — 找到符合你生活的家",
+    "description": "與房地產助理對話，把你的需求整理成台北房源清單，每一間都能用 360° 導覽線上看屋。"
+  },
+  "Common": {
+    "brand": "HomeMatch",
+    "brandTagline": "AI 選屋助理",
+    "language": "語言",
+    "english": "English",
+    "traditionalChinese": "繁體中文",
+    "comingSoon": "即將推出",
+    "milestone": "里程碑"
+  },
+  "Home": {
+    "badge": "AI 導引選屋",
+    "title": "告訴我們你想怎麼生活，我們幫你找到地址。",
+    "subtitle": "用一段簡短的對話說明預算、通勤與必要條件，就能得到排序後的房源清單——每一間都能用沉浸式 360° 導覽探索。",
+    "primaryCta": "開始對話",
+    "primaryCtaNote": "對話功能將於里程碑 3 上線",
+    "preview": {
+      "assistantName": "選屋助理",
+      "status": "線上",
+      "greeting": "嗨！你想在台北買房還是租屋？",
+      "followUp": "你的預算範圍大概是多少？",
+      "sampleAnswer": "買房——預算約 2,500 萬，希望靠近捷運。",
+      "inputPlaceholder": "輸入你的回答…",
+      "noteTitle": "介面骨架",
+      "noteBody": "這是介面預覽，實際對話會在里程碑 3 接上。"
+    },
+    "steps": {
+      "title": "運作方式",
+      "talk": {
+        "title": "1 · 對話",
+        "body": "助理只問幾個關鍵問題，不需要填四十個欄位。"
+      },
+      "match": {
+        "title": "2 · 配對",
+        "body": "先用你的條件篩選房源資料庫，再依契合度排序。"
+      },
+      "tour": {
+        "title": "3 · 看屋",
+        "body": "用 iStaging 360° 導覽打開配對到的房子，邊看邊問問題。"
+      }
+    },
+    "disclaimer": "原型展示——房源為範例資料，不構成買賣或租賃要約。"
+  },
+  "Tour": {
+    "title": "房源導覽",
+    "subtitle": "360° 導覽與房源專屬對話將於里程碑 4 推出。",
+    "slugLabel": "房源代號",
+    "backToChat": "回到對話"
+  },
+  "NotFound": {
+    "title": "找不到頁面",
+    "body": "這個連結沒有對應的內容。",
+    "cta": "回到首頁"
+  }
+}
