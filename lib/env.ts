@@ -10,8 +10,10 @@ const envSchema = z.object({
     .default("development"),
   /** SQLite file shared by the app and the ingest scripts. */
   DATABASE_PATH: z.string().min(1).default("./data/dmkd.db"),
-  /** Required from milestone 3 (agent) onward. */
+  /** Required at request time for the chat endpoint. */
   GOOGLE_GENERATIVE_AI_API_KEY: z.string().min(1).optional(),
+  /** Gemini model used by the chat endpoint. */
+  AGENT_MODEL: z.string().min(1).default("gemini-flash-lite-latest"),
   /** {id} is replaced with the stored iStaging tour id. */
   ISTAGING_EMBED_URL_TEMPLATE: z
     .string()
@@ -23,6 +25,7 @@ const parsed = envSchema.safeParse({
   NODE_ENV: process.env.NODE_ENV,
   DATABASE_PATH: process.env.DATABASE_PATH,
   GOOGLE_GENERATIVE_AI_API_KEY: process.env.GOOGLE_GENERATIVE_AI_API_KEY,
+  AGENT_MODEL: process.env.AGENT_MODEL,
   ISTAGING_EMBED_URL_TEMPLATE: process.env.ISTAGING_EMBED_URL_TEMPLATE,
 });
 

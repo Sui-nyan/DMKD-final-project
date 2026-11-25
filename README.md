@@ -6,8 +6,9 @@ database, and hands them an iStaging 360° tour of the homes that fit.
 
 English and Traditional Chinese (Taiwan) are first-class from day one.
 
-> Status: milestone 0 complete — localized shell and foundations. The
-> conversational agent is scheduled for milestone 3.
+> Status: localized shell plus a working chat page and a locale-aware Gemini
+> endpoint. Retrieval, persistence and property recommendations are still
+> scheduled for later milestones.
 
 ## What it is
 
@@ -30,8 +31,8 @@ client-side API key.
 | Locale edge | Read `Accept-Language` / `NEXT_LOCALE`, redirect to the right locale prefix | `proxy.ts` |
 | Presentation | Server-rendered pages, localized copy, chat and property UI | `app/[locale]/`, `components/` |
 | Translation | Message catalogs, typed keys, locale-aware navigation | `messages/`, `i18n/` |
-| Conversation API | Streaming chat endpoint, locale- and scope-aware | `app/api/chat/route.ts` (M3) |
-| Agent | Gemini prompt, tool definitions, preference profile | `lib/agent/` (M3) |
+| Conversation API | Streaming chat endpoint, locale-aware | `app/api/chat/route.ts` |
+| Agent | Gemini prompt selected by UI locale | `lib/agent/prompts/` |
 | Retrieval | Hard SQL filters, multilingual vector search, BM25, constraint relaxation | `lib/retrieval/` (M2) |
 | Data | SQLite via Drizzle: listings, KB chunks, conversations | `lib/db/`, `lib/repos/` (M1) |
 | External | Google Gemini for reasoning, iStaging for tours | API + iframe |
@@ -81,12 +82,12 @@ flowchart LR
     RET --> REPO
     RT -. "iframe embed" .-> IST
 
-    class API,AG,RET,REPO,DB,EMB planned
+    class RET,REPO,DB,EMB planned
     class GEM,IST external
 ```
 
-Dashed components are not implemented yet; they are the target shape for
-milestones 1–4.
+`POST /api/chat` and the Gemini agent are implemented. Retrieval, repositories
+and the database are still the target shape for later milestones.
 
 ### Two chat scopes, one agent
 
@@ -126,7 +127,7 @@ flowchart TD
     F -->|"Switch language"| G["LocaleSwitcher navigates to the<br/>same path under the other locale"]
     G --> E
     F -->|"Open a /tour/[slug] URL directly"| H["Tour placeholder page<br/>slug shown, viewer reserved for M4"]
-    F -->|"Try the chat"| J["CTA is disabled<br/>no /api/chat endpoint yet"]
+    F -->|"Try the chat"| J["/chat renders the live conversation<br/>streamed from POST /api/chat"]
     F -->|"Any unknown path"| I["Catch-all → localized 404"]
     H --> K([No application data stored yet<br/>only the NEXT_LOCALE cookie])
     I --> K
@@ -134,8 +135,9 @@ flowchart TD
 ```
 
 In short: the customer can land on a localized marketing page, switch languages
-without losing their place, and reach a stubbed tour page. There is no
-conversation, no listing data and no recommendation yet.
+without losing their place, hold a streaming conversation with the assistant,
+and reach a stubbed tour page. There is no listing data or recommendation yet.
+The conversation is intentionally in-memory: refreshing resets it.
 
 ### Target end-to-end flow (milestones 3–4)
 
@@ -180,7 +182,7 @@ then parking, then adjacent districts) and tells the customer what it relaxed.
 - React 19, Tailwind CSS 4, shadcn/ui (Base UI)
 - next-intl 4 with `/[locale]` routing
 - SQLite via better-sqlite3 + Drizzle ORM
-- Vercel AI SDK + Google Gemini
+- AI SDK 7 + Google Gemini (`@ai-sdk/google`, `@ai-sdk/react`)
 - `@huggingface/transformers` multilingual embeddings, computed locally
 
 ## Status
@@ -190,15 +192,15 @@ then parking, then adjacent districts) and tells the customer what it relaxed.
 | 0 | Next.js + TypeScript, Tailwind/shadcn, locale routing, env validation | done |
 | 1 | SQLite schema, bilingual seed listings, repositories | next |
 | 2 | Local multilingual embeddings, chunking, hybrid retrieval, relaxation | planned |
-| 3 | Gemini agent, tool calling, streaming `/api/chat`, persistence | planned |
-| 4 | Chat UI, property cards, criteria chips, tour page + property chat | planned |
+| 3 | Gemini agent, tool calling, streaming `/api/chat`, persistence | partial — streaming chat and localized prompts done; tools/persistence pending |
+| 4 | Chat UI, property cards, criteria chips, tour page + property chat | partial — `/chat` done; property UI pending |
 | 5 | Eval scenarios, rate limiting, polish | planned |
 
 ## Getting started
 
 ```bash
 npm install
-cp .env.example .env.local   # optional at this stage
+cp .env.example .env.local   # add GOOGLE_GENERATIVE_AI_API_KEY
 npm run dev
 ```
 
@@ -217,7 +219,8 @@ npm run build
 | Variable | Default | Notes |
 | --- | --- | --- |
 | `DATABASE_PATH` | `./data/dmkd.db` | Shared by the app and ingest scripts |
-| `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required from milestone 3 |
+| `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required at request time for `/api/chat` |
+| `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
 | `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
 
 Parsing lives in `lib/env.ts` (zod, server-only). Never import it from a Client
@@ -229,12 +232,16 @@ Component.
 app/[locale]/            locale-scoped App Router tree
   layout.tsx             root layout: html lang, NextIntlClientProvider, metadata
   page.tsx               homepage + assistant preview
+  chat/                  full-height chat page and layout
   tour/[slug]/page.tsx   tour page (viewer + side chat in milestone 4)
   not-found.tsx          localized 404
+app/api/chat/route.ts    locale-aware streaming Gemini endpoint
 app/globals.css          Tailwind 4 theme tokens
+components/chat/         chat workspace, messages, header, composer
 components/              site header, locale switcher, shadcn primitives
 i18n/                    routing, request config, typed navigation helpers
 messages/                en.json, zh-TW.json (English is the source of truth)
+lib/agent/prompts/       English and Traditional Chinese system prompts
 lib/env.ts               validated server environment
 proxy.ts                 locale negotiation (Next 16 name for middleware)
 data/                    SQLite file location and, later, seed fixtures

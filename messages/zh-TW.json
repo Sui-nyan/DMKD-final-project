@@ -17,10 +17,8 @@
     "title": "告訴我們你想怎麼生活，我們幫你找到地址。",
     "subtitle": "用一段簡短的對話說明預算、通勤與必要條件，就能得到排序後的房源清單——每一間都能用沉浸式 360° 導覽探索。",
     "primaryCta": "開始對話",
-    "primaryCtaNote": "對話功能將於里程碑 3 上線",
     "preview": {
       "assistantName": "選屋助理",
-      "status": "線上",
       "greeting": "嗨！你想在台北買房還是租屋？",
       "followUp": "你的預算範圍大概是多少？",
       "sampleAnswer": "買房——預算約 2,500 萬，希望靠近捷運。",
@@ -44,6 +42,35 @@
       }
     },
     "disclaimer": "原型展示——房源為範例資料，不構成買賣或租賃要約。"
+  },
+  "Chat": {
+    "metadata": {
+      "title": "HomeMatch — 與選屋助理對話",
+      "description": "告訴 HomeMatch 助理你在台北找房的需求，展開專屬的對話。"
+    },
+    "assistantName": "HomeMatch 選屋助理",
+    "greeting": "嗨！我來協助你在台北找到合適的家。你是想買房還是租屋？",
+    "suggestions": {
+      "label": "可以這樣問",
+      "buy": "我想買靠近捷運的房子",
+      "budget": "我的預算大約 2,500 萬",
+      "family": "我們需要三房，最好有車位"
+    },
+    "composer": {
+      "label": "傳訊息給助理",
+      "placeholder": "告訴我你在找什麼樣的房子…",
+      "send": "送出訊息",
+      "stop": "停止生成",
+      "hint": "Enter 送出 · Shift+Enter 換行"
+    },
+    "typing": "助理正在輸入…",
+    "transcriptLabel": "與 HomeMatch 助理的對話",
+    "newConversation": "新對話",
+    "errors": {
+      "title": "助理暫時無法回覆",
+      "body": "請稍後再試一次。",
+      "retry": "再試一次"
+    }
   },
   "Tour": {
     "title": "房源導覽",

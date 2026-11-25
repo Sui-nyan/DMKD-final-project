@@ -17,10 +17,8 @@
     "title": "Tell us how you want to live. We'll find the address.",
     "subtitle": "A short conversation about budget, commute and must-haves becomes a ranked shortlist — and every match opens in an immersive 360° tour.",
     "primaryCta": "Start the conversation",
-    "primaryCtaNote": "Chat goes live in milestone 3",
     "preview": {
       "assistantName": "Home assistant",
-      "status": "Online",
       "greeting": "Hi! Are you looking to buy or rent in Taipei?",
       "followUp": "What budget range are you working with?",
       "sampleAnswer": "Buying — around NT$25M, near an MRT station.",
@@ -44,6 +42,35 @@
       }
     },
     "disclaimer": "Prototype — listings are sample data, not offers to sell or lease."
+  },
+  "Chat": {
+    "metadata": {
+      "title": "HomeMatch — Chat with your home assistant",
+      "description": "Tell the HomeMatch assistant what you need in a Taipei home and have a focused, personal conversation."
+    },
+    "assistantName": "HomeMatch assistant",
+    "greeting": "Hi! I'm here to help you find a home in Taipei. Are you looking to buy or rent?",
+    "suggestions": {
+      "label": "Try asking",
+      "buy": "I'm looking to buy near an MRT station",
+      "budget": "My budget is around NT$25M",
+      "family": "We need three bedrooms and a parking space"
+    },
+    "composer": {
+      "label": "Message the assistant",
+      "placeholder": "Tell me what you're looking for…",
+      "send": "Send message",
+      "stop": "Stop generating",
+      "hint": "Enter to send · Shift+Enter for a new line"
+    },
+    "typing": "The assistant is typing…",
+    "transcriptLabel": "Conversation with the HomeMatch assistant",
+    "newConversation": "New conversation",
+    "errors": {
+      "title": "The assistant couldn't reply",
+      "body": "Please try again in a moment.",
+      "retry": "Try again"
+    }
   },
   "Tour": {
     "title": "Property tour",

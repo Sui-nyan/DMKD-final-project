@@ -10,11 +10,14 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
+    "@ai-sdk/google": "^4.0.125",
+    "@ai-sdk/react": "^4.0.186",
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/icons-material": "^9.5.0",
     "@mui/material": "^9.5.0",
     "@mui/material-nextjs": "^9.5.0",
+    "ai": "^7.0.181",
     "better-sqlite3": "^13.2.0",
     "cn": "^0.5.2",
     "dotenv": "^18.0.10",
