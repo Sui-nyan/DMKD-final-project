@@ -192,7 +192,7 @@ then parking, then adjacent districts) and tells the customer what it relaxed.
 | 0 | Next.js + TypeScript, Tailwind/shadcn, locale routing, env validation | done |
 | 1 | SQLite schema, bilingual seed listings, repositories | next |
 | 2 | Local multilingual embeddings, chunking, hybrid retrieval, relaxation | planned |
-| 3 | Gemini agent, tool calling, streaming `/api/chat`, persistence | partial — streaming chat and localized prompts done; tools/persistence pending |
+| 3 | Gemini agent, tool calling, streaming `/api/chat`, persistence | partial — streaming chat, localized prompts and tool skeleton done; real data backend/persistence pending |
 | 4 | Chat UI, property cards, criteria chips, tour page + property chat | partial — `/chat` done; property UI pending |
 | 5 | Eval scenarios, rate limiting, polish | planned |
 
@@ -201,6 +201,7 @@ then parking, then adjacent districts) and tells the customer what it relaxed.
 ```bash
 npm install
 cp .env.example .env.local   # add GOOGLE_GENERATIVE_AI_API_KEY
+# optional: set HOUSING_PROVIDER=stub to enable the fixture-backed agent tools
 npm run dev
 ```
 
@@ -222,6 +223,7 @@ npm run build
 | `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required at request time for `/api/chat` |
 | `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
 | `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
+| `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixtures) or `neo4j` (not implemented yet) |
 
 Parsing lives in `lib/env.ts` (zod, server-only). Never import it from a Client
 Component.
@@ -242,6 +244,8 @@ components/              site header, locale switcher, shadcn primitives
 i18n/                    routing, request config, typed navigation helpers
 messages/                en.json, zh-TW.json (English is the source of truth)
 lib/agent/prompts/       English and Traditional Chinese system prompts
+lib/agent/tools/         model-facing tool definitions (search, details, tour)
+lib/housing/             HousingProvider port + stub implementation
 lib/env.ts               validated server environment
 proxy.ts                 locale negotiation (Next 16 name for middleware)
 data/                    SQLite file location and, later, seed fixtures

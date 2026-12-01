@@ -19,6 +19,12 @@ const envSchema = z.object({
     .string()
     .min(1)
     .default("https://tour.istaging.com/{id}"),
+  /**
+   * Housing data backend exposed to the agent. `stub` serves fixture data for
+   * development; `neo4j` is reserved for the real knowledge graph. Tools are
+   * disabled entirely when this is `none`.
+   */
+  HOUSING_PROVIDER: z.enum(["none", "stub", "neo4j"]).default("none"),
 });
 
 const parsed = envSchema.safeParse({
@@ -27,6 +33,7 @@ const parsed = envSchema.safeParse({
   GOOGLE_GENERATIVE_AI_API_KEY: process.env.GOOGLE_GENERATIVE_AI_API_KEY,
   AGENT_MODEL: process.env.AGENT_MODEL,
   ISTAGING_EMBED_URL_TEMPLATE: process.env.ISTAGING_EMBED_URL_TEMPLATE,
+  HOUSING_PROVIDER: process.env.HOUSING_PROVIDER,
 });
 
 if (!parsed.success) {

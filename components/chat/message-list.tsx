@@ -9,7 +9,10 @@ import Typography from "@mui/material/Typography";
 import { keyframes } from "@mui/material/styles";
 import { useTranslations } from "next-intl";
 
+import type { AppLocale } from "@/i18n/routing";
+
 import { MessageBubble } from "./message-bubble";
+import { ToolResults } from "./tool-results";
 
 const dotPulse = keyframes`
   0%, 80%, 100% { opacity: 0.35; transform: translateY(0); }
@@ -19,6 +22,7 @@ const dotPulse = keyframes`
 export type MessageListProps = {
   messages: UIMessage[];
   status: ChatStatus;
+  locale: AppLocale;
   onSuggestion: (text: string) => void;
 };
 
@@ -68,6 +72,7 @@ function TypingIndicator({ label }: { label: string }) {
 export function MessageList({
   messages,
   status,
+  locale,
   onSuggestion,
 }: MessageListProps) {
   const t = useTranslations("Chat");
@@ -173,18 +178,30 @@ export function MessageList({
 
           {messages.map((message) => {
             const text = getMessageText(message);
-            if (!text) {
+            const isUser = message.role === "user";
+
+            if (!text && isUser) {
               return null;
             }
 
             return (
-              <Box component="li" key={message.id} sx={{ display: "flex" }}>
-                <MessageBubble
-                  from={message.role === "user" ? "user" : "assistant"}
-                >
-                  {text}
-                </MessageBubble>
-              </Box>
+              <Stack
+                component="li"
+                key={message.id}
+                spacing={1.25}
+                sx={{
+                  display: "flex",
+                  flexDirection: "column",
+                  alignItems: isUser ? "flex-end" : "flex-start",
+                }}
+              >
+                {text && (
+                  <MessageBubble from={isUser ? "user" : "assistant"}>
+                    {text}
+                  </MessageBubble>
+                )}
+                {!isUser && <ToolResults message={message} locale={locale} />}
+              </Stack>
             );
           })}
 

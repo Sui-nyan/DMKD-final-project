@@ -65,6 +65,11 @@
     },
     "typing": "助理正在輸入…",
     "transcriptLabel": "與 HomeMatch 助理的對話",
+    "tools": {
+      "resultsLabel": "符合條件的房源",
+      "viewTour": "觀看 360° 導覽",
+      "perMonth": "每月"
+    },
     "newConversation": "新對話",
     "errors": {
       "title": "助理暫時無法回覆",

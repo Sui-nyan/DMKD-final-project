@@ -75,6 +75,7 @@ export function ChatWorkspace({ locale }: ChatWorkspaceProps) {
       <MessageList
         messages={messages}
         status={status}
+        locale={locale}
         onSuggestion={handleSend}
       />
 

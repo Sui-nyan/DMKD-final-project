@@ -3,6 +3,7 @@ import {
   convertToModelMessages,
   createUIMessageStreamResponse,
   safeValidateUIMessages,
+  stepCountIs,
   streamText,
   toUIMessageStream,
   type TextUIPart,
@@ -11,7 +12,9 @@ import {
 import { z } from "zod";
 
 import { routing } from "@/i18n/routing";
-import { systemPrompts } from "@/lib/agent/prompts";
+import { composeSystemPrompt } from "@/lib/agent/prompts";
+import { createChatTools } from "@/lib/agent/tools";
+import { getHousingProvider } from "@/lib/housing";
 import { env } from "@/lib/env";
 
 const MAX_MESSAGES = 40;
@@ -85,13 +88,30 @@ export async function POST(request: Request) {
     return badRequest();
   }
 
+  const housingProvider = getHousingProvider();
+  const tools = housingProvider
+    ? createChatTools({ housing: housingProvider })
+    : undefined;
+
   try {
     const result = streamText({
       model: google(env.AGENT_MODEL),
-      instructions: systemPrompts[parsed.data.locale],
+      instructions: composeSystemPrompt(parsed.data.locale, {
+        toolsEnabled: Boolean(tools),
+      }),
       messages: modelMessages,
-      temperature: 0.4,
+      ...(tools ? { tools, stopWhen: stepCountIs(4) } : {}),
+      temperature: 0.2,
       maxOutputTokens: 800,
+      onStepEnd: (step) => {
+        if (step.toolCalls.length > 0) {
+          console.info(
+            "[chat] step",
+            step.stepNumber,
+            step.toolCalls.map((call) => call.toolName),
+          );
+        }
+      },
       onError: ({ error }) => {
         console.error("[chat] stream error", error);
       },

@@ -65,6 +65,11 @@
     },
     "typing": "The assistant is typing…",
     "transcriptLabel": "Conversation with the HomeMatch assistant",
+    "tools": {
+      "resultsLabel": "Matching homes",
+      "viewTour": "View 360° tour",
+      "perMonth": "per month"
+    },
     "newConversation": "New conversation",
     "errors": {
       "title": "The assistant couldn't reply",
