@@ -1,7 +1,6 @@
 import ArrowForwardRoundedIcon from "@mui/icons-material/ArrowForwardRounded";
 import ExploreOutlinedIcon from "@mui/icons-material/ExploreOutlined";
 import Box from "@mui/material/Box";
-import Button from "@mui/material/Button";
 import Chip from "@mui/material/Chip";
 import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
@@ -10,6 +9,7 @@ import Typography from "@mui/material/Typography";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
 import { ChatPreview } from "@/components/chat-preview";
+import { LinkButton } from "@/components/link-button";
 import { SiteHeader } from "@/components/site-header";
 import { resolveLocale } from "@/i18n/routing";
 
@@ -68,23 +68,22 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
                   {t("subtitle")}
                 </Typography>
 
-                <Button
+                <LinkButton
+                  href="/chat"
                   variant="contained"
                   size="large"
                   disableElevation
-                  disabled
                   endIcon={<ArrowForwardRoundedIcon />}
                   sx={{ px: 2.5, py: 1.25 }}
                 >
                   {t("primaryCta")}
-                </Button>
+                </LinkButton>
               </Stack>
             </Grid>
 
             <Grid size={{ xs: 12, lg: 6 }}>
               <ChatPreview
                 assistantName={t("preview.assistantName")}
-                status={t("preview.status")}
                 greeting={t("preview.greeting")}
                 followUp={t("preview.followUp")}
                 sampleAnswer={t("preview.sampleAnswer")}

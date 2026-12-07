@@ -27,7 +27,7 @@ export default async function TourPage({
       <Box component="main" sx={{ flexGrow: 1 }}>
         <Container maxWidth="md" sx={{ maxWidth: 768, py: { xs: 7, lg: 10 } }}>
           <LinkButton
-            href="/"
+            href="/chat"
             color="inherit"
             size="small"
             startIcon={<ArrowBackRoundedIcon />}

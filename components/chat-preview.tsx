@@ -6,50 +6,21 @@ import Paper from "@mui/material/Paper";
 import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 
+import { MessageBubble } from "@/components/chat/message-bubble";
+
 export type ChatPreviewProps = {
   assistantName: string;
-  status: string;
   greeting: string;
   followUp: string;
   sampleAnswer: string;
   inputPlaceholder: string;
 };
 
-function MessageBubble({
-  children,
-  from,
-}: {
-  children: string;
-  from: "assistant" | "user";
-}) {
-  const isFromUser = from === "user";
-
-  return (
-    <Box
-      sx={{
-        alignSelf: isFromUser ? "flex-end" : "flex-start",
-        maxWidth: "85%",
-        borderRadius: 2,
-        borderTopLeftRadius: isFromUser ? 2 : 0.5,
-        borderBottomRightRadius: isFromUser ? 0.5 : 2,
-        bgcolor: isFromUser ? "primary.main" : "action.hover",
-        color: isFromUser ? "primary.contrastText" : "text.primary",
-        px: 1.75,
-        py: 1.25,
-      }}
-    >
-      <Typography variant="body2">{children}</Typography>
-    </Box>
-  );
-}
-
 /**
- * Static mock of the assistant conversation. It only renders the shell; the
- * live chat is wired up in a later milestone.
+ * Static mock of the assistant conversation. The live chat lives at /chat.
  */
 export function ChatPreview({
   assistantName,
-  status,
   greeting,
   followUp,
   sampleAnswer,
@@ -84,25 +55,9 @@ export function ChatPreview({
           <SmartToyOutlinedIcon fontSize="small" />
         </Avatar>
 
-        <Box>
-          <Typography variant="body2" sx={{ fontWeight: 600 }}>
-            {assistantName}
-          </Typography>
-          <Stack direction="row" spacing={0.75} sx={{ alignItems: "center" }}>
-            <Box
-              sx={{
-                width: 6,
-                height: 6,
-                flexShrink: 0,
-                borderRadius: "50%",
-                bgcolor: "success.main",
-              }}
-            />
-            <Typography variant="caption" color="text.secondary">
-              {status}
-            </Typography>
-          </Stack>
-        </Box>
+        <Typography variant="body2" sx={{ fontWeight: 600 }}>
+          {assistantName}
+        </Typography>
       </Stack>
 
       <Stack spacing={1.5} sx={{ px: 2, py: 2.5 }}>
