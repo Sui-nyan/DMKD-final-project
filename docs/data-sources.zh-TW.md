@@ -51,6 +51,7 @@
 | DS-13 | OpenStreetMap | 開放街圖 | OSM 貢獻者／OSM 基金會 | <https://www.openstreetmap.org/> | 全球 POI、道路、土地使用、公共設施 | `POI`、`NEAR`、步行便利性 | ODbL 1.0；需標示來源 |
 | DS-14 | Overpass API / overpass turbo | Overpass API／Overpass Turbo | OSM 社群 | <https://overpass-turbo.eu/> | 依邊界框與標籤查詢 OSM（例如 `shop=supermarket`） | POI 匯入流程 | ODbL 1.0；請遵守速率限制 |
 | DS-15 | Taipei City Department of Education | 臺北市政府教育局 | 臺北市政府 | <https://www.doe.gov.taipei/> | 學校名單、招生、國小／國中學區 | `School`、`IN_SCHOOL_ZONE` | 透過 DS-02 免費開放資料；學區多邊形可能需要申請 |
+| DS-22 | Taipei City Park Basic Information | 臺北市公園基本資料 | 臺北市政府工務局公園路燈工程管理處 | <https://data.gov.tw/dataset/128366> | 公園、綠地與廣場基本資料：名稱、類型、行政區、經緯度、面積、開放時間、設施、遊具、生態與交通說明 | `POI {kind:'park'}`、`NEAR`、步行便利性 | 免費；政府資料開放授權條款第 1 版。批次 JSON：<https://parks.gov.taipei/parks/api/>；不定期更新 |
 
 ## E. 風險與環境（第 2 級）
 
@@ -61,6 +62,7 @@
 | DS-18 | Water Resources Agency Disaster Prevention Information Service | 經濟部水利署防災資訊服務網 | 經濟部水利署 | <https://fhy.wra.gov.tw/> | 淹水潛勢圖、雨量、河川與警報資料 | `HazardZone {kind:'flood'}` | 免費；僅供參考 |
 | DS-19 | Air Quality Monitoring Network | 環境部空氣品質監測網 | 環境部 | <https://airtw.moenv.gov.tw/> | AQI、PM2.5、PM10 與測站資料 | 區域環境品質 | 免費開放資料 |
 | DS-20 | Central Weather Administration | 交通部中央氣象署 | 交通部 | <https://www.cwa.gov.tw/> | 氣候、雨量、地震、警報 | 環境脈絡 | 免費開放資料；不含付費產品 |
+| DS-23 | Taipei City Theft Cases by Month | 臺北市竊盜案件按月別 | 臺北市政府主計處 | <https://data.gov.tw/dataset/131025> | 全市按月竊盜時間數列：發生件數（總計、普通、汽機車、其他）、發生率（件/十萬人）、嫌疑犯、犯罪人口率、破獲件數與破獲率 | `SafetyStat {kind:'theft'}`、全市治安脈絡 | 免費；政府資料開放授權條款第 1 版。[CSV](https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04003201&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1)（TSIS 統計資料庫）；每月更新。僅有全市層級，無行政區或地址粒度 |
 
 ## F. 都市更新（第 2 級）
 
@@ -75,8 +77,8 @@
 1. **行政區與界線** — 以 DS-08 取得幾何，DS-04／DS-08 進行地理編碼。
    以共用邊界離線計算 `ADJACENT_TO`。
 2. **捷運路網** — 以 DS-12 取得車站代碼與路線，DS-03 取得 API。
-3. **生活機能（POI）** — 以 DS-13／DS-14 取得公園、超市、醫院、市場與商場；
-   DS-02／DS-03 取得公車站與 YouBike。
+3. **生活機能（POI）** — 以 DS-22 取得臺北市公園；以 DS-13／DS-14 取得超市、
+   醫院、市場與商場；DS-02／DS-03 取得公車站與 YouBike。
 4. **學校與學區** — DS-15 與 DS-02。若學區多邊形未公開，向教育局申請或依
    官方地圖數化。
 5. **種子房源** — 自建精選資料集，以 DS-08 或 DS-04 地理編碼。DS-05 僅用於
@@ -87,7 +89,7 @@
 
 | 來源類型 | 規則 |
 | --- | --- |
-| 政府開放資料（DS-01、DS-02、DS-05–DS-12、DS-15、DS-18–DS-21） | 政府資料開放授權條款；可免費再利用，須標示出處。各資料集頁面可能載明不同授權，請逐一確認。 |
+| 政府開放資料（DS-01、DS-02、DS-05–DS-12、DS-15、DS-18–DS-23） | 政府資料開放授權條款；可免費再利用，須標示出處。各資料集頁面可能載明不同授權，請逐一確認。 |
 | 開放 API 平台（DS-03、DS-04） | 免費註冊／API 金鑰；請遵守使用額度與條款。 |
 | OpenStreetMap（DS-13、DS-14） | ODbL 1.0：標示「© OpenStreetMap contributors」；若對外散布衍生資料庫，須以相同授權分享。 |
 | 成交與災害參考資料（DS-05、DS-06、DS-16–DS-18） | 僅供參考，不具法律證明效力。儲存 `source`、`asOf` 與 `confidence`。 |
@@ -103,5 +105,7 @@
   `geocodePrecision`，且不得為街廓以下的精度建立 `NEAR` 關聯。
 - **成交資料比對困難**：實價登錄地址比房源地址粗略，建物層級比對需要地址
   正規化與人工複核。
+- **竊盜統計僅有全市層級**：DS-23 沒有行政區或地址細分，可描述臺北市整體趨勢，
+  但不得用來替個別行政區或街廓貼上安全／不安全標籤。
 - **第 0–1 級無法回答「這個價格好不好？」**——這需要 DS-05／DS-06 與可比成交
   模型。在第 2 級之前，請讓 AI 助理誠實說明此限制。

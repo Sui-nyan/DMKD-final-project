@@ -53,6 +53,7 @@ Only **free and openly licensed** sources
 | DS-13 | OpenStreetMap | 開放街圖 | OSM contributors / OSM Foundation | <https://www.openstreetmap.org/> | POIs, roads, land use, public facilities worldwide | `POI`, `NEAR`, walkability | ODbL 1.0; attribution required |
 | DS-14 | Overpass API / overpass turbo | Overpass API／Overpass Turbo | OSM community | <https://overpass-turbo.eu/> | Query OSM by bounding box and tag (e.g. `shop=supermarket`) | POI ingest pipeline | ODbL 1.0; respect rate limits |
 | DS-15 | Taipei City Department of Education | 臺北市政府教育局 | 臺北市政府 | <https://www.doe.gov.taipei/> | School lists, enrollment, elementary/junior-high school districts (學區) | `School`, `IN_SCHOOL_ZONE` | Free open data via DS-02; zone polygons may need a request |
+| DS-22 | Taipei City Park Basic Information | 臺北市公園基本資料 | 臺北市政府工務局公園路燈工程管理處 | <https://data.gov.tw/dataset/128366> | Park, green space and plaza records: name, type, region, coordinates, area, opening hours, facilities, play equipment, ecology and transit notes | `POI {kind:'park'}`, `NEAR` walkability | Free; 政府資料開放授權條款第 1 版. Bulk JSON at <https://parks.gov.taipei/parks/api/>; updated irregularly |
 
 ## E. Risk and environment (Tier 2)
 
@@ -63,6 +64,7 @@ Only **free and openly licensed** sources
 | DS-18 | Water Resources Agency Disaster Prevention Information Service | 經濟部水利署防災資訊服務網 | 經濟部水利署 | <https://fhy.wra.gov.tw/> | Flood potential maps, rainfall, river and alert data | `HazardZone {kind:'flood'}` | Free; reference only |
 | DS-19 | Air Quality Monitoring Network | 環境部空氣品質監測網 | 環境部 | <https://airtw.moenv.gov.tw/> | AQI, PM2.5, PM10 and station data | District environmental quality | Free open data |
 | DS-20 | Central Weather Administration | 交通部中央氣象署 | 交通部 | <https://www.cwa.gov.tw/> | Climate, rainfall, earthquakes, warnings | Environmental context | Free open data; paid products excluded |
+| DS-23 | Taipei City Theft Cases by Month | 臺北市竊盜案件按月別 | 臺北市政府主計處 | <https://data.gov.tw/dataset/131025> | City-wide monthly theft time series: reported cases (total, general, motor vehicle, other), cases per 100k, suspects, crime population rate, cleared cases and clearance rate | `SafetyStat {kind:'theft'}`; city safety context | Free; 政府資料開放授權條款第 1 版. [CSV](https://tsis.dbas.gov.taipei/statis/webMain.aspx?sys=220&ymf=8701&kind=21&type=0&funid=a04003201&cycle=1&outmode=12&compmode=0&outkind=1&deflst=2&nzo=1) from the TSIS statistics database; updated monthly. City-wide only — no district or address granularity |
 
 ## F. Urban renewal (Tier 2)
 
@@ -77,8 +79,8 @@ Only **free and openly licensed** sources
 1. **Districts and boundaries** — DS-08 for geometry, DS-04/DS-08 for geocoding.
    Compute `ADJACENT_TO` offline from shared borders.
 2. **MRT network** — DS-12 for station codes and routes, DS-03 for API access.
-3. **POIs** — DS-13/DS-14 for parks, supermarkets, hospitals, markets and malls;
-   DS-02/DS-03 for bus stops and YouBike.
+3. **POIs** — DS-22 for Taipei parks; DS-13/DS-14 for supermarkets, hospitals,
+   markets and malls; DS-02/DS-03 for bus stops and YouBike.
 4. **Schools and 學區** — DS-15 and DS-02. If zone polygons are not published,
    request them from the Education Department or digitize from official maps.
 5. **Seed listings** — your own curated set, geocoded with DS-08 or DS-04.
@@ -90,7 +92,7 @@ Only **free and openly licensed** sources
 
 | Source type | Rule |
 | --- | --- |
-| Government open data (DS-01, DS-02, DS-05–DS-12, DS-15, DS-18–DS-21) | 政府資料開放授權條款; free reuse with attribution. Check each dataset page — the license can differ. |
+| Government open data (DS-01, DS-02, DS-05–DS-12, DS-15, DS-18–DS-23) | 政府資料開放授權條款; free reuse with attribution. Check each dataset page — the license can differ. |
 | Open API platforms (DS-03, DS-04) | Free with registration/API key; follow usage quotas and terms. |
 | OpenStreetMap (DS-13, DS-14) | ODbL 1.0: attribute “© OpenStreetMap contributors”; share-alike applies if you distribute a derived database. |
 | Transaction and hazard reference data (DS-05, DS-06, DS-16–DS-18) | Reference only, not legal proof. Store `source`, `asOf` and `confidence`. |
@@ -107,5 +109,8 @@ Only **free and openly licensed** sources
   below street level.
 - **Transaction matching** is fuzzy: 實價登錄 addresses are coarser than listing
   addresses, so building-level matching needs normalization and manual review.
+- **Crime statistics are city-wide only.** DS-23 has no district or address
+  breakdown, so it can describe Taipei-wide trends but must not be used to rank
+  or label individual districts or neighbourhoods as safe/unsafe.
 - **Tier 0–1 cannot answer “is this a good price?”** — that needs DS-05/DS-06 and
   a comparable-sales model. Keep the agent's boundary honest until Tier 2.
