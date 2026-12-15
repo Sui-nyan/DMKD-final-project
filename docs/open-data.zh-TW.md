@@ -24,3 +24,19 @@ node scripts/import-open-data.mjs transaction ./downloads/taipei-sale.csv 臺北
 ```
 
 每份快照對應一個縣市買賣檔；不混合租賃與預售。回傳行政區範圍、日期、建物類型、面積（平方公尺）、樣本數、中位數（元/平方公尺、元/坪），排除所有備註非空、含車位、無效價格及非建物交易；此保守規則可能排除正常案件。樣本少於 5 筆明示 smallSample。沒有資料不可回報價格為 0，亦不可當成即時房源、估價、步行周邊或同棟成交。未實作特殊交易備註語意分類，也不暴露原始地址或完整備註給模型。
+
+## 空氣品質
+來源：https://data.moenv.gov.tw/dataset/detail/AQX_P_432 。環境部每小時發布 AQI、PM2.5、測站座標和發布時間。設定伺服器環境變數 MOENV_API_KEY，不得放進 NEXT_PUBLIC_* 或 Git。
+
+Agent 工具 lookup_air_quality 接收已確認的房屋經緯度，在 30 公里內選最近測站，標示球面直線距離、時間、快取狀態與測量範圍。空白/非數值欄位為 null，不是 0；超過兩小時或異常未來時間回傳 stale，不得稱為即時值。上游 10 秒逾時，記憶體快取 10 分鐘；服務錯誤回 unavailable，非查無測站。測站讀值不代表室內品質或全年狀況。
+
+## 驗證與串接
+```powershell
+npm run test:open-data
+npm run typecheck
+npm run lint
+```
+
+測試使用標記為 fixture 的合成資料，未冒充官方下載資料。匯入前先自行從官方下載頁取得 CSV 並確認授權；本環境沒有成功下載官方原始檔，也沒有呼叫真實 Gemini/空品 API。尚未自動地理編碼、建圖或把資料寫入 Neo4j；來源快照與查詢結果可供後續 KG 匯入。現有聊天工具已接上這三種查詢，地圖尚需傳入已確認位置。資料未載入時會明確回報，不生成假學區或假成交數字。
+
+本次驗證：Node 24 原生測試通過；目前無 node_modules，npm ci --offline 因 zod-validation-error 快取缺失失敗，因此尚未執行完整 TypeScript、lint、Next.js build 或實際聊天驗收。請在有網路的開發環境 npm ci 後執行上述檢查。
