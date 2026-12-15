@@ -7,10 +7,12 @@ import {
   chatMessagesStorageKey,
   clearChatMessages,
   createChatId,
+  getActiveChatId,
   isValidChatId,
   loadChatMessages,
   readInitialChatMessages,
   saveChatMessages,
+  setActiveChatId,
 } from "@/components/chat/chat-persistence";
 import { makePresentation } from "./helpers";
 
@@ -133,6 +135,29 @@ test("new conversation rotates to a distinct valid opaque chat id", () => {
   assert.equal(isValidChatId(second), true);
   assert.equal(isValidChatId("not-a-uuid"), false);
   assert.equal(isValidChatId(null), false);
+});
+
+test("active conversation id survives navigation and rejects invalid ids", () => {
+  const cache = new MemoryStorage();
+  const chatId = createChatId();
+  assert.equal(getActiveChatId(cache), null);
+
+  setActiveChatId(chatId, cache);
+  assert.equal(getActiveChatId(cache), chatId);
+
+  setActiveChatId("not-a-uuid", cache);
+  assert.equal(getActiveChatId(cache), chatId);
+});
+
+test("tour links can request an open chat drawer", async () => {
+  const { buildTourUrl } = await import("@/lib/kg/showrooms");
+  const chatId = createChatId();
+  const url = new URL(
+    buildTourUrl({ tour: "house-b", chatId, chatOpen: true }),
+    "http://localhost",
+  );
+  assert.equal(url.searchParams.get("chat"), chatId);
+  assert.equal(url.searchParams.get("chatOpen"), "1");
 });
 
 test("chatId and scope survive /chat <-> /tour links", async () => {

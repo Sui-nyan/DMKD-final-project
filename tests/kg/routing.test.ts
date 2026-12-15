@@ -55,6 +55,26 @@ test("composeSystemPrompt appends housing and KG policies independently", () => 
   assert.match(both, /ask_showroom_kg/);
 });
 
+test("composeSystemPrompt separates discovery from scene-specific tour help", () => {
+  const discovery = composeSystemPrompt("en", {
+    toolsEnabled: false,
+    surface: "discovery",
+  });
+  assert.match(discovery, /requirements discovery/);
+  assert.equal(discovery.includes("ask_showroom_kg"), false);
+
+  const tour = composeSystemPrompt("en", {
+    toolsEnabled: false,
+    kgEnabled: true,
+    surface: "tour",
+    showroomLabel: "House A",
+    sceneLabel: "Living room",
+  });
+  assert.match(tour, /showroom tour assistance/);
+  assert.match(tour, /House A/);
+  assert.match(tour, /Living room/);
+});
+
 test("model receives only the minimal tool projection and no KG facts or text", async () => {
   const presentation = makePresentation({
     displayMessage: "SECRET FACT 180 cm [1]",
