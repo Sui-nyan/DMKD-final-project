@@ -1,4 +1,5 @@
 import "server-only";
+import { createOpenDataTools } from "./open-data";
 
 import type { HousingProvider } from "@/lib/housing/port";
 
@@ -7,7 +8,7 @@ import { createGetPropertyTourTool } from "./get-property-tour";
 import { createSearchHousingTool } from "./search-housing";
 
 export type ChatToolDependencies = {
-  housing: HousingProvider;
+  housing: HousingProvider | null;
 };
 
 /**
@@ -16,8 +17,11 @@ export type ChatToolDependencies = {
  */
 export function createChatTools({ housing }: ChatToolDependencies) {
   return {
+    ...createOpenDataTools(),
+    ...(housing ? {
     search_housing: createSearchHousingTool(housing),
     get_property_details: createGetPropertyDetailsTool(housing),
     get_property_tour: createGetPropertyTourTool(housing),
+    } : {}),
   };
 }

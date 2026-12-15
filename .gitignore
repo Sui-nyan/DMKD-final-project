@@ -134,3 +134,8 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Imported official snapshots and temporary downloads
+data/open-data/*.json
+data/open-data/*.tmp
+downloads/

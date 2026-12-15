@@ -16,5 +16,5 @@ export function composeSystemPrompt(
   { toolsEnabled }: { toolsEnabled: boolean },
 ) {
   const base = systemPrompts[locale];
-  return toolsEnabled ? `${base}\n\n${toolPolicies[locale]}` : base;
+  return (toolsEnabled ? `${base}\n\n${toolPolicies[locale]}` : base) + "\nOpen-data tools: only use verified user-provided or provider-returned locations, dates and IDs. Never invent coordinates, village or neighbor numbers. Ask for missing information. Distinguish not_loaded, invalid_data and unavailable from no_match. Include source URL, dataset year and publication time when present. Do not describe unavailable evidence as a negative finding.";
 }

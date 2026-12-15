@@ -89,9 +89,7 @@ export async function POST(request: Request) {
   }
 
   const housingProvider = getHousingProvider();
-  const tools = housingProvider
-    ? createChatTools({ housing: housingProvider })
-    : undefined;
+  const tools = createChatTools({ housing: housingProvider });
 
   try {
     const result = streamText({

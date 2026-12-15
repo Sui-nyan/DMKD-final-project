@@ -1,0 +1,10 @@
+import {readFile,mkdir,writeFile,rename} from "node:fs/promises";
+import {snapshot} from "../lib/open-data/common.mjs";
+import {importSchools} from "../lib/open-data/schools.mjs";
+const [kind,path,parameter]=process.argv.slice(2);
+if(kind!=="school"||!path)throw Error("Usage: node scripts/import-open-data.mjs school official.csv 115");
+const raw=await readFile(path);const text=new TextDecoder("utf-8",{fatal:true}).decode(raw);
+const records=importSchools(text,Number(parameter));
+await mkdir("data/open-data",{recursive:true});const target=`data/open-data/${kind}.json`;
+await writeFile(target+".tmp",JSON.stringify(snapshot(kind,records,raw,{schoolYear:Number(parameter)}),null,2));await rename(target+".tmp",target);
+console.log(JSON.stringify({kind,records:records.length,path:target}));
