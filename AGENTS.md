@@ -7,3 +7,92 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+# DMKD / HomeMatch
+
+AI home-search assistant: one Next.js 16.4.6 App Router app (React 19, MUI 9,
+next-intl 4, AI SDK 7 + Gemini). No backend service, no tests, no CI.
+
+## Commands
+
+- `npm run dev` — Turbopack dev server; also regenerates the block above and
+  `.next/types`. Keep that block in diffs.
+- `npx next typegen` — generate route types before `npm run typecheck` on a fresh
+  clone. `next-env.d.ts` imports gitignored `.next/types/routes.d.ts`, so typecheck
+  fails until dev/build/typegen has run once.
+- `npm run lint` (bare ESLint 9 flat config) · `npm run typecheck` (`tsc --noEmit`)
+  · `npm run build`.
+- No test runner is configured — don't add or claim an `npm test`.
+- `GOOGLE_GENERATIVE_AI_API_KEY` is read only at request time (`/api/chat` returns
+  503 without it), so builds don't need it.
+
+## Locale routing (easy to break)
+
+- `en` is unprefixed, `zh-TW` lives under `/zh-TW/...`; `proxy.ts` (Next 16's
+  rename of middleware) negotiates `Accept-Language` / `NEXT_LOCALE`.
+- Use `Link`/`useRouter`/`redirect`/`usePathname` from `@/i18n/navigation`, not
+  `next/link`, for localized routes.
+- Every page under `app/[locale]` must `await params`, call
+  `setRequestLocale(resolveLocale(locale))`, and type props with
+  `PageProps<"/[locale]/...">` (`LayoutProps` for layouts). `params` is a Promise.
+- `app/[locale]/[...rest]/page.tsx` calls `notFound()`; new routes must live inside
+  `app/[locale]/` or they hit the catch-all and 404.
+
+## Copy and data
+
+- UI strings live in `messages/en.json` + `messages/zh-TW.json`. `global.d.ts` types
+  messages from `en.json`, so keys added only to `zh-TW.json` break typecheck.
+- Canonical values stay language-neutral (enum codes, `{ en, "zh-TW" }` objects) and
+  are translated at render time. HTML `lang` for `zh-TW` is `zh-Hant-TW`
+  (`app/[locale]/layout.tsx`).
+
+## UI
+
+- The real UI is MUI (`@mui/material`, `sx` props, theme in
+  `components/app-theme-provider.tsx`), wired via `AppRouterCacheProvider` from
+  `@mui/material-nextjs/v16-appRouter`.
+- `components.json`, Tailwind tokens in `app/globals.css` and `lib/utils.ts` (`cn`)
+  are shadcn scaffold leftovers; there is no `components/ui/`. Follow the existing
+  MUI code instead of inventing shadcn primitives (the README still says shadcn).
+
+## Chat / agent
+
+- `app/api/chat/route.ts` validates `{ locale, messages }` (≤40 messages, ≤24k
+  chars) and streams Gemini (`AGENT_MODEL`, default `gemini-flash-lite-latest`,
+  `stepCountIs(4)`). `useChat()` defaults to `/api/chat` and sends `{ locale }` in
+  the request body.
+- Tools exist only when a housing provider is configured (`HOUSING_PROVIDER=stub`).
+  `lib/housing/index.ts` selects it; implement new backends in `lib/housing/` behind
+  `port.ts`, never in the tool layer. `HOUSING_PROVIDER=neo4j` only logs a warning
+  and disables tools — it is not implemented.
+- Adding a tool touches `lib/agent/tools/schemas.ts`, `mappers.ts`, a new factory,
+  `tools/index.ts`, and the bilingual policy in `lib/agent/prompts/tools.ts`.
+- System prompts are hand-duplicated in `lib/agent/prompts/en.ts` and `zh-TW.ts`;
+  prompt changes must land in both.
+- `lib/env.ts`, `lib/housing`, `lib/agent/prompts`, `lib/agent/tools` are
+  server-only — never import them from a `"use client"` component.
+- Chat state is in-memory; refresh resets it. No SQLite/Drizzle schema, repositories,
+  retrieval or ingest scripts exist yet despite deps/README claims — verify first.
+
+## Change style
+
+Smallest complete diff; a one-liner that needs decoding is not small.
+
+- Check every caller of the function you touch (grep), then fix the root cause once
+  in the shared code.
+- Reuse what exists: `LinkButton`, `SiteHeader`, `resolveLocale`, `cn`, and the
+  `lib/housing/port.ts` seam. No new dependency or abstraction for a few lines; no
+  "for later" options or config.
+- Comment only the non-obvious why, in one line. A deliberate shortcut gets
+  `shortcut: <limit>, <when to upgrade>`.
+- Without a test runner, verification is `npx next typegen` → `npm run typecheck` →
+  `npm run lint`; run `npm run build` for routing or server-component changes.
+- Never cut input validation, error handling that prevents data loss, or
+  accessibility.
+
+## HomeMatch/ (separate subproject)
+
+Neo4j knowledge-graph datasets (`neihu/`, `daya/`) with Cypher imports, PowerShell
+Docker bootstrap and a static `preview.html`. Not part of the Next build; docs are
+Chinese in `HomeMatch/README.md`. Don't wire it into the app or run its scripts as
+part of normal dev.
