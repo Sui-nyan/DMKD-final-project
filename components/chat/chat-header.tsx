@@ -1,6 +1,7 @@
 "use client";
 
 import AddCommentOutlinedIcon from "@mui/icons-material/AddCommentOutlined";
+import CloseRoundedIcon from "@mui/icons-material/CloseRounded";
 import SmartToyOutlinedIcon from "@mui/icons-material/SmartToyOutlined";
 import Avatar from "@mui/material/Avatar";
 import Box from "@mui/material/Box";
@@ -12,9 +13,10 @@ import { useTranslations } from "next-intl";
 
 export type ChatHeaderProps = {
   onNewConversation: () => void;
+  onClose?: () => void;
 };
 
-export function ChatHeader({ onNewConversation }: ChatHeaderProps) {
+export function ChatHeader({ onNewConversation, onClose }: ChatHeaderProps) {
   const t = useTranslations("Chat");
 
   return (
@@ -50,15 +52,28 @@ export function ChatHeader({ onNewConversation }: ChatHeaderProps) {
         </Box>
       </Stack>
 
-      <Tooltip title={t("newConversation")}>
-        <IconButton
-          aria-label={t("newConversation")}
-          onClick={onNewConversation}
-          size="small"
-        >
-          <AddCommentOutlinedIcon fontSize="small" />
-        </IconButton>
-      </Tooltip>
+      <Stack direction="row" spacing={0.5}>
+        <Tooltip title={t("newConversation")}>
+          <IconButton
+            aria-label={t("newConversation")}
+            onClick={onNewConversation}
+            size="small"
+          >
+            <AddCommentOutlinedIcon fontSize="small" />
+          </IconButton>
+        </Tooltip>
+        {onClose && (
+          <Tooltip title={t("closeAssistant")}>
+            <IconButton
+              aria-label={t("closeAssistant")}
+              onClick={onClose}
+              size="small"
+            >
+              <CloseRoundedIcon fontSize="small" />
+            </IconButton>
+          </Tooltip>
+        )}
+      </Stack>
     </Stack>
   );
 }

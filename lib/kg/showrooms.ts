@@ -229,6 +229,7 @@ export function buildTourUrl(input: {
   tour: TourSlug;
   chatId?: string;
   scene?: string;
+  chatOpen?: boolean;
 }): string {
   const params = new URLSearchParams();
   if (input.chatId) {
@@ -236,6 +237,9 @@ export function buildTourUrl(input: {
   }
   if (input.scene) {
     params.set("scene", input.scene);
+  }
+  if (input.chatOpen) {
+    params.set("chatOpen", "1");
   }
   const query = params.toString();
   return query ? `/tour/${input.tour}?${query}` : `/tour/${input.tour}`;

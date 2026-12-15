@@ -6,6 +6,11 @@
 FROM node:22-bookworm-slim AS deps
 
 WORKDIR /app
+# better-sqlite3 is a native addon; when no prebuilt binary is available it
+# compiles from source via node-gyp and needs Python plus a C++ toolchain.
+RUN apt-get update \
+  && apt-get install -y --no-install-recommends python3 make g++ \
+  && rm -rf /var/lib/apt/lists/*
 COPY package.json package-lock.json ./
 RUN npm ci
 

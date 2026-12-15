@@ -11,6 +11,7 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChatPreview } from "@/components/chat-preview";
 import { LinkButton } from "@/components/link-button";
 import { SiteHeader } from "@/components/site-header";
+import { TourCarousel } from "@/components/tour/tour-carousel";
 import { resolveLocale } from "@/i18n/routing";
 
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
@@ -91,6 +92,8 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
               />
             </Grid>
           </Grid>
+
+          <TourCarousel />
         </Container>
       </Box>
 

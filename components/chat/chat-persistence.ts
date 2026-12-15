@@ -3,9 +3,42 @@ import type { UIMessage } from "ai";
 import { chatIdSchema } from "@/lib/kg/schemas";
 
 export const CHAT_STORAGE_VERSION = 1;
+export const ACTIVE_CHAT_STORAGE_KEY = "homematch:active-chat:v1";
+export const ACTIVE_CHAT_EVENT = "homematch:active-chat-change";
 
 export function chatMessagesStorageKey(chatId: string): string {
   return `homematch:chat-messages:v${CHAT_STORAGE_VERSION}:${chatId}`;
+}
+
+export function getActiveChatId(
+  storage: Storage | undefined = getSessionStorage(),
+): string | null {
+  if (!storage) {
+    return null;
+  }
+  try {
+    const value = storage.getItem(ACTIVE_CHAT_STORAGE_KEY);
+    return isValidChatId(value) ? value : null;
+  } catch {
+    return null;
+  }
+}
+
+export function setActiveChatId(
+  chatId: string,
+  storage: Storage | undefined = getSessionStorage(),
+): void {
+  if (!isValidChatId(chatId)) {
+    return;
+  }
+  try {
+    storage?.setItem(ACTIVE_CHAT_STORAGE_KEY, chatId);
+  } catch {
+    // Storage may be unavailable; in-memory callers still receive the new id.
+  }
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(ACTIVE_CHAT_EVENT));
+  }
 }
 
 export function createChatId(): string {

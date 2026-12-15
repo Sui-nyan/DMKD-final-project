@@ -41,7 +41,18 @@
         "body": "Open a matched home in an iStaging 360° tour and keep asking questions beside it."
       }
     },
-    "disclaimer": "Prototype — listings are sample data, not offers to sell or lease."
+    "disclaimer": "Prototype — listings are sample data, not offers to sell or lease.",
+    "carousel": {
+      "title": "Explore the showrooms",
+      "subtitle": "Step inside a 360? showroom and ask the assistant about the rooms, materials and details you notice.",
+      "previous": "Previous showroom",
+      "next": "Next showroom",
+      "label": "Showroom {number}",
+      "houseA": "Taya Neihu",
+      "houseB": "Taya Taichung",
+      "sceneCount": "{count} scenes",
+      "explore": "Explore showroom"
+    }
   },
   "Chat": {
     "metadata": {
@@ -107,14 +118,30 @@
       "crossHouseReference": "One question cannot mix different showrooms. Please ask about objects in the current showroom.",
       "translationFailed": "I couldn't safely translate this question, so nothing was sent to the showroom knowledge service. Please try again.",
       "translationUnavailableNotice": "Automatic English translation was unavailable; the original Traditional Chinese answer is shown above."
+    },
+    "loadingConversation": "Loading your conversation?",
+    "closeAssistant": "Close assistant",
+    "tourGreeting": "Ask me about this showroom, or about the room you are exploring.",
+    "tourGreetingScene": "You're asking about {scene}. What would you like to know?",
+    "tourSuggestions": {
+      "space": "What should I know about this space?",
+      "needs": "Is there anything here that fits my needs?"
     }
   },
   "Tour": {
-    "title": "Property tour",
-    "subtitle": "The 360° viewer and the property-scoped chat arrive in milestone 4.",
-    "slugLabel": "Property slug",
-    "sceneLabel": "Chat context scene",
-    "backToChat": "Back to the chat"
+    "metadata": {
+      "title": "{house} ? 360? showroom tour",
+      "fallbackTitle": "Showroom tour",
+      "description": "Explore the showroom in 360? and ask the HomeMatch assistant about what you see."
+    },
+    "backHome": "Home",
+    "viewerTitle": "360? tour of {house}",
+    "askAssistant": "Ask about this showroom",
+    "askingAbout": "Asking about",
+    "sceneLabel": "Room you are asking about",
+    "wholeShowroom": "Whole showroom",
+    "sceneNote": "Choose the room you are exploring. The assistant uses this room when answering.",
+    "loadingChat": "Loading assistant?"
   },
   "NotFound": {
     "title": "Page not found",

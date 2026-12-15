@@ -28,7 +28,10 @@ import {
   chatRequestBody,
   kgPresentationSchema,
 } from "@/lib/kg/schemas";
-import { resolveRequestContext } from "@/lib/kg/showrooms";
+import {
+  getShowroomScene,
+  resolveRequestContext,
+} from "@/lib/kg/showrooms";
 import { ensureSessionForScope } from "@/lib/kg/sessions";
 
 const MAX_TOTAL_CHARACTERS = 24_000;
@@ -154,6 +157,9 @@ export async function POST(request: Request) {
     return badRequest();
   }
 
+  const contextScene = resolvedContext
+    ? getShowroomScene(resolvedContext.tourSlug, resolvedContext.sceneId)
+    : undefined;
   const housingProvider = getHousingProvider();
   const kgDeps =
     kgAvailable && scope
@@ -197,6 +203,9 @@ export async function POST(request: Request) {
       instructions: composeSystemPrompt(locale, {
         toolsEnabled: Boolean(housingProvider),
         kgEnabled: kgAvailable,
+        surface: resolvedContext ? "tour" : "discovery",
+        showroomLabel: resolvedContext?.label,
+        sceneLabel: contextScene?.label,
       }),
       messages: modelMessages,
       ...(tools ? { tools, stopWhen: stepCountIs(4) } : {}),

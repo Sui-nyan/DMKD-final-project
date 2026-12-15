@@ -5,7 +5,6 @@ import { getTranslations, setRequestLocale } from "next-intl/server";
 import { ChatWorkspace } from "@/components/chat/chat-workspace";
 import { resolveLocale } from "@/i18n/routing";
 import { chatIdSchema } from "@/lib/kg/schemas";
-import { resolveChatParams } from "@/lib/kg/showrooms";
 
 export async function generateMetadata({
   params,
@@ -40,24 +39,7 @@ export default async function ChatPage({
   const initialChatId =
     rawChat && chatIdSchema.safeParse(rawChat).success ? rawChat : undefined;
 
-  const { context, invalidScene } = resolveChatParams({
-    tour: firstParam(query.tour),
-    scene: firstParam(query.scene),
-  });
-  const initialScope = context
-    ? {
-        tour: context.tourSlug,
-        ...(context.sceneId ? { scene: context.sceneId } : {}),
-      }
-    : undefined;
-
-  const workspaceKey = [
-    activeLocale,
-    initialChatId ?? "new",
-    initialScope?.tour ?? "none",
-    initialScope?.scene ?? "all",
-    invalidScene ? "invalid-scene" : "ok",
-  ].join(":");
+  const workspaceKey = [activeLocale, initialChatId ?? "active"].join(":");
 
   return (
     <Container
@@ -77,8 +59,6 @@ export default async function ChatPage({
         key={workspaceKey}
         locale={activeLocale}
         initialChatId={initialChatId}
-        initialScope={initialScope}
-        initialInvalidScene={invalidScene}
       />
     </Container>
   );
