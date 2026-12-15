@@ -1,0 +1,8 @@
+PREFIX dom: <https://example.org/taya/domain/>
+SELECT ?object ?width ?min ?max ?source WHERE {
+ ?object dom:hasKnowledgeProfile ?p .
+ ?p dom:hasAssertion ?role, ?dim, ?estimate .
+ ?role dom:role "furniture" .
+ ?dim dom:widthCm ?width ; dom:knowledgeStatus "generatedExample" .
+ ?estimate dom:minTwd ?min ; dom:maxTwd ?max ; dom:assertionSource ?source .
+}

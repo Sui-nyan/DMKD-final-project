@@ -1,0 +1,130 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+taya:04-legal a owl:Ontology ;
+    dcterms:title "法律領域框架：不含具體法律判斷"@zh-Hant ;
+    rdfs:seeAlso <https://github.com/RinkeHoekstra/lkif-core> ;
+    owl:versionInfo "1.0.0" .
+
+taya:ObligationSpecification a owl:Class ;
+    rdfs:label "義務內容"@zh-Hant ;
+    rdfs:subClassOf taya:LegalNorm ;
+    skos:definition "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"@zh-Hant .
+
+taya:PermissionSpecification a owl:Class ;
+    rdfs:label "許可內容"@zh-Hant ;
+    rdfs:subClassOf taya:LegalNorm ;
+    skos:definition "文件表達的允許行為內容；不因畫面可見或物件存在就成立。"@zh-Hant .
+
+taya:ProhibitionSpecification a owl:Class ;
+    rdfs:label "禁止內容"@zh-Hant ;
+    rdfs:subClassOf taya:LegalNorm ;
+    skos:definition "文件表達的禁止行為內容；須保留適用條件與來源。"@zh-Hant .
+
+taya:RightSpecification a owl:Class ;
+    rdfs:label "權利內容"@zh-Hant ;
+    rdfs:subClassOf taya:LegalNorm ;
+    skos:definition "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"@zh-Hant .
+
+taya:applicabilityConditions a owl:DatatypeProperty ;
+    rdfs:label "適用條件"@zh-Hant ;
+    rdfs:domain taya:LegalNorm ;
+    rdfs:range xsd:string .
+
+taya:articleNumber a owl:DatatypeProperty ;
+    rdfs:label "條號"@zh-Hant ;
+    rdfs:domain taya:LegalArticle ;
+    rdfs:range xsd:string .
+
+taya:articleOf a owl:ObjectProperty ;
+    rdfs:label "隸屬法規版本"@zh-Hant ;
+    rdfs:domain taya:LegalArticle ;
+    rdfs:range taya:StatuteVersion ;
+    rdfs:subPropertyOf taya:directPartOf .
+
+taya:basedOnArticle a owl:ObjectProperty ;
+    rdfs:label "評估依據條文"@zh-Hant ;
+    rdfs:domain taya:LegalAssessment ;
+    rdfs:range taya:LegalArticle .
+
+taya:describesRole a owl:ObjectProperty ;
+    rdfs:label "規範描述角色"@zh-Hant ;
+    rdfs:domain taya:LegalNorm ;
+    rdfs:range taya:LegalRole .
+
+taya:effectiveFrom a owl:DatatypeProperty ;
+    rdfs:label "生效起日"@zh-Hant ;
+    rdfs:domain taya:LegalDocument ;
+    rdfs:range xsd:date .
+
+taya:effectiveUntil a owl:DatatypeProperty ;
+    rdfs:label "生效迄日"@zh-Hant ;
+    rdfs:domain taya:LegalDocument ;
+    rdfs:range xsd:date .
+
+taya:expressesNorm a owl:ObjectProperty ;
+    rdfs:label "表達規範"@zh-Hant ;
+    rdfs:domain taya:LegalArticle ;
+    rdfs:range taya:LegalNorm .
+
+taya:hasParty a owl:ObjectProperty ;
+    rdfs:label "契約當事人"@zh-Hant ;
+    rdfs:domain taya:Contract ;
+    rdfs:range taya:Agent .
+
+taya:inJurisdiction a owl:ObjectProperty ;
+    rdfs:label "適用法域"@zh-Hant ;
+    rdfs:domain taya:LegalDocument ;
+    rdfs:range taya:Jurisdiction .
+
+taya:reviewStatus a owl:DatatypeProperty ;
+    rdfs:label "審核狀態"@zh-Hant ;
+    rdfs:domain taya:LegalAssessment ;
+    rdfs:range xsd:string .
+
+taya:Contract a owl:Class ;
+    rdfs:label "契約"@zh-Hant ;
+    rdfs:subClassOf taya:LegalDocument ;
+    skos:definition "特定當事人之間的約定文件內容。"@zh-Hant .
+
+taya:Jurisdiction a owl:Class ;
+    rdfs:label "法域"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "法律文件適用的司法管轄範圍之識別。"@zh-Hant .
+
+taya:LegalRole a owl:Class ;
+    rdfs:label "法律角色定義"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"@zh-Hant .
+
+taya:StatuteVersion a owl:Class ;
+    rdfs:label "法規版本"@zh-Hant ;
+    rdfs:subClassOf taya:LegalDocument ;
+    skos:definition "特定法域、版本與效力狀態的法規文件。"@zh-Hant .
+
+taya:LegalAssessment a owl:Class ;
+    rdfs:label "法律適用評估"@zh-Hant ;
+    rdfs:subClassOf taya:Claim ;
+    skos:definition "針對特定個案、條文版本與條件提出的有來源評估。"@zh-Hant .
+
+taya:LegalArticle a owl:Class ;
+    rdfs:label "條文版本"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "隸屬特定法規版本的條文內容。"@zh-Hant .
+
+taya:LegalDocument a owl:Class ;
+    rdfs:label "法律文件"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document> ;
+    rdfs:subClassOf taya:Document ;
+    skos:definition "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"@zh-Hant .
+
+taya:LegalNorm a owl:Class ;
+    rdfs:label "法律規範"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Norm> ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "具有適用條件的規範內容；不得把未審核文字當成無條件推論。"@zh-Hant .
+

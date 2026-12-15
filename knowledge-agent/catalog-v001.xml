@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+<uri name="https://example.org/taya/ontology/01-core" uri="01-core.ttl"/>
+<uri name="https://example.org/taya/ontology/02-building-equipment" uri="02-building-equipment.ttl"/>
+<uri name="https://example.org/taya/ontology/03-terminology" uri="03-terminology.ttl"/>
+<uri name="https://example.org/taya/ontology/04-legal" uri="04-legal.ttl"/>
+<uri name="https://example.org/taya/ontology/05-alignments" uri="05-alignments.ttl"/>
+<uri name="https://example.org/taya/ontology/06-reception-bridge" uri="06-reception-bridge.ttl"/>
+<uri name="https://example.org/taya/ontology/foundation" uri="foundation.ttl"/>
+</catalog>

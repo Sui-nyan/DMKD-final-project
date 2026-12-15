@@ -1,0 +1,151 @@
+{
+  "houseId": "HOUSE-A",
+  "sourceId": "SRC-A-USER-RECEPTION-20261214",
+  "objects": 39,
+  "newRevisions": 0,
+  "pendingClaims": [
+    {
+      "markerId": "REC-C01",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-C03",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-C04-P01",
+      "field": "storage",
+      "reason": "此面板後方用途及容量待確認；板件本身沒有收納容積。"
+    },
+    {
+      "markerId": "REC-C04-P01",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-C05-D02",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-E01",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-E02",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-S01",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-F02",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O01",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O06",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O08",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O09",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O10",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-O11",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-B05",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-B07",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "REC-B08",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    },
+    {
+      "markerId": "A-S01-L02",
+      "field": "backgroundKnowledge",
+      "reason": "包含推測、替代材質／型號、條件式功能或需另核對的安全／授權／等級主張；不發布為確定事實。"
+    }
+  ],
+  "identityMerges": 0,
+  "salePolicyChanged": false,
+  "reviewIssues": [
+    {
+      "markerIds": [
+        "REC-C05",
+        "REC-C05-D01",
+        "REC-C05-D02",
+        "REC-C05-D03",
+        "REC-C05-D04"
+      ],
+      "issue": "抽屜內高合計73cm，相對櫃體外高78cm僅餘5cm；板厚、滑軌與間隙需核對。保留使用者尺寸，但不保證整組相容。"
+    },
+    {
+      "markerIds": [
+        "REC-C04-D01"
+      ],
+      "issue": "54×50×12cm幾何包絡為32.4L，提供容量約30L；兩者分開保存，不強制相等。"
+    },
+    {
+      "markerIds": [
+        "REC-FR01"
+      ],
+      "issue": "冷藏190L＋冷凍75L=265L，位於總容量260–280L範圍；不當成精確280L。"
+    },
+    {
+      "markerIds": [
+        "REC-B08",
+        "A-S02-L01"
+      ],
+      "issue": "疑似同組吊燈，不代表同一個燈具實體；保留各自ID，不合併。"
+    },
+    {
+      "markerIds": [
+        "REC-E02"
+      ],
+      "issue": "耐熱性能不代表煮後可觸碰；餘熱與擦拭條件仍須原廠手冊確認。"
+    },
+    {
+      "markerIds": [
+        "REC-B05",
+        "REC-O06"
+      ],
+      "issue": "出口燈或品牌立牌不能單獨證明法規合規或正式授權。"
+    }
+  ],
+  "currentClaims": 156,
+  "confirmedClaims": 137
+}

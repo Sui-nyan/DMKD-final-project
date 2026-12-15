@@ -1,0 +1,2351 @@
+{
+  "passed": true,
+  "checks": {
+    "unique_all_house_ids": true,
+    "four_b_capture_points_not_four_independent_rooms": true,
+    "all_b_objects_scoped_and_observed": true,
+    "all_b_actual_spaces_unconfirmed": true,
+    "media_not_physical_or_fake_video": true,
+    "all_combined_references_house_safe": true,
+    "pending_b_identities_separate": true,
+    "virtual_links_only_inside_house": true,
+    "no_cross_house_id_union": true,
+    "all_b_profiles_exist": true,
+    "role_policy_sources_dimensions_and_storage_math": true,
+    "confirmed_fields_not_overwritten_by_examples": true,
+    "fifty_customer_questions": true,
+    "multiple_b_ovens_clarify_without_a": true,
+    "chosen_candidate_resolves_repeated_navigation": true,
+    "selected_b_oven_routes_to_kitchen": true,
+    "b_closets_disambiguate": true,
+    "cross_house_object_rejected": true,
+    "cross_house_scene_rejected": true,
+    "missing_b_fridge_not_replaced_with_a": true,
+    "a_navigation_still_only_a": true,
+    "b_decoration_list_scope": true,
+    "b_furniture_list_scope": true,
+    "malformed_cross_house_observation_rejected": true,
+    "combined_rdf_jsonld_equivalent": true,
+    "separate_b_iris": true,
+    "houses_explicitly_different": true,
+    "combined_nine_scenes": true,
+    "combined_100_questions": true,
+    "combined_shacl_conforms": true
+  },
+  "houseB": {
+    "markers": 174,
+    "observations": 174,
+    "scenes": 4,
+    "media": 7,
+    "identityReviews": 5,
+    "gaps": 16,
+    "roles": {
+      "decoration": 56,
+      "furniture": 9,
+      "storage": 64,
+      "equipment": 14,
+      "fixture": 24,
+      "component": 7
+    }
+  },
+  "customerQuestions": [
+    {
+      "id": "CQ-B-001",
+      "question": "全部擺設有哪些？",
+      "passed": true,
+      "answer": {
+        "status": "scenario_list",
+        "message": "依專案暫定分類列出標記；不是已去重交屋清單。\nB-S01-O01 雙色圓肚玻璃花器\nB-S01-O02 花器內乾燥枝條\nB-S01-O03 有蓋透明展示罐\nB-S01-O04 深色展示瓶\nB-S01-G01 藍色矮玻璃杯第1單元\nB-S01-G02 藍色矮玻璃杯第2單元\nB-S01-O05 工作檯香料罐展示組\nB-S01-O06 攪拌機左側資訊立牌\nB-S01-O07 隔牆左側抽象畫\nB-S01-O08 隔牆右側小型畫作\nB-S01-O09 會客桌花器\nB-S01-O10 會客桌插花\nB-S01-O11 靠牆地面大型抽象畫\nB-S02-O01 中島深色橢圓托盤\nB-S02-G01 中島透明細長高腳杯第1單元\nB-S02-G02 中島透明細長高腳杯第2單元\nB-S02-O02 中島細長玻璃花器\nB-S02-O03 細長花器內枝條\nB-S02-O04 中島水果盤\nB-S02-O05 水果盤展示水果組\nB-S02-O06 遠側爐面金屬有蓋鍋\nB-S02-O07 遠側爐面紅色鍋\nB-S02-O08 遠側工作檯透明有蓋罐\nB-S02-O09 深灰框工作檯金屬蒸鍋\nB-S02-O10 深灰框工作檯平底鍋\nB-S02-O11 深灰框工作檯麵包狀擺設\nB-S03-O01 近景深身金屬有蓋鍋\nB-S03-O02 近景圓頂蓋金屬炒鍋\nB-S03-J01 展示層架澆水壺第1單元\nB-S03-J02 展示層架澆水壺第2單元\nB-S03-J03 展示層架澆水壺第3單元\nB-S03-O03 層架內黑色淺盤\nB-S03-O04 黑色圓柱展示桶\nB-S03-O05 紅色圓柱展示桶\nB-S03-P01 設備牆上方相框第1單元\nB-S03-P02 設備牆上方相框第2單元\nB-S03-P03 設備牆上方相框第3單元\nB-S03-O06 長層架乾燥花器\nB-S03-O07 玻璃水果碗\nB-S03-O08 水果碗展示水果組\nB-S03-O09 中島金屬疊鍋展示組\nB-S04-O01 中央草編收納籃\nB-S04-O02 黃色展示提袋\nB-S04-B01 玻璃櫃內橘色展示盒第1單元\nB-S04-B02 玻璃櫃內橘色展示盒第2單元\nB-S04-B03 玻璃櫃內橘色展示盒第3單元\nB-S04-O03 右側開放櫃橘色展示盒\nB-S04-O04 玻璃衣櫃內深色展示衣物\nB-S04-O05 靠走道淺色展示衣物\nB-S04-O06 右側開放衣櫃衣架\nB-S04-O07 窗側高枝展示植物\nB-S04-O08 高枝植物編紋花盆\nB-S04-O09 窗側低矮展示植物\nB-S04-O10 低矮植物花盆\nB-S04-O11 開放衣櫃底部鞋狀擺設\nB-S04-O12 開放衣櫃檯面小相框",
+        "objectIds": [
+          "B-S01-O01",
+          "B-S01-O02",
+          "B-S01-O03",
+          "B-S01-O04",
+          "B-S01-G01",
+          "B-S01-G02",
+          "B-S01-O05",
+          "B-S01-O06",
+          "B-S01-O07",
+          "B-S01-O08",
+          "B-S01-O09",
+          "B-S01-O10",
+          "B-S01-O11",
+          "B-S02-O01",
+          "B-S02-G01",
+          "B-S02-G02",
+          "B-S02-O02",
+          "B-S02-O03",
+          "B-S02-O04",
+          "B-S02-O05",
+          "B-S02-O06",
+          "B-S02-O07",
+          "B-S02-O08",
+          "B-S02-O09",
+          "B-S02-O10",
+          "B-S02-O11",
+          "B-S03-O01",
+          "B-S03-O02",
+          "B-S03-J01",
+          "B-S03-J02",
+          "B-S03-J03",
+          "B-S03-O03",
+          "B-S03-O04",
+          "B-S03-O05",
+          "B-S03-P01",
+          "B-S03-P02",
+          "B-S03-P03",
+          "B-S03-O06",
+          "B-S03-O07",
+          "B-S03-O08",
+          "B-S03-O09",
+          "B-S04-O01",
+          "B-S04-O02",
+          "B-S04-B01",
+          "B-S04-B02",
+          "B-S04-B03",
+          "B-S04-O03",
+          "B-S04-O04",
+          "B-S04-O05",
+          "B-S04-O06",
+          "B-S04-O07",
+          "B-S04-O08",
+          "B-S04-O09",
+          "B-S04-O10",
+          "B-S04-O11",
+          "B-S04-O12"
+        ],
+        "notice": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。"
+      }
+    },
+    {
+      "id": "CQ-B-002",
+      "question": "哪些家具會隨屋交付？",
+      "passed": true,
+      "answer": {
+        "status": "scenario_list",
+        "message": "依專案暫定分類列出標記；不是已去重交屋清單。\nB-S01-F01 黃框淺色會客沙發\nB-S01-F02 黑色長方形會客桌\nB-S02-F01 中島黑色圓背椅第1單元\nB-S02-F02 中島黑色圓背椅第2單元\nB-S02-F03 大客廳淺灰色沙發組\nB-S03-F01 木色洽談餐桌\nB-S03-CH01 餐桌深色編織紋靠背椅第1單元\nB-S03-CH02 餐桌深色編織紋靠背椅第2單元\nB-S04-F01 更衣間中央島櫃檯",
+        "objectIds": [
+          "B-S01-F01",
+          "B-S01-F02",
+          "B-S02-F01",
+          "B-S02-F02",
+          "B-S02-F03",
+          "B-S03-F01",
+          "B-S03-CH01",
+          "B-S03-CH02",
+          "B-S04-F01"
+        ],
+        "notice": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。"
+      }
+    },
+    {
+      "id": "CQ-B-003",
+      "question": "這間房家具總價多少？",
+      "passed": true,
+      "answer": {
+        "status": "aggregation_blocked",
+        "message": "尚有未去重標記及整體／部件重疊，且價格、容積含生成示例，不能加總為本屋總價或總容量。"
+      }
+    },
+    {
+      "id": "CQ-B-004",
+      "question": "中島花器是擺設嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-O01",
+          "canonicalId": "B-S01-O01",
+          "label": "雙色圓肚玻璃花器",
+          "anchor": "中島靠工作檯一側",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-CLASSIFICATION",
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n擺設\nshowroomDecoration\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "classification": {
+            "value": "decoration",
+            "status": "inferredRole",
+            "sourceId": "SRC-B-CLASSIFICATION",
+            "note": "依既有標記與用途暫分；裝飾性吊燈仍是照明配備，非活動擺設。",
+            "assertionId": "KP-B-S01-O01-classification",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "purpose": {
+            "value": "showroomDecoration",
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "",
+            "assertionId": "KP-B-S01-O01-purpose",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S01-O01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-O01"
+      }
+    },
+    {
+      "id": "CQ-B-005",
+      "question": "花器會一起賣嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-O01",
+          "canonicalId": "B-S01-O01",
+          "label": "雙色圓肚玻璃花器",
+          "anchor": "中島靠工作檯一側",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S01-O01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-O01"
+      }
+    },
+    {
+      "id": "CQ-B-006",
+      "question": "乾燥枝條會隨屋交屋嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-O02",
+          "canonicalId": "B-S01-O02",
+          "label": "花器內乾燥枝條",
+          "anchor": "雙色花器內",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S01-O02-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-O02"
+      }
+    },
+    {
+      "id": "CQ-B-007",
+      "question": "黃色提袋可以帶走嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-O02",
+          "canonicalId": "B-S04-O02",
+          "label": "黃色展示提袋",
+          "anchor": "窗側黑框掛衣架檯面",
+          "sceneId": "B-SC04",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S04-O02-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-O02"
+      }
+    },
+    {
+      "id": "CQ-B-008",
+      "question": "衣櫃裡展示衣物會一起賣嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-O04",
+          "canonicalId": "B-S04-O04",
+          "label": "玻璃衣櫃內深色展示衣物",
+          "anchor": "玻璃櫃右半掛衣桿",
+          "sceneId": "B-SC04",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S04-O04-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-O04"
+      }
+    },
+    {
+      "id": "CQ-B-009",
+      "question": "牆上的畫是裝飾嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-O07",
+          "canonicalId": "B-S01-O07",
+          "label": "隔牆左側抽象畫",
+          "anchor": "會客區右側隔牆較大畫框",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-CLASSIFICATION",
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n擺設\nshowroomDecoration\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "classification": {
+            "value": "decoration",
+            "status": "inferredRole",
+            "sourceId": "SRC-B-CLASSIFICATION",
+            "note": "依既有標記與用途暫分；裝飾性吊燈仍是照明配備，非活動擺設。",
+            "assertionId": "KP-B-S01-O07-classification",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "purpose": {
+            "value": "showroomDecoration",
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "",
+            "assertionId": "KP-B-S01-O07-purpose",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S01-O07-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-O07"
+      }
+    },
+    {
+      "id": "CQ-B-010",
+      "question": "金屬鍋會附送一起賣嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-O01",
+          "canonicalId": "B-S03-O01",
+          "label": "近景深身金屬有蓋鍋",
+          "anchor": "近景爐具靠窗端左側",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n展示屋裝飾，不隨屋出售",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": false,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-DECOR",
+              "meaning": "展示屋裝飾，不隨屋出售"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S03-O01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-O01"
+      }
+    },
+    {
+      "id": "CQ-B-011",
+      "question": "黃框沙發會一起賣嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F01",
+          "canonicalId": "B-S01-F01",
+          "label": "黃框淺色會客沙發",
+          "anchor": "遠側地毯與展示書櫃之間",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n依本專案設定隨實體房屋交付；不是單獨追加收費承諾",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": true,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-FURNITURE",
+              "meaning": "依本專案設定隨實體房屋交付；不是單獨追加收費承諾"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S01-F01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F01"
+      }
+    },
+    {
+      "id": "CQ-B-012",
+      "question": "沙發的估價？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F01",
+          "canonicalId": "B-S01-F01",
+          "label": "黃框淺色會客沙發",
+          "anchor": "遠側地毯與展示書櫃之間",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$25,000–60,000；非市場報價，不是額外售價。",
+        "knowledge": {
+          "valuation": {
+            "value": {
+              "minTwd": 25000,
+              "maxTwd": 60000,
+              "currency": "TWD",
+              "basis": "fictionalPlanningAllowance",
+              "includesInstallation": null,
+              "includesTax": null,
+              "isAdditionalCharge": false
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
+            "assertionId": "KP-B-S01-F01-valuation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F01"
+      }
+    },
+    {
+      "id": "CQ-B-013",
+      "question": "沙發大小？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F01",
+          "canonicalId": "B-S01-F01",
+          "label": "黃框淺色會客沙發",
+          "anchor": "遠側地毯與展示書櫃之間",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：220×90×85 cm。",
+        "knowledge": {
+          "dimensions": {
+            "value": {
+              "widthCm": 220,
+              "depthCm": 90,
+              "heightCm": 85
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "人工選定的示例規格；不是從 360 影像量測。",
+            "assertionId": "KP-B-S01-F01-dimensions",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F01"
+      }
+    },
+    {
+      "id": "CQ-B-014",
+      "question": "沙發如何使用？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F01",
+          "canonicalId": "B-S01-F01",
+          "label": "黃框淺色會客沙發",
+          "anchor": "遠側地毯與展示書櫃之間",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n置於平整地面並確認腳座固定。\n正常坐姿使用；不站立或在扶手跳躍，清潔方式需先確認布料。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "置於平整地面並確認腳座固定。",
+              "正常坐姿使用；不站立或在扶手跳躍，清潔方式需先確認布料。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S01-F01-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F01"
+      }
+    },
+    {
+      "id": "CQ-B-015",
+      "question": "沙發怎麼清潔？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F01",
+          "canonicalId": "B-S01-F01",
+          "label": "黃框淺色會客沙發",
+          "anchor": "遠側地毯與展示書櫃之間",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+        "knowledge": {
+          "maintenance": {
+            "value": "以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S01-F01-maintenance",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F01"
+      }
+    },
+    {
+      "id": "CQ-B-016",
+      "question": "會客桌估價？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F02",
+          "canonicalId": "B-S01-F02",
+          "label": "黑色長方形會客桌",
+          "anchor": "黃框沙發旁、三盞吊燈下",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$12,000–30,000；非市場報價，不是額外售價。",
+        "knowledge": {
+          "valuation": {
+            "value": {
+              "minTwd": 12000,
+              "maxTwd": 30000,
+              "currency": "TWD",
+              "basis": "fictionalPlanningAllowance",
+              "includesInstallation": null,
+              "includesTax": null,
+              "isAdditionalCharge": false
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
+            "assertionId": "KP-B-S01-F02-valuation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F02"
+      }
+    },
+    {
+      "id": "CQ-B-017",
+      "question": "會客桌尺寸？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F02",
+          "canonicalId": "B-S01-F02",
+          "label": "黑色長方形會客桌",
+          "anchor": "黃框沙發旁、三盞吊燈下",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：160×80×75 cm。",
+        "knowledge": {
+          "dimensions": {
+            "value": {
+              "widthCm": 160,
+              "depthCm": 80,
+              "heightCm": 75
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "人工選定的示例規格；不是從 360 影像量測。",
+            "assertionId": "KP-B-S01-F02-dimensions",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F02"
+      }
+    },
+    {
+      "id": "CQ-B-018",
+      "question": "會客桌怎麼使用？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-F02",
+          "canonicalId": "B-S01-F02",
+          "label": "黑色長方形會客桌",
+          "anchor": "黃框沙發旁、三盞吊燈下",
+          "sceneId": "B-SC01",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n檢查桌腳及連接件穩定。\n一般洽談或用餐；熱器皿加隔熱墊，不站上桌面。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "檢查桌腳及連接件穩定。",
+              "一般洽談或用餐；熱器皿加隔熱墊，不站上桌面。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S01-F02-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-F02"
+      }
+    },
+    {
+      "id": "CQ-B-019",
+      "question": "黑色圓背椅隨屋交付嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S02-F01",
+          "canonicalId": "B-S02-F01",
+          "label": "中島黑色圓背椅第1單元",
+          "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+          "sceneId": "B-SC02",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED",
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n依本專案設定隨實體房屋交付；不是單獨追加收費承諾\ndelivery：待確認\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": true,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-FURNITURE",
+              "meaning": "依本專案設定隨實體房屋交付；不是單獨追加收費承諾"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S02-F01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "delivery": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-POLICY",
+            "note": "交付日期、搬運費及安裝責任待確認。",
+            "assertionId": "KP-B-S02-F01-delivery",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "relocation": {
+            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S02-F01-relocation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S02-F01"
+      }
+    },
+    {
+      "id": "CQ-B-020",
+      "question": "黑色圓背椅估價？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S02-F01",
+          "canonicalId": "B-S02-F01",
+          "label": "中島黑色圓背椅第1單元",
+          "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+          "sceneId": "B-SC02",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$3,000–9,000；非市場報價，不是額外售價。",
+        "knowledge": {
+          "valuation": {
+            "value": {
+              "minTwd": 3000,
+              "maxTwd": 9000,
+              "currency": "TWD",
+              "basis": "fictionalPlanningAllowance",
+              "includesInstallation": null,
+              "includesTax": null,
+              "isAdditionalCharge": false
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
+            "assertionId": "KP-B-S02-F01-valuation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S02-F01"
+      }
+    },
+    {
+      "id": "CQ-B-021",
+      "question": "椅子寬度與高度？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S02-F01",
+          "canonicalId": "B-S02-F01",
+          "label": "中島黑色圓背椅第1單元",
+          "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+          "sceneId": "B-SC02",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：55×55×85 cm。",
+        "knowledge": {
+          "dimensions": {
+            "value": {
+              "widthCm": 55,
+              "depthCm": 55,
+              "heightCm": 85
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "人工選定的示例規格；不是從 360 影像量測。",
+            "assertionId": "KP-B-S02-F01-dimensions",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S02-F01"
+      }
+    },
+    {
+      "id": "CQ-B-022",
+      "question": "椅子如何使用？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S02-F01",
+          "canonicalId": "B-S02-F01",
+          "label": "中島黑色圓背椅第1單元",
+          "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+          "sceneId": "B-SC02",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n放置在平整地面並檢查腳座穩定。\n正常坐姿使用，不站立或攀爬；靠背、扶手不作座面。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "放置在平整地面並檢查腳座穩定。",
+              "正常坐姿使用，不站立或攀爬；靠背、扶手不作座面。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S02-F01-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S02-F01"
+      }
+    },
+    {
+      "id": "CQ-B-023",
+      "question": "椅子承重幾公斤？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S02-F01",
+          "canonicalId": "B-S02-F01",
+          "label": "中島黑色圓背椅第1單元",
+          "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+          "sceneId": "B-SC02",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-CLASSIFICATION"
+        ],
+        "status": "scenario_answer",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nloadLimit：待確認",
+        "knowledge": {
+          "loadLimit": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-CLASSIFICATION",
+            "note": "未取得承重測試與原廠資料，不生成安全承重值。",
+            "assertionId": "KP-B-S02-F01-loadLimit",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S02-F01"
+      }
+    },
+    {
+      "id": "CQ-B-024",
+      "question": "餐桌可搬動嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-F01",
+          "canonicalId": "B-S03-F01",
+          "label": "木色洽談餐桌",
+          "anchor": "黑紅展示桶後方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "knowledge": {
+          "relocation": {
+            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S03-F01-relocation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-F01"
+      }
+    },
+    {
+      "id": "CQ-B-025",
+      "question": "餐桌材質？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-F01",
+          "canonicalId": "B-S03-F01",
+          "label": "木色洽談餐桌",
+          "anchor": "黑紅展示桶後方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-CLASSIFICATION"
+        ],
+        "status": "scenario_answer",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nmaterial：待確認",
+        "knowledge": {
+          "material": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-CLASSIFICATION",
+            "note": "不由外觀判定材質。",
+            "assertionId": "KP-B-S03-F01-material",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-F01"
+      }
+    },
+    {
+      "id": "CQ-B-026",
+      "question": "餐桌需要多少淨空？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-F01",
+          "canonicalId": "B-S03-F01",
+          "label": "木色洽談餐桌",
+          "anchor": "黑紅展示桶後方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n{\"recommendedCm\": 90, \"basis\": \"示例使用通道；尚未量測現場通道，非無障礙或法規符合性判定。\"}",
+        "knowledge": {
+          "clearance": {
+            "value": {
+              "recommendedCm": 90,
+              "basis": "示例使用通道；尚未量測現場通道，非無障礙或法規符合性判定。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S03-F01-clearance",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-F01"
+      }
+    },
+    {
+      "id": "CQ-B-027",
+      "question": "家具保固多久？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-F01",
+          "canonicalId": "B-S03-F01",
+          "label": "木色洽談餐桌",
+          "anchor": "黑紅展示桶後方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nwarranty：待確認",
+        "knowledge": {
+          "warranty": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-POLICY",
+            "note": "保固年限、負責廠商與起算日待提供。",
+            "assertionId": "KP-B-S03-F01-warranty",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-F01"
+      }
+    },
+    {
+      "id": "CQ-B-028",
+      "question": "家具交付時間與搬運費？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-F01",
+          "canonicalId": "B-S03-F01",
+          "label": "木色洽談餐桌",
+          "anchor": "黑紅展示桶後方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED",
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\ndelivery：待確認\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "knowledge": {
+          "delivery": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-POLICY",
+            "note": "交付日期、搬運費及安裝責任待確認。",
+            "assertionId": "KP-B-S03-F01-delivery",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "relocation": {
+            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S03-F01-relocation",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-F01"
+      }
+    },
+    {
+      "id": "CQ-B-029",
+      "question": "上櫃如何打開？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-U01",
+          "canonicalId": "B-S01-U01",
+          "label": "檯面左段白色上櫃門面第1單元",
+          "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第1單元",
+          "sceneId": "B-SC01",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認門前淨空，緩慢開啟可操作門片。\n常用輕物放可及處；不可踩家具取物，層板及鉸鏈規格待確認。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "確認門前淨空，緩慢開啟可操作門片。",
+              "常用輕物放可及處；不可踩家具取物，層板及鉸鏈規格待確認。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S01-U01-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-U01"
+      }
+    },
+    {
+      "id": "CQ-B-030",
+      "question": "上櫃外部尺寸？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-U01",
+          "canonicalId": "B-S01-U01",
+          "label": "檯面左段白色上櫃門面第1單元",
+          "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第1單元",
+          "sceneId": "B-SC01",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：60×35×70 cm。",
+        "knowledge": {
+          "dimensions": {
+            "value": {
+              "widthCm": 60,
+              "depthCm": 35,
+              "heightCm": 70
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "假設整個收納單元的外包絡，不是已確認門片厚度或櫃體分箱。",
+            "assertionId": "KP-B-S01-U01-dimensions",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-U01"
+      }
+    },
+    {
+      "id": "CQ-B-031",
+      "question": "上櫃的可容納空間？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S01-U01",
+          "canonicalId": "B-S01-U01",
+          "label": "檯面左段白色上櫃門面第1單元",
+          "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第1單元",
+          "sceneId": "B-SC01",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×30×62 cm；包絡 104.16 L，規劃可用約 78.12 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "upperModule",
+              "innerWidthCm": 56,
+              "innerDepthCm": 30,
+              "innerHeightCm": 62,
+              "envelopeLitres": 104.16,
+              "usableFactor": 0.75,
+              "planningUsableLitres": 78.12,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S01-U01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S01-U01"
+      }
+    },
+    {
+      "id": "CQ-B-032",
+      "question": "玻璃衣櫃容量幾公升？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-033",
+      "question": "衣櫃如何使用？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認門前無人與障礙後，握把手緩開門。\n較重物放低處，小物分類；實際開門方向、拉籃與防傾倒固定需依現場確認。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "確認門前無人與障礙後，握把手緩開門。",
+              "較重物放低處，小物分類；實際開門方向、拉籃與防傾倒固定需依現場確認。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-C01-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-034",
+      "question": "衣櫃會一起賣嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-POLICY"
+        ],
+        "status": "scenario_answer",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n隨屋出售範圍尚未指定，不從外觀或固定方式推定",
+        "knowledge": {
+          "sale": {
+            "value": {
+              "included": null,
+              "scope": "HOUSE-B-demo-handover",
+              "policyId": "POL-B-PENDING",
+              "meaning": "隨屋出售範圍尚未指定，不從外觀或固定方式推定"
+            },
+            "status": "projectPolicy",
+            "sourceId": "SRC-B-POLICY",
+            "note": "使用者設定的展示情境；不是實際買賣契約。分類仍待人工核對。",
+            "assertionId": "KP-B-S04-C01-sale",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-035",
+      "question": "衣櫃層板能調整嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-036",
+      "question": "衣櫃承重幾公斤？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-037",
+      "question": "衣櫃有拉籃嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-038",
+      "question": "衣櫃開啟方向？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-039",
+      "question": "衣櫃抽屜內徑？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-D01",
+          "canonicalId": "B-S04-D01",
+          "label": "玻璃衣櫃中央抽屜第1單元",
+          "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "singleDrawer",
+              "innerWidthCm": 52,
+              "innerDepthCm": 45,
+              "innerHeightCm": 12,
+              "envelopeLitres": 28.08,
+              "usableFactor": 0.85,
+              "planningUsableLitres": 23.87,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-D01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-D01"
+      }
+    },
+    {
+      "id": "CQ-B-040",
+      "question": "衣櫃抽屜如何操作？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-D01",
+          "canonicalId": "B-S04-D01",
+          "label": "玻璃衣櫃中央抽屜第1單元",
+          "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認前方淨空後，握把手緩慢拉出單一抽屜。\n小物均勻放置，關閉前確認物品未突出；滑軌型式、伸出長度與承重待確認。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "確認前方淨空後，握把手緩慢拉出單一抽屜。",
+              "小物均勻放置，關閉前確認物品未突出；滑軌型式、伸出長度與承重待確認。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-D01-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-D01"
+      }
+    },
+    {
+      "id": "CQ-B-041",
+      "question": "衣櫃抽屜滑軌哪一種？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-D01",
+          "canonicalId": "B-S04-D01",
+          "label": "玻璃衣櫃中央抽屜第1單元",
+          "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "singleDrawer",
+              "innerWidthCm": 52,
+              "innerDepthCm": 45,
+              "innerHeightCm": 12,
+              "envelopeLitres": 28.08,
+              "usableFactor": 0.85,
+              "planningUsableLitres": 23.87,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-D01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-D01"
+      }
+    },
+    {
+      "id": "CQ-B-042",
+      "question": "開放層架適合放什麼？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-S01",
+          "canonicalId": "B-S04-S01",
+          "label": "窗側黑框開放掛衣層架",
+          "anchor": "黃色提袋上方黑色橫架",
+          "sceneId": "B-SC04",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。\n易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。",
+        "knowledge": {
+          "suitableContents": {
+            "value": [
+              "一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-S01-suitableContents",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "unsuitableContents": {
+            "value": [
+              "易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-S01-unsuitableContents",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-S01"
+      }
+    },
+    {
+      "id": "CQ-B-043",
+      "question": "置物櫃不能放什麼？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C08",
+          "canonicalId": "B-S04-C08",
+          "label": "窗側木紋抽屜櫃單元",
+          "anchor": "黃色提袋旁、鏡面左側木紋櫃",
+          "sceneId": "B-SC04",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。\n易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。",
+        "knowledge": {
+          "suitableContents": {
+            "value": [
+              "一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-C08-suitableContents",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "unsuitableContents": {
+            "value": [
+              "易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-C08-unsuitableContents",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C08"
+      }
+    },
+    {
+      "id": "CQ-B-044",
+      "question": "衣櫃怎麼保養？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+        "knowledge": {
+          "maintenance": {
+            "value": "以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-C01-maintenance",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-045",
+      "question": "衣櫃前需要多少通道淨空？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n{\"recommendedCm\": 90, \"basis\": \"示例操作通道；門寬、抽出長度與現場淨空均待量測。\"}",
+        "knowledge": {
+          "clearance": {
+            "value": {
+              "recommendedCm": 90,
+              "basis": "示例操作通道；門寬、抽出長度與現場淨空均待量測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "",
+            "assertionId": "KP-B-S04-C01-clearance",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-046",
+      "question": "櫃子總容量可以加總嗎？",
+      "passed": true,
+      "answer": {
+        "status": "aggregation_blocked",
+        "message": "尚有未去重標記及整體／部件重疊，且價格、容積含生成示例，不能加總為本屋總價或總容量。"
+      }
+    },
+    {
+      "id": "CQ-B-047",
+      "question": "衣櫃放得下大行李箱嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S04-C01",
+          "canonicalId": "B-S04-C01",
+          "label": "黑框玻璃衣櫃門面第1單元",
+          "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+          "sceneId": "B-SC04",
+          "status": "boundaryProvisional"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。\n請提供物品含把手的最大外寬、外深及高度，並量測櫃門開口與實際分隔，才能進一步核對；不能只看示例公升數。",
+        "knowledge": {
+          "storage": {
+            "value": {
+              "template": "tallCabinet",
+              "innerWidthCm": 56,
+              "innerDepthCm": 54,
+              "innerHeightCm": 190,
+              "envelopeLitres": 574.56,
+              "usableFactor": 0.7,
+              "planningUsableLitres": 402.19,
+              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
+              "compartmentCount": null,
+              "shelfAdjustable": null,
+              "openingDirection": null,
+              "hardwareType": null,
+              "loadLimitKg": null,
+              "capacityBasis": "hypotheticalModuleNotMeasured",
+              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+            },
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
+            "assertionId": "KP-B-S04-C01-storage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S04-C01"
+      }
+    },
+    {
+      "id": "CQ-B-048",
+      "question": "為什麼更衣間沒有看到烤箱？",
+      "passed": true,
+      "answer": {
+        "status": "navigation_clarify",
+        "houseId": "HOUSE-B",
+        "message": "同一房屋有多個候選物件，請先選擇哪一個；待確認同一性的標記仍分開。",
+        "candidates": [
+          {
+            "id": "B-S01-E02",
+            "canonicalId": "B-S01-E02",
+            "label": "左側嵌入式烤箱",
+            "anchor": "右側白色高櫃的兩台黑色設備中左側；爐腔與烤架外觀可辨",
+            "houseId": "HOUSE-B",
+            "objectStatus": "visuallyObserved",
+            "destinations": [
+              {
+                "sceneId": "B-SC01",
+                "label": "會客廳",
+                "url": "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9?index=1",
+                "houseId": "HOUSE-B",
+                "isCurrentScene": false,
+                "navigationKind": "virtualSceneSwitch",
+                "physicalRoute": null,
+                "evidenceObservationIds": [
+                  "OBS-B-S01-E02"
+                ],
+                "sourceIds": [
+                  "SRC-B-TOUR"
+                ]
+              }
+            ]
+          },
+          {
+            "id": "B-S03-E05",
+            "canonicalId": "B-S03-E05",
+            "label": "設備牆右側嵌入式烤箱",
+            "anchor": "三台嵌入設備最右側，可辨烤架腔體",
+            "houseId": "HOUSE-B",
+            "objectStatus": "visuallyObserved",
+            "destinations": [
+              {
+                "sceneId": "B-SC03",
+                "label": "廚房",
+                "url": "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9?index=3",
+                "houseId": "HOUSE-B",
+                "isCurrentScene": false,
+                "navigationKind": "virtualSceneSwitch",
+                "physicalRoute": null,
+                "evidenceObservationIds": [
+                  "OBS-B-S03-E05"
+                ],
+                "sourceIds": [
+                  "SRC-B-TOUR"
+                ]
+              }
+            ]
+          }
+        ],
+        "routes": []
+      }
+    },
+    {
+      "id": "CQ-B-049",
+      "question": "廚房烤箱有使用教學影片嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-E05",
+          "canonicalId": "B-S03-E05",
+          "label": "設備牆右側嵌入式烤箱",
+          "anchor": "三台嵌入設備最右側，可辨烤架腔體",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n先確認實際設備類型、型號與原廠手冊。\n展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。",
+        "knowledge": {
+          "usage": {
+            "value": [
+              "先確認實際設備類型、型號與原廠手冊。",
+              "展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "僅是使用前核對清單，不是此型號的操作程序。",
+            "assertionId": "KP-B-S03-E05-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-E05"
+      }
+    },
+    {
+      "id": "CQ-B-050",
+      "question": "爐具能直接點火嗎？",
+      "passed": true,
+      "answer": {
+        "object": {
+          "id": "B-S03-E02",
+          "canonicalId": "B-S03-E02",
+          "label": "廚房黑色多爐頭爐具",
+          "anchor": "近景金屬煙機下方",
+          "sceneId": "B-SC03",
+          "status": "visuallyObserved"
+        },
+        "sourceIds": [
+          "SRC-B-CLASSIFICATION",
+          "SRC-B-GENERATED"
+        ],
+        "status": "scenario_answer",
+        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\npower：待確認\n先確認實際設備類型、型號與原廠手冊。\n展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。",
+        "knowledge": {
+          "power": {
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-CLASSIFICATION",
+            "note": "電壓、功率、能源種類、插座及迴路需求待型號與安裝資料。",
+            "assertionId": "KP-B-S03-E02-power",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          },
+          "usage": {
+            "value": [
+              "先確認實際設備類型、型號與原廠手冊。",
+              "展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。"
+            ],
+            "status": "generatedExample",
+            "sourceId": "SRC-B-GENERATED",
+            "note": "僅是使用前核對清單，不是此型號的操作程序。",
+            "assertionId": "KP-B-S03-E02-usage",
+            "revision": 1,
+            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "effectiveFrom": null,
+            "supersedes": null,
+            "effectiveUntil": null,
+            "evidence": null,
+            "lifecycleState": "active"
+          }
+        },
+        "media": [],
+        "objectId": "B-S03-E02"
+      }
+    }
+  ],
+  "note": "Visual first inventory with explicit gaps. Test results do not certify all physical objects or actual measurements."
+}

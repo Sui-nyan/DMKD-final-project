@@ -1,0 +1,54 @@
+﻿id,houseId,label,kind,anchor,firstSceneId,actualSpaceId,status,partOf,aliases
+B-S02-E01,HOUSE-B,中央中島金屬色矩形水槽,Sink,高弧形黑色龍頭旁,B-SC02,,visuallyObserved,,水槽
+B-S02-E02,HOUSE-B,中島高弧形深色水龍頭,Faucet,矩形水槽靠工作檯側,B-SC02,,visuallyObserved,,水龍頭
+B-S02-E03,HOUSE-B,中島另一端白色弧形龍頭,Faucet,長方形木色凹槽旁；功能待確認,B-SC02,,visuallyObserved,,水龍頭
+B-S02-T01,HOUSE-B,中央淺色長中島檯面,Surface,金屬水槽、白色龍頭與木色凹槽所在區,B-SC02,,visuallyObserved,,島台 | 檯面
+B-S02-X01,HOUSE-B,水槽右側金屬瀝水架,Accessory,中央矩形水槽內,B-SC02,,visuallyObserved,B-S02-E01,瀝水架
+B-S02-X02,HOUSE-B,中島木色凹槽,Surface,白色龍頭前方,B-SC02,,visuallyObserved,,凹槽
+B-S02-O01,HOUSE-B,中島深色橢圓托盤,DisplayObject,兩支高腳杯與長花器下,B-SC02,,visuallyObserved,,擺設
+B-S02-G01,HOUSE-B,中島透明細長高腳杯第1單元,DisplayObject,橢圓托盤兩側；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,杯子 | 擺設
+B-S02-G02,HOUSE-B,中島透明細長高腳杯第2單元,DisplayObject,橢圓托盤兩側；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,杯子 | 擺設
+B-S02-O02,HOUSE-B,中島細長玻璃花器,DisplayObject,橢圓托盤中央,B-SC02,,visuallyObserved,,花器 | 擺設
+B-S02-O03,HOUSE-B,細長花器內枝條,DisplayObject,中島托盤上,B-SC02,,visuallyObserved,,擺設
+B-S02-O04,HOUSE-B,中島水果盤,DisplayObject,中島另一端、黑色圓背椅旁,B-SC02,,visuallyObserved,,擺設
+B-S02-O05,HOUSE-B,水果盤展示水果組,DisplayAssembly,水果盤內；個數與真偽待確認,B-SC02,,visuallyObserved,,擺設
+B-S02-F01,HOUSE-B,中島黑色圓背椅第1單元,Chair,中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,椅子 | 家具
+B-S02-F02,HOUSE-B,中島黑色圓背椅第2單元,Chair,中島靠沙發側的兩張可辨座椅；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,椅子 | 家具
+B-S02-F03,HOUSE-B,大客廳淺灰色沙發組,Sofa,藍灰櫃牆前方；連續靠背視為一組、分件待核對,B-SC02,,visuallyObserved,,沙發 | 家具
+B-S02-C01,HOUSE-B,藍灰櫃牆高櫃門面第1單元,CabinetFront,沙發後方左右兩組長把手門面；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,高櫃 | 置物櫃 | 櫃子
+B-S02-C02,HOUSE-B,藍灰櫃牆高櫃門面第2單元,CabinetFront,沙發後方左右兩組長把手門面；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,高櫃 | 置物櫃 | 櫃子
+B-S02-C03,HOUSE-B,藍灰櫃牆高櫃門面第3單元,CabinetFront,沙發後方左右兩組長把手門面；按本面視角由左至右第3單元,B-SC02,,boundaryProvisional,,高櫃 | 置物櫃 | 櫃子
+B-S02-C04,HOUSE-B,藍灰櫃牆高櫃門面第4單元,CabinetFront,沙發後方左右兩組長把手門面；按本面視角由左至右第4單元,B-SC02,,boundaryProvisional,,高櫃 | 置物櫃 | 櫃子
+B-S02-S01,HOUSE-B,櫃牆中央長展示層架第1單元,Shelf,兩組藍灰高櫃之間；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,置物架 | 櫃子
+B-S02-S02,HOUSE-B,櫃牆中央長展示層架第2單元,Shelf,兩組藍灰高櫃之間；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,置物架 | 櫃子
+B-S02-N01,HOUSE-B,櫃牆窄型開放層架第1單元,Shelf,藍灰高櫃兩側的窄型書格；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,置物架 | 櫃子
+B-S02-N02,HOUSE-B,櫃牆窄型開放層架第2單元,Shelf,藍灰高櫃兩側的窄型書格；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,置物架 | 櫃子
+B-S02-L01,HOUSE-B,大客廳金色放射狀吊燈第1單元,Light,沙發與藍灰櫃牆上方；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,吊燈
+B-S02-L02,HOUSE-B,大客廳金色放射狀吊燈第2單元,Light,沙發與藍灰櫃牆上方；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,吊燈
+B-S02-L03,HOUSE-B,窗側深色落地燈,Light,沙發靠落地窗一端,B-SC02,,visuallyObserved,,落地燈
+B-S02-W01,HOUSE-B,大客廳落地窗組,Window,藍灰櫃牆右側；窗扇與玻璃分片另待核對,B-SC02,,visuallyObserved,,窗戶
+B-S02-E04,HOUSE-B,遠側金屬煙囪式抽油煙機,RangeHood,木色下櫃展示廚具爐面上方,B-SC02,,visuallyObserved,,抽油煙機
+B-S02-E05,HOUSE-B,遠側木色廚具黑色爐具,Cooktop,金屬煙囪煙機下方,B-SC02,,visuallyObserved,,爐具 | 爐面
+B-S02-E06,HOUSE-B,遠側工作檯深色水槽,Sink,木色下櫃長檯左側,B-SC02,,visuallyObserved,,水槽
+B-S02-E07,HOUSE-B,遠側工作檯低位水龍頭,Faucet,木色長檯左側水槽旁,B-SC02,,visuallyObserved,,水龍頭
+B-S02-U01,HOUSE-B,遠側亮面上櫃門面第1單元,CabinetFront,木色廚具左段上方；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,上櫃 | 置物櫃 | 櫃子
+B-S02-U02,HOUSE-B,遠側亮面上櫃門面第2單元,CabinetFront,木色廚具左段上方；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,上櫃 | 置物櫃 | 櫃子
+B-S02-U03,HOUSE-B,遠側亮面上櫃門面第3單元,CabinetFront,木色廚具左段上方；按本面視角由左至右第3單元,B-SC02,,boundaryProvisional,,上櫃 | 置物櫃 | 櫃子
+B-S02-U04,HOUSE-B,遠側亮面上櫃門面第4單元,CabinetFront,木色廚具左段上方；按本面視角由左至右第4單元,B-SC02,,boundaryProvisional,,上櫃 | 置物櫃 | 櫃子
+B-S02-D01,HOUSE-B,遠側木色下櫃可辨門面第1單元,CabinetFront,木色長工作檯下方；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-D02,HOUSE-B,遠側木色下櫃可辨門面第2單元,CabinetFront,木色長工作檯下方；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-D03,HOUSE-B,遠側木色下櫃可辨門面第3單元,CabinetFront,木色長工作檯下方；按本面視角由左至右第3單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-D04,HOUSE-B,遠側木色下櫃可辨門面第4單元,CabinetFront,木色長工作檯下方；按本面視角由左至右第4單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-D05,HOUSE-B,遠側木色下櫃可辨門面第5單元,CabinetFront,木色長工作檯下方；按本面視角由左至右第5單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-O06,HOUSE-B,遠側爐面金屬有蓋鍋,DisplayObject,遠側煙囪煙機下方爐面左側,B-SC02,,visuallyObserved,,鍋子 | 擺設
+B-S02-O07,HOUSE-B,遠側爐面紅色鍋,DisplayObject,遠側煙囪煙機下方爐面右側,B-SC02,,visuallyObserved,,鍋子 | 擺設
+B-S02-O08,HOUSE-B,遠側工作檯透明有蓋罐,DisplayObject,紅色鍋右側,B-SC02,,visuallyObserved,,罐子 | 擺設
+B-S02-E08,HOUSE-B,深灰框展示廚具水槽,Sink,沙發左側深灰框展示區右端,B-SC02,,visuallyObserved,,水槽
+B-S02-E09,HOUSE-B,深灰框展示廚具黑色龍頭,Faucet,深灰框展示區水槽旁,B-SC02,,visuallyObserved,,水龍頭
+B-S02-K01,HOUSE-B,深灰框展示區白色下櫃門面第1單元,CabinetFront,深灰框工作檯下；按本面視角由左至右第1單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-K02,HOUSE-B,深灰框展示區白色下櫃門面第2單元,CabinetFront,深灰框工作檯下；按本面視角由左至右第2單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-K03,HOUSE-B,深灰框展示區白色下櫃門面第3單元,CabinetFront,深灰框工作檯下；按本面視角由左至右第3單元,B-SC02,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S02-O09,HOUSE-B,深灰框工作檯金屬蒸鍋,DisplayObject,深灰框檯面左側,B-SC02,,visuallyObserved,,鍋子 | 擺設
+B-S02-O10,HOUSE-B,深灰框工作檯平底鍋,DisplayObject,蒸鍋右側,B-SC02,,visuallyObserved,,鍋子 | 擺設
+B-S02-O11,HOUSE-B,深灰框工作檯麵包狀擺設,DisplayObject,深灰框檯面水槽左側,B-SC02,,visuallyObserved,,擺設
+B-S02-T02,HOUSE-B,深灰框展示廚具白色工作檯,Surface,沙發左側深灰框內,B-SC02,,visuallyObserved,,檯面

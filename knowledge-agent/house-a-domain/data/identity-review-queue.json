@@ -1,0 +1,5916 @@
+{
+  "createdAt": "2026-12-13T18:24:48+00:00",
+  "markers": 344,
+  "confirmedBindings": 3,
+  "pending": 341,
+  "items": [
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-FR01",
+      "label": "檯面左側整合式冰箱",
+      "canonicalMarkerId": "REC-FR01",
+      "physicalAssetId": "ASSET-A-FRIDGE-01",
+      "reviewStatus": "confirmedBinding",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "灰色櫃牆檯面左側",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C01",
+      "label": "檯面上方靠冰箱上櫃單元",
+      "canonicalMarkerId": "REC-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C02",
+      "label": "檯面上方中央上櫃單元",
+      "canonicalMarkerId": "REC-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C03",
+      "label": "檯面上方靠烤箱上櫃單元",
+      "canonicalMarkerId": "REC-C03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C04",
+      "label": "檯面下方左側櫃模組",
+      "canonicalMarkerId": "REC-C04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "靠冰箱的下櫃模組",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C05",
+      "label": "檯面下方右側四層抽屜模組",
+      "canonicalMarkerId": "REC-C05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "靠烤箱的下櫃模組",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C07",
+      "label": "烤箱旁收納高櫃",
+      "canonicalMarkerId": "REC-C07",
+      "physicalAssetId": "ASSET-A-TALL-CABINET-01",
+      "reviewStatus": "confirmedBinding",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "烤箱右側窄高櫃",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C04-D01",
+      "label": "左側下櫃上方淺抽",
+      "canonicalMarkerId": "REC-C04-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C04 上方",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C04-P01",
+      "label": "左側下櫃下方大面板",
+      "canonicalMarkerId": "REC-C04-P01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C04 下方",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C05-D01",
+      "label": "右側抽屜櫃第1層抽屜",
+      "canonicalMarkerId": "REC-C05-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C05 由上到下第1層",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C05-D02",
+      "label": "右側抽屜櫃第2層抽屜",
+      "canonicalMarkerId": "REC-C05-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C05 由上到下第2層",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C05-D03",
+      "label": "右側抽屜櫃第3層抽屜",
+      "canonicalMarkerId": "REC-C05-D03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C05 由上到下第3層",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-C05-D04",
+      "label": "右側抽屜櫃第4層抽屜",
+      "canonicalMarkerId": "REC-C05-D04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "REC-C05 由上到下第4層",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-E01",
+      "label": "嵌入式烤箱",
+      "canonicalMarkerId": "REC-E01",
+      "physicalAssetId": "ASSET-A-OVEN-01",
+      "reviewStatus": "confirmedBinding",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆工作檯面右側，收納高櫃左側",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-E02",
+      "label": "黑色玻璃爐面",
+      "canonicalMarkerId": "REC-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "島台靠金屬鍋的一端",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-E03",
+      "label": "黑色單槽水槽",
+      "canonicalMarkerId": "REC-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "島台靠高彈簧式水龍頭的一端",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-E04",
+      "label": "高彈簧式水龍頭",
+      "canonicalMarkerId": "REC-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "黑色水槽旁",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-S01",
+      "label": "島台檯面",
+      "canonicalMarkerId": "REC-S01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "連接水槽區與爐面區的白底深色紋路檯面",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-S03",
+      "label": "櫃牆工作檯面",
+      "canonicalMarkerId": "REC-S03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "三個上櫃下方",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-S04",
+      "label": "櫃牆背板",
+      "canonicalMarkerId": "REC-S04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆工作檯面後方",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-F01",
+      "label": "接待檯",
+      "canonicalMarkerId": "REC-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "Beckermann 字樣附近的紋路立面",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-F02",
+      "label": "後方桌子",
+      "canonicalMarkerId": "REC-F02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "冰箱使用影片後方可見的實體桌面",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-010"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O01",
+      "label": "有蓋金屬鍋",
+      "canonicalMarkerId": "REC-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "爐面上",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O02",
+      "label": "白色壺形花器",
+      "canonicalMarkerId": "REC-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "島台中段",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O03",
+      "label": "插花擺飾",
+      "canonicalMarkerId": "REC-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "白色花器內",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O04",
+      "label": "透明圓筒容器",
+      "canonicalMarkerId": "REC-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "白色花器旁",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O06",
+      "label": "BOSCH 服務資訊立牌",
+      "canonicalMarkerId": "REC-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "島台上靠花器",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O08",
+      "label": "白色研缽狀器皿",
+      "canonicalMarkerId": "REC-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆檯面書籍旁",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O09",
+      "label": "紅白資訊展示牌一",
+      "canonicalMarkerId": "REC-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆檯面中央，靠冰箱側",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O10",
+      "label": "紅白資訊展示牌二",
+      "canonicalMarkerId": "REC-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆檯面中央，靠烤箱側",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O11",
+      "label": "藍白資訊展示牌",
+      "canonicalMarkerId": "REC-O11",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "櫃牆檯面右側",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-O12",
+      "label": "金屬色裝飾物",
+      "canonicalMarkerId": "REC-O12",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "藍白資訊牌旁",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-B01",
+      "label": "Beckermann 品牌字樣",
+      "canonicalMarkerId": "REC-B01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "接待檯後方白色立面",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-B05",
+      "label": "出口指示燈",
+      "canonicalMarkerId": "REC-B05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "天花附近",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-B07",
+      "label": "地坪",
+      "canonicalMarkerId": "REC-B07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "場景地面",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "REC-B08",
+      "label": "透明裝飾吊燈",
+      "canonicalMarkerId": "REC-B08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "島台上方天花",
+      "sourceIds": [
+        "SRC-A-LEGACY"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-009"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S01-L01",
+      "label": "接待廳上櫃下方第1段條燈",
+      "canonicalMarkerId": "A-S01-L01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆，由冰箱往烤箱第1段",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S01-L02",
+      "label": "接待廳上櫃下方第2段條燈",
+      "canonicalMarkerId": "A-S01-L02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆，由冰箱往烤箱第2段",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S01-L03",
+      "label": "接待廳上櫃下方第3段條燈",
+      "canonicalMarkerId": "A-S01-L03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC01"
+      ],
+      "anchor": "面向櫃牆，由冰箱往烤箱第3段",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-C01",
+      "label": "白色高櫃左側長把手門單元",
+      "canonicalMarkerId": "A-S02-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "白色設備牆靠窗雙長把手中左片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-C02",
+      "label": "白色高櫃右側長把手門單元",
+      "canonicalMarkerId": "A-S02-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "白色設備牆靠窗雙長把手中右片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E01",
+      "label": "設備牆左側黑色嵌入式設備",
+      "canonicalMarkerId": "A-S02-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "長把手門旁，三台黑色設備中最左台",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E02",
+      "label": "設備牆中央咖啡機外觀設備",
+      "canonicalMarkerId": "A-S02-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台黑色設備中間，可見出液區",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E03",
+      "label": "設備牆右側玻璃門設備",
+      "canonicalMarkerId": "A-S02-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台黑色設備中最右台，玻璃門與層架可見",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E04",
+      "label": "黑色三爐頭爐具",
+      "canonicalMarkerId": "A-S02-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "木框玻璃上櫃區左端工作檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E05",
+      "label": "黑色壁掛式抽油煙機",
+      "canonicalMarkerId": "A-S02-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三爐頭爐具上方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E06",
+      "label": "金屬色水槽",
+      "canonicalMarkerId": "A-S02-E06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "木框玻璃上櫃區右端",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E07",
+      "label": "弧形水龍頭",
+      "canonicalMarkerId": "A-S02-E07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "金屬色水槽後方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-E08",
+      "label": "水槽右側黑色玻璃門下嵌設備",
+      "canonicalMarkerId": "A-S02-E08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "壁面檯面靠通道端下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-T01",
+      "label": "壁面廚具工作檯面",
+      "canonicalMarkerId": "A-S02-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "從三爐頭爐具連到水槽的一側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-T02",
+      "label": "淺色大型島台檯面",
+      "canonicalMarkerId": "A-S02-T02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "白色花朵及深色花器下方的大檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-X01",
+      "label": "島台黑色長方形嵌入區",
+      "canonicalMarkerId": "A-S02-X01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "淺色島台遠端",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O01",
+      "label": "深色玻璃花器",
+      "canonicalMarkerId": "A-S02-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "淺色島台中央",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O02",
+      "label": "白色花朵插花",
+      "canonicalMarkerId": "A-S02-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "深色玻璃花器內",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O03",
+      "label": "金屬色展示支架",
+      "canonicalMarkerId": "A-S02-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "深色花器旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-F01",
+      "label": "窗側深色高背座椅",
+      "canonicalMarkerId": "A-S02-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "黑框落地窗旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-F02",
+      "label": "島台旁木框座椅",
+      "canonicalMarkerId": "A-S02-F02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "淺色檯面靠窗側邊",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-F03",
+      "label": "窗側低桌",
+      "canonicalMarkerId": "A-S02-F03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "深色高背座椅前方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O04",
+      "label": "低桌淺色碗形器皿",
+      "canonicalMarkerId": "A-S02-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "窗側低桌上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O05",
+      "label": "低桌托盤與器皿展示組",
+      "canonicalMarkerId": "A-S02-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "窗側低桌較遠端",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O06",
+      "label": "窗邊植物",
+      "canonicalMarkerId": "A-S02-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "白色設備牆與落地窗之間",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-O07",
+      "label": "窗邊灰色花盆",
+      "canonicalMarkerId": "A-S02-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "窗邊植物下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-L01",
+      "label": "遠端透明裝飾吊燈標記",
+      "canonicalMarkerId": "A-S02-L01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "接待廳方向遠端上方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-009"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-U01",
+      "label": "木框玻璃上櫃第1門單元",
+      "canonicalMarkerId": "A-S02-U01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "面向壁面檯面，由爐具往水槽第1個可辨識黑框玻璃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-U02",
+      "label": "木框玻璃上櫃第2門單元",
+      "canonicalMarkerId": "A-S02-U02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "面向壁面檯面，由爐具往水槽第2個可辨識黑框玻璃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-U03",
+      "label": "木框玻璃上櫃第3門單元",
+      "canonicalMarkerId": "A-S02-U03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "面向壁面檯面，由爐具往水槽第3個可辨識黑框玻璃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-U04",
+      "label": "木框玻璃上櫃第4門單元",
+      "canonicalMarkerId": "A-S02-U04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "面向壁面檯面，由爐具往水槽第4個可辨識黑框玻璃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WU01",
+      "label": "白色設備牆上方第1面板單元",
+      "canonicalMarkerId": "A-S02-WU01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備上方，由長把手門往黑色爐具方向第1片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WD01",
+      "label": "白色設備牆下方第1面板單元",
+      "canonicalMarkerId": "A-S02-WD01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備下方，由長把手門往爐具方向第1片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WU02",
+      "label": "白色設備牆上方第2面板單元",
+      "canonicalMarkerId": "A-S02-WU02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備上方，由長把手門往黑色爐具方向第2片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WD02",
+      "label": "白色設備牆下方第2面板單元",
+      "canonicalMarkerId": "A-S02-WD02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備下方，由長把手門往爐具方向第2片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WU03",
+      "label": "白色設備牆上方第3面板單元",
+      "canonicalMarkerId": "A-S02-WU03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備上方，由長把手門往黑色爐具方向第3片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-WD03",
+      "label": "白色設備牆下方第3面板單元",
+      "canonicalMarkerId": "A-S02-WD03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "三台嵌入設備下方，由長把手門往爐具方向第3片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-D01",
+      "label": "壁面檯面下第1可辨識門面",
+      "canonicalMarkerId": "A-S02-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "由爐具往水槽排列的第1個可辨識下櫃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-D02",
+      "label": "壁面檯面下第2可辨識門面",
+      "canonicalMarkerId": "A-S02-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "由爐具往水槽排列的第2個可辨識下櫃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-D03",
+      "label": "壁面檯面下第3可辨識門面",
+      "canonicalMarkerId": "A-S02-D03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "由爐具往水槽排列的第3個可辨識下櫃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S02-D04",
+      "label": "壁面檯面下第4可辨識門面",
+      "canonicalMarkerId": "A-S02-D04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC02"
+      ],
+      "anchor": "由爐具往水槽排列的第4個可辨識下櫃門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-T01",
+      "label": "深灰色大型島台檯面",
+      "canonicalMarkerId": "A-S03-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "前景深灰色檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-006"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C01",
+      "label": "壁龕左側灰色高櫃單元",
+      "canonicalMarkerId": "A-S03-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "面向書籍壁龕時左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C02",
+      "label": "壁龕上方左門單元",
+      "canonicalMarkerId": "A-S03-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍壁龕上方左片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C03",
+      "label": "壁龕上方右門單元",
+      "canonicalMarkerId": "A-S03-C03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍壁龕上方右片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C04",
+      "label": "壁龕下方左門單元",
+      "canonicalMarkerId": "A-S03-C04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍壁龕下方左片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C05",
+      "label": "壁龕下方右門單元",
+      "canonicalMarkerId": "A-S03-C05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍壁龕下方右片",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C06",
+      "label": "壁龕右側左高櫃單元",
+      "canonicalMarkerId": "A-S03-C06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "壁龕右側兩個寬高櫃面中左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-C07",
+      "label": "壁龕右側右高櫃單元",
+      "canonicalMarkerId": "A-S03-C07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "壁龕右側兩個寬高櫃面中右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O01",
+      "label": "條紋長頸花器",
+      "canonicalMarkerId": "A-S03-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "深灰檯面靠品牌建築照片一端",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O02",
+      "label": "銀色人形雕飾",
+      "canonicalMarkerId": "A-S03-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "條紋花器旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O03",
+      "label": "Beckermann 建築照片實體畫作",
+      "canonicalMarkerId": "A-S03-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "條紋花器後方白牆",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O04",
+      "label": "壁龕內彩色畫作",
+      "canonicalMarkerId": "A-S03-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍壁龕右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O05",
+      "label": "壁龕內小型花器",
+      "canonicalMarkerId": "A-S03-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "書籍與彩色畫作之間",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E01",
+      "label": "島台上方白色抽油煙機",
+      "canonicalMarkerId": "A-S03-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "深灰檯面上方的大型白色設備",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E02",
+      "label": "側邊灰色廚具爐面",
+      "canonicalMarkerId": "A-S03-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "金屬鍋下方的黑色爐面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-003"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E03",
+      "label": "側邊灰色廚具抽油煙機",
+      "canonicalMarkerId": "A-S03-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "金屬鍋上方，嵌於上櫃下",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-004"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E04",
+      "label": "側邊灰色廚具水槽",
+      "canonicalMarkerId": "A-S03-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "金屬鍋右側廚具檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-002"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E05",
+      "label": "側邊灰色廚具弧形龍頭",
+      "canonicalMarkerId": "A-S03-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "側邊灰色廚具水槽後方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-001"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E06",
+      "label": "側邊高櫃黑色上嵌設備",
+      "canonicalMarkerId": "A-S03-E06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "側邊灰色廚具最右高櫃上方黑色設備",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E07",
+      "label": "側邊高櫃銀黑色下嵌設備",
+      "canonicalMarkerId": "A-S03-E07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "上嵌設備下方的銀黑色設備",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O06",
+      "label": "側邊爐面有蓋金屬鍋",
+      "canonicalMarkerId": "A-S03-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "側邊灰色廚具爐面上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-005"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-F01",
+      "label": "窗側洽談桌",
+      "canonicalMarkerId": "A-S03-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "監視器前方的大桌面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-010"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E08",
+      "label": "洽談桌後方顯示器",
+      "canonicalMarkerId": "A-S03-E08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "窗側洽談桌後方黑色螢幕",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-D01",
+      "label": "灰色布簾",
+      "canonicalMarkerId": "A-S03-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑色掛衣門旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-007"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-D02",
+      "label": "黑色門扇",
+      "canonicalMarkerId": "A-S03-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "掛有兩件圍裙的位置",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O07",
+      "label": "深色圍裙",
+      "canonicalMarkerId": "A-S03-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑色門扇上的左側深色衣物",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O08",
+      "label": "淺色圍裙",
+      "canonicalMarkerId": "A-S03-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑色門扇上的右側淺色衣物",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-F02",
+      "label": "小型深色邊桌",
+      "canonicalMarkerId": "A-S03-F02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑門旁靠布簾一側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-O09",
+      "label": "邊桌淺色擺飾",
+      "canonicalMarkerId": "A-S03-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "小型深色邊桌上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E09",
+      "label": "壁面黑色控制面板",
+      "canonicalMarkerId": "A-S03-E09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑門與布簾之間的白牆",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-008"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-E10",
+      "label": "壁面小型開關面板",
+      "canonicalMarkerId": "A-S03-E10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "黑色控制面板旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-P01",
+      "label": "照片下方第1個插座面板",
+      "canonicalMarkerId": "A-S03-P01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "品牌建築照片下方白牆，左右第1個插座",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-P02",
+      "label": "照片下方第2個插座面板",
+      "canonicalMarkerId": "A-S03-P02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "品牌建築照片下方白牆，左右第2個插座",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-CH01",
+      "label": "洽談桌近側第1張木框椅",
+      "canonicalMarkerId": "A-S03-CH01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "洽談桌近側，由黑門方向往窗側第1張",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S03-CH02",
+      "label": "洽談桌近側第2張木框椅",
+      "canonicalMarkerId": "A-S03-CH02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC03"
+      ],
+      "anchor": "洽談桌近側，由黑門方向往窗側第2張",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-E01",
+      "label": "近景弧形深色水龍頭",
+      "canonicalMarkerId": "A-S04-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景水槽後方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-001"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-E02",
+      "label": "近景金屬色水槽",
+      "canonicalMarkerId": "A-S04-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "深色龍頭下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-002"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-E03",
+      "label": "近景黑色玻璃爐面",
+      "canonicalMarkerId": "A-S04-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "金屬鍋下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-003"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-E04",
+      "label": "近景上櫃下抽油煙機",
+      "canonicalMarkerId": "A-S04-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景金屬鍋上方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-004"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-T01",
+      "label": "近景淺色工作檯面",
+      "canonicalMarkerId": "A-S04-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "連接近景爐面與水槽",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-T02",
+      "label": "通道另一側深灰島台標記",
+      "canonicalMarkerId": "A-S04-T02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景水槽對面，帶斜面支撐",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-006"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O01",
+      "label": "爐面有蓋金屬鍋",
+      "canonicalMarkerId": "A-S04-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景黑色爐面上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-005"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O02",
+      "label": "長柄金屬麵食夾／撈具",
+      "canonicalMarkerId": "A-S04-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "壁面掛桿上，靠爐面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O03",
+      "label": "木製長柄湯匙",
+      "canonicalMarkerId": "A-S04-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "壁面掛桿上，靠水槽",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O04",
+      "label": "黑色杯架",
+      "canonicalMarkerId": "A-S04-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景水槽旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O05",
+      "label": "白色杯子",
+      "canonicalMarkerId": "A-S04-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "黑色杯架上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O06",
+      "label": "水槽上方金屬置物架",
+      "canonicalMarkerId": "A-S04-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景水槽上方壁面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O07",
+      "label": "置物架左側白色圖案容器",
+      "canonicalMarkerId": "A-S04-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "金屬架上左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O08",
+      "label": "置物架中央白色圖案容器",
+      "canonicalMarkerId": "A-S04-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "金屬架上中央",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O09",
+      "label": "置物架右側黃色容器",
+      "canonicalMarkerId": "A-S04-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "金屬架上右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-O10",
+      "label": "水槽瀝水配件",
+      "canonicalMarkerId": "A-S04-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "近景水槽上的黑色條狀瀝水板",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-P01",
+      "label": "壁面深色插座",
+      "canonicalMarkerId": "A-S04-P01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "爐具與木匙附近",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-D01",
+      "label": "通道布簾標記",
+      "canonicalMarkerId": "A-S04-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "通往白色框門廚具展示的通道側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-007"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S04-P02",
+      "label": "通道壁面深色控制面板",
+      "canonicalMarkerId": "A-S04-P02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC04"
+      ],
+      "anchor": "布簾旁白牆",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-A-008"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-E01",
+      "label": "白色水槽",
+      "canonicalMarkerId": "A-S05-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "兩本展示書籍右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-E02",
+      "label": "金屬色水平出水龍頭",
+      "canonicalMarkerId": "A-S05-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "白色水槽後方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-E03",
+      "label": "黑色三爐頭爐具",
+      "canonicalMarkerId": "A-S05-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "白框門廚房爐具側檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-E04",
+      "label": "銀黑色抽油煙機",
+      "canonicalMarkerId": "A-S05-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "黑色三爐頭爐具上方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-E05",
+      "label": "爐具下方嵌入式設備",
+      "canonicalMarkerId": "A-S05-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "由通道可見的爐具下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-T01",
+      "label": "帶灰色紋路的廚房檯面",
+      "canonicalMarkerId": "A-S05-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "沿白色水槽、轉角與爐具分布",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-C01",
+      "label": "窗側白色高櫃門面",
+      "canonicalMarkerId": "A-S05-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "水槽窗側、收納展示媒體旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O01",
+      "label": "Apartment 展示書",
+      "canonicalMarkerId": "A-S05-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "水槽側檯面靠轉角的較大展示書",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O02",
+      "label": "BAKING 展示書",
+      "canonicalMarkerId": "A-S05-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "Apartment 展示書右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O03",
+      "label": "STORER 小型展示書",
+      "canonicalMarkerId": "A-S05-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "Apartment 書左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O04",
+      "label": "書籍旁實體資訊牌",
+      "canonicalMarkerId": "A-S05-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "BAKING 書與罐子之間",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O05",
+      "label": "水槽旁小型透明有蓋罐",
+      "canonicalMarkerId": "A-S05-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "書籍與水槽間，較小的一罐",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O06",
+      "label": "水槽旁大型透明有蓋罐",
+      "canonicalMarkerId": "A-S05-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "小型罐右側，白色顆粒內容物",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O07",
+      "label": "轉角白色花器",
+      "canonicalMarkerId": "A-S05-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "轉角插花下方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O08",
+      "label": "轉角綠白色插花",
+      "canonicalMarkerId": "A-S05-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "白色花器內",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O09",
+      "label": "紅色茶罐",
+      "canonicalMarkerId": "A-S05-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "轉角花器前方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O10",
+      "label": "綠色圓形展示牌",
+      "canonicalMarkerId": "A-S05-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "轉角花器左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O11",
+      "label": "金屬色桌上器皿架一",
+      "canonicalMarkerId": "A-S05-O11",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "轉角檯面靠爐具一側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O12",
+      "label": "金屬色桌上器皿架二",
+      "canonicalMarkerId": "A-S05-O12",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "綠色圓牌前方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O13",
+      "label": "資訊展示牌一",
+      "canonicalMarkerId": "A-S05-O13",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "爐具與綠色圓牌之間，靠爐具側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O14",
+      "label": "資訊展示牌二",
+      "canonicalMarkerId": "A-S05-O14",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "資訊牌一右側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O15",
+      "label": "綠色瓶身展示瓶",
+      "canonicalMarkerId": "A-S05-O15",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "爐具側檯面、白色波紋器皿左側",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O16",
+      "label": "白色波紋器皿一",
+      "canonicalMarkerId": "A-S05-O16",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "綠色瓶子右側，三個白色波紋器皿最左",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O17",
+      "label": "白色波紋器皿二",
+      "canonicalMarkerId": "A-S05-O17",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "三個白色波紋器皿中間",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O18",
+      "label": "白色波紋器皿三",
+      "canonicalMarkerId": "A-S05-O18",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "三個白色波紋器皿最右",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O19",
+      "label": "壁面調味架",
+      "canonicalMarkerId": "A-S05-O19",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "轉角上方，承放五個容器",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O20",
+      "label": "調味架左側圓罐",
+      "canonicalMarkerId": "A-S05-O20",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面架由左到右第一罐",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O21",
+      "label": "調味架中央圓罐",
+      "canonicalMarkerId": "A-S05-O21",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面架由左到右第二罐",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O22",
+      "label": "調味架右側圓罐",
+      "canonicalMarkerId": "A-S05-O22",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面架由左到右第三罐",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O23",
+      "label": "調味架左側長嘴容器",
+      "canonicalMarkerId": "A-S05-O23",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "三個圓罐右側、兩個長嘴容器中的左個",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O24",
+      "label": "調味架右側長嘴容器",
+      "canonicalMarkerId": "A-S05-O24",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面架最右長嘴容器",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O25",
+      "label": "壁面紙巾架",
+      "canonicalMarkerId": "A-S05-O25",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面調味架左上方",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O26",
+      "label": "紙巾捲",
+      "canonicalMarkerId": "A-S05-O26",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "壁面紙巾架上",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O27",
+      "label": "爐具旁小型德國旗",
+      "canonicalMarkerId": "A-S05-O27",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "爐具靠通道一端的檯面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-O28",
+      "label": "爐具旁黑白圖案牌",
+      "canonicalMarkerId": "A-S05-O28",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "小型旗子旁",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-U01",
+      "label": "水槽側白框上櫃第1門面",
+      "canonicalMarkerId": "A-S05-U01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "面向水槽側上櫃，轉角往窗側第1個可辨識把手門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-U02",
+      "label": "水槽側白框上櫃第2門面",
+      "canonicalMarkerId": "A-S05-U02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "面向水槽側上櫃，轉角往窗側第2個可辨識把手門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-U03",
+      "label": "水槽側白框上櫃第3門面",
+      "canonicalMarkerId": "A-S05-U03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "面向水槽側上櫃，轉角往窗側第3個可辨識把手門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-A",
+      "markerId": "A-S05-U04",
+      "label": "水槽側白框上櫃第4門面",
+      "canonicalMarkerId": "A-S05-U04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "A-SC05"
+      ],
+      "anchor": "面向水槽側上櫃，轉角往窗側第4個可辨識把手門面",
+      "sourceIds": [
+        "SRC-A-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-U01",
+      "label": "檯面左段白色上櫃門面第1單元",
+      "canonicalMarkerId": "B-S01-U01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-U02",
+      "label": "檯面左段白色上櫃門面第2單元",
+      "canonicalMarkerId": "B-S01-U02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-U03",
+      "label": "檯面左段白色上櫃門面第3單元",
+      "canonicalMarkerId": "B-S01-U03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "面向攪拌機與酒櫃上方；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-V01",
+      "label": "轉角右段白色上櫃門面第1單元",
+      "canonicalMarkerId": "B-S01-V01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色斜面煙機左上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-V02",
+      "label": "轉角右段白色上櫃門面第2單元",
+      "canonicalMarkerId": "B-S01-V02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色斜面煙機左上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-D01",
+      "label": "L形工作檯下可見白色門面第1單元",
+      "canonicalMarkerId": "B-S01-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "酒櫃右側至轉角；分箱待確認；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-D02",
+      "label": "L形工作檯下可見白色門面第2單元",
+      "canonicalMarkerId": "B-S01-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "酒櫃右側至轉角；分箱待確認；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-D03",
+      "label": "L形工作檯下可見白色門面第3單元",
+      "canonicalMarkerId": "B-S01-D03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "酒櫃右側至轉角；分箱待確認；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-D04",
+      "label": "L形工作檯下可見白色門面第4單元",
+      "canonicalMarkerId": "B-S01-D04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "酒櫃右側至轉角；分箱待確認；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-H01",
+      "label": "雙嵌入設備上方白色高櫃門面第1單元",
+      "canonicalMarkerId": "B-S01-H01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色嵌入設備上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-H02",
+      "label": "雙嵌入設備上方白色高櫃門面第2單元",
+      "canonicalMarkerId": "B-S01-H02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色嵌入設備上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-C01",
+      "label": "嵌入設備右側長把手高櫃門面",
+      "canonicalMarkerId": "B-S01-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "雙設備右側靠隔牆",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E01",
+      "label": "黑色斜面抽油煙機",
+      "canonicalMarkerId": "B-S01-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "灰色背板中央、右段檯面上方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E02",
+      "label": "左側嵌入式烤箱",
+      "canonicalMarkerId": "B-S01-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "右側白色高櫃的兩台黑色設備中左側；爐腔與烤架外觀可辨",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E03",
+      "label": "右側黑色玻璃門嵌入設備",
+      "canonicalMarkerId": "B-S01-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "左側烤箱右邊",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E04",
+      "label": "工作檯下玻璃門層架設備",
+      "canonicalMarkerId": "B-S01-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "攪拌機下方、轉角工作檯最左端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E05",
+      "label": "銀色攪拌機外觀設備",
+      "canonicalMarkerId": "B-S01-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "L形檯面左端、資訊立牌右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E06",
+      "label": "中島雙圓槽水槽組",
+      "canonicalMarkerId": "B-S01-E06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "中島靠白色高櫃一端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E07",
+      "label": "工作檯左側平板顯示設備",
+      "canonicalMarkerId": "B-S01-E07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "攪拌機左側、立起的螢幕",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-T01",
+      "label": "L形白色工作檯面",
+      "canonicalMarkerId": "B-S01-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "沿灰色背板轉角延伸",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-T02",
+      "label": "淺色中島檯面",
+      "canonicalMarkerId": "B-S01-T02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "雙圓槽與雙色花器所在中島",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-X01",
+      "label": "中島長方形蓋板",
+      "canonicalMarkerId": "B-S01-X01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "花器旁的灰色平板",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O01",
+      "label": "雙色圓肚玻璃花器",
+      "canonicalMarkerId": "B-S01-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "中島靠工作檯一側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O02",
+      "label": "花器內乾燥枝條",
+      "canonicalMarkerId": "B-S01-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "雙色花器內",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O03",
+      "label": "有蓋透明展示罐",
+      "canonicalMarkerId": "B-S01-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "煙機右側檯面",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O04",
+      "label": "深色展示瓶",
+      "canonicalMarkerId": "B-S01-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "高櫃左側檯面",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-G01",
+      "label": "藍色矮玻璃杯第1單元",
+      "canonicalMarkerId": "B-S01-G01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "透明罐與深色瓶之間；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-G02",
+      "label": "藍色矮玻璃杯第2單元",
+      "canonicalMarkerId": "B-S01-G02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "透明罐與深色瓶之間；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O05",
+      "label": "工作檯香料罐展示組",
+      "canonicalMarkerId": "B-S01-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "煙機左側；各小罐未清楚分界",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O06",
+      "label": "攪拌機左側資訊立牌",
+      "canonicalMarkerId": "B-S01-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "工作檯左端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O07",
+      "label": "隔牆左側抽象畫",
+      "canonicalMarkerId": "B-S01-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "會客區右側隔牆較大畫框",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O08",
+      "label": "隔牆右側小型畫作",
+      "canonicalMarkerId": "B-S01-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "抽象畫右側上方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-F01",
+      "label": "黃框淺色會客沙發",
+      "canonicalMarkerId": "B-S01-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "遠側地毯與展示書櫃之間",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-F02",
+      "label": "黑色長方形會客桌",
+      "canonicalMarkerId": "B-S01-F02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發旁、三盞吊燈下",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-R01",
+      "label": "會客區淺色地毯",
+      "canonicalMarkerId": "B-S01-R01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發左前方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-L01",
+      "label": "會客桌上方白色吊燈第1單元",
+      "canonicalMarkerId": "B-S01-L01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "會客桌長向排列；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-L02",
+      "label": "會客桌上方白色吊燈第2單元",
+      "canonicalMarkerId": "B-S01-L02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "會客桌長向排列；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-L03",
+      "label": "會客桌上方白色吊燈第3單元",
+      "canonicalMarkerId": "B-S01-L03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "會客桌長向排列；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-S01",
+      "label": "遠側開放展示書架模組第1單元",
+      "canonicalMarkerId": "B-S01-S01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發背後；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-S02",
+      "label": "遠側開放展示書架模組第2單元",
+      "canonicalMarkerId": "B-S01-S02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發背後；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-S03",
+      "label": "遠側開放展示書架模組第3單元",
+      "canonicalMarkerId": "B-S01-S03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發背後；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-S04",
+      "label": "遠側開放展示書架模組第4單元",
+      "canonicalMarkerId": "B-S01-S04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發背後；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O09",
+      "label": "會客桌花器",
+      "canonicalMarkerId": "B-S01-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色會客桌上",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O10",
+      "label": "會客桌插花",
+      "canonicalMarkerId": "B-S01-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "會客桌花器內",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-O11",
+      "label": "靠牆地面大型抽象畫",
+      "canonicalMarkerId": "B-S01-O11",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黃框沙發左前方牆下",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E08",
+      "label": "會客桌旁白色立式設備",
+      "canonicalMarkerId": "B-S01-E08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "黑色長桌右側地面；功能不明",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S01-E09",
+      "label": "牆面黑色突出五金",
+      "canonicalMarkerId": "B-S01-E09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC01"
+      ],
+      "anchor": "抽象畫隔牆下部",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E01",
+      "label": "中央中島金屬色矩形水槽",
+      "canonicalMarkerId": "B-S02-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "高弧形黑色龍頭旁",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E02",
+      "label": "中島高弧形深色水龍頭",
+      "canonicalMarkerId": "B-S02-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "矩形水槽靠工作檯側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E03",
+      "label": "中島另一端白色弧形龍頭",
+      "canonicalMarkerId": "B-S02-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "長方形木色凹槽旁；功能待確認",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-T01",
+      "label": "中央淺色長中島檯面",
+      "canonicalMarkerId": "B-S02-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "金屬水槽、白色龍頭與木色凹槽所在區",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-X01",
+      "label": "水槽右側金屬瀝水架",
+      "canonicalMarkerId": "B-S02-X01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "中央矩形水槽內",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-X02",
+      "label": "中島木色凹槽",
+      "canonicalMarkerId": "B-S02-X02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "白色龍頭前方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O01",
+      "label": "中島深色橢圓托盤",
+      "canonicalMarkerId": "B-S02-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "兩支高腳杯與長花器下",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-G01",
+      "label": "中島透明細長高腳杯第1單元",
+      "canonicalMarkerId": "B-S02-G01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "橢圓托盤兩側；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-G02",
+      "label": "中島透明細長高腳杯第2單元",
+      "canonicalMarkerId": "B-S02-G02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "橢圓托盤兩側；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O02",
+      "label": "中島細長玻璃花器",
+      "canonicalMarkerId": "B-S02-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "橢圓托盤中央",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O03",
+      "label": "細長花器內枝條",
+      "canonicalMarkerId": "B-S02-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "中島托盤上",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O04",
+      "label": "中島水果盤",
+      "canonicalMarkerId": "B-S02-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "中島另一端、黑色圓背椅旁",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-004"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O05",
+      "label": "水果盤展示水果組",
+      "canonicalMarkerId": "B-S02-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "水果盤內；個數與真偽待確認",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-F01",
+      "label": "中島黑色圓背椅第1單元",
+      "canonicalMarkerId": "B-S02-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-F02",
+      "label": "中島黑色圓背椅第2單元",
+      "canonicalMarkerId": "B-S02-F02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "中島靠沙發側的兩張可辨座椅；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-F03",
+      "label": "大客廳淺灰色沙發組",
+      "canonicalMarkerId": "B-S02-F03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "藍灰櫃牆前方；連續靠背視為一組、分件待核對",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-C01",
+      "label": "藍灰櫃牆高櫃門面第1單元",
+      "canonicalMarkerId": "B-S02-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發後方左右兩組長把手門面；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-C02",
+      "label": "藍灰櫃牆高櫃門面第2單元",
+      "canonicalMarkerId": "B-S02-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發後方左右兩組長把手門面；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-C03",
+      "label": "藍灰櫃牆高櫃門面第3單元",
+      "canonicalMarkerId": "B-S02-C03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發後方左右兩組長把手門面；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-C04",
+      "label": "藍灰櫃牆高櫃門面第4單元",
+      "canonicalMarkerId": "B-S02-C04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發後方左右兩組長把手門面；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-S01",
+      "label": "櫃牆中央長展示層架第1單元",
+      "canonicalMarkerId": "B-S02-S01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "兩組藍灰高櫃之間；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-S02",
+      "label": "櫃牆中央長展示層架第2單元",
+      "canonicalMarkerId": "B-S02-S02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "兩組藍灰高櫃之間；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-N01",
+      "label": "櫃牆窄型開放層架第1單元",
+      "canonicalMarkerId": "B-S02-N01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "藍灰高櫃兩側的窄型書格；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-N02",
+      "label": "櫃牆窄型開放層架第2單元",
+      "canonicalMarkerId": "B-S02-N02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "藍灰高櫃兩側的窄型書格；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-L01",
+      "label": "大客廳金色放射狀吊燈第1單元",
+      "canonicalMarkerId": "B-S02-L01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發與藍灰櫃牆上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-L02",
+      "label": "大客廳金色放射狀吊燈第2單元",
+      "canonicalMarkerId": "B-S02-L02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發與藍灰櫃牆上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-L03",
+      "label": "窗側深色落地燈",
+      "canonicalMarkerId": "B-S02-L03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發靠落地窗一端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-W01",
+      "label": "大客廳落地窗組",
+      "canonicalMarkerId": "B-S02-W01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "藍灰櫃牆右側；窗扇與玻璃分片另待核對",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E04",
+      "label": "遠側金屬煙囪式抽油煙機",
+      "canonicalMarkerId": "B-S02-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色下櫃展示廚具爐面上方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-001"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E05",
+      "label": "遠側木色廚具黑色爐具",
+      "canonicalMarkerId": "B-S02-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "金屬煙囪煙機下方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-002"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E06",
+      "label": "遠側工作檯深色水槽",
+      "canonicalMarkerId": "B-S02-E06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色下櫃長檯左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E07",
+      "label": "遠側工作檯低位水龍頭",
+      "canonicalMarkerId": "B-S02-E07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長檯左側水槽旁",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-U01",
+      "label": "遠側亮面上櫃門面第1單元",
+      "canonicalMarkerId": "B-S02-U01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色廚具左段上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-U02",
+      "label": "遠側亮面上櫃門面第2單元",
+      "canonicalMarkerId": "B-S02-U02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色廚具左段上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-U03",
+      "label": "遠側亮面上櫃門面第3單元",
+      "canonicalMarkerId": "B-S02-U03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色廚具左段上方；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-U04",
+      "label": "遠側亮面上櫃門面第4單元",
+      "canonicalMarkerId": "B-S02-U04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色廚具左段上方；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-D01",
+      "label": "遠側木色下櫃可辨門面第1單元",
+      "canonicalMarkerId": "B-S02-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長工作檯下方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-D02",
+      "label": "遠側木色下櫃可辨門面第2單元",
+      "canonicalMarkerId": "B-S02-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長工作檯下方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-D03",
+      "label": "遠側木色下櫃可辨門面第3單元",
+      "canonicalMarkerId": "B-S02-D03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長工作檯下方；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-D04",
+      "label": "遠側木色下櫃可辨門面第4單元",
+      "canonicalMarkerId": "B-S02-D04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長工作檯下方；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-D05",
+      "label": "遠側木色下櫃可辨門面第5單元",
+      "canonicalMarkerId": "B-S02-D05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "木色長工作檯下方；按本面視角由左至右第5單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O06",
+      "label": "遠側爐面金屬有蓋鍋",
+      "canonicalMarkerId": "B-S02-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "遠側煙囪煙機下方爐面左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-003"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O07",
+      "label": "遠側爐面紅色鍋",
+      "canonicalMarkerId": "B-S02-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "遠側煙囪煙機下方爐面右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O08",
+      "label": "遠側工作檯透明有蓋罐",
+      "canonicalMarkerId": "B-S02-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "紅色鍋右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E08",
+      "label": "深灰框展示廚具水槽",
+      "canonicalMarkerId": "B-S02-E08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發左側深灰框展示區右端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-E09",
+      "label": "深灰框展示廚具黑色龍頭",
+      "canonicalMarkerId": "B-S02-E09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框展示區水槽旁",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-K01",
+      "label": "深灰框展示區白色下櫃門面第1單元",
+      "canonicalMarkerId": "B-S02-K01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框工作檯下；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-K02",
+      "label": "深灰框展示區白色下櫃門面第2單元",
+      "canonicalMarkerId": "B-S02-K02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框工作檯下；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-K03",
+      "label": "深灰框展示區白色下櫃門面第3單元",
+      "canonicalMarkerId": "B-S02-K03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框工作檯下；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O09",
+      "label": "深灰框工作檯金屬蒸鍋",
+      "canonicalMarkerId": "B-S02-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框檯面左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O10",
+      "label": "深灰框工作檯平底鍋",
+      "canonicalMarkerId": "B-S02-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "蒸鍋右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-O11",
+      "label": "深灰框工作檯麵包狀擺設",
+      "canonicalMarkerId": "B-S02-O11",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "深灰框檯面水槽左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S02-T02",
+      "label": "深灰框展示廚具白色工作檯",
+      "canonicalMarkerId": "B-S02-T02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC02"
+      ],
+      "anchor": "沙發左側深灰框內",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-E01",
+      "label": "廚房大型金屬抽油煙機",
+      "canonicalMarkerId": "B-S03-E01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "拍攝點旁近景爐具正上方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-001"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-E02",
+      "label": "廚房黑色多爐頭爐具",
+      "canonicalMarkerId": "B-S03-E02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "近景金屬煙機下方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-002"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O01",
+      "label": "近景深身金屬有蓋鍋",
+      "canonicalMarkerId": "B-S03-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "近景爐具靠窗端左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-003"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O02",
+      "label": "近景圓頂蓋金屬炒鍋",
+      "canonicalMarkerId": "B-S03-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "近景爐具右側、金屬背板前",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-T01",
+      "label": "廚房近景工作檯面",
+      "canonicalMarkerId": "B-S03-T01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "爐具旁延伸至展示層架",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-S01",
+      "label": "靠窗金屬框開放層架",
+      "canonicalMarkerId": "B-S03-S01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "近景爐具右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-J01",
+      "label": "展示層架澆水壺第1單元",
+      "canonicalMarkerId": "B-S03-J01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "靠窗層架不同層位，各自保留標記；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-005"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-J02",
+      "label": "展示層架澆水壺第2單元",
+      "canonicalMarkerId": "B-S03-J02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "靠窗層架不同層位，各自保留標記；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-005"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-J03",
+      "label": "展示層架澆水壺第3單元",
+      "canonicalMarkerId": "B-S03-J03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "靠窗層架不同層位，各自保留標記；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O03",
+      "label": "層架內黑色淺盤",
+      "canonicalMarkerId": "B-S03-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "靠窗展示層架中層左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O04",
+      "label": "黑色圓柱展示桶",
+      "canonicalMarkerId": "B-S03-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "開放層架底部靠餐桌側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O05",
+      "label": "紅色圓柱展示桶",
+      "canonicalMarkerId": "B-S03-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "黑色展示桶右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-E03",
+      "label": "設備牆左側方形黑色嵌入設備",
+      "canonicalMarkerId": "B-S03-E03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備中最左側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-E04",
+      "label": "設備牆中央嵌入設備",
+      "canonicalMarkerId": "B-S03-E04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備中間，功能型號待確認",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-E05",
+      "label": "設備牆右側嵌入式烤箱",
+      "canonicalMarkerId": "B-S03-E05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備最右側，可辨烤架腔體",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C01",
+      "label": "設備牆下部可見櫃門單元第1單元",
+      "canonicalMarkerId": "B-S03-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備下方與左側；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C02",
+      "label": "設備牆下部可見櫃門單元第2單元",
+      "canonicalMarkerId": "B-S03-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備下方與左側；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C03",
+      "label": "設備牆下部可見櫃門單元第3單元",
+      "canonicalMarkerId": "B-S03-C03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備下方與左側；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C04",
+      "label": "設備牆下部可見櫃門單元第4單元",
+      "canonicalMarkerId": "B-S03-C04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台嵌入設備下方與左側；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C05",
+      "label": "設備牆右側高櫃門面",
+      "canonicalMarkerId": "B-S03-C05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "右側烤箱右邊",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-S02",
+      "label": "設備牆上方長展示層架",
+      "canonicalMarkerId": "B-S03-S02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "三台設備上方長橫板",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-P01",
+      "label": "設備牆上方相框第1單元",
+      "canonicalMarkerId": "B-S03-P01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "長展示層架上由左至右可辨三框；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-P02",
+      "label": "設備牆上方相框第2單元",
+      "canonicalMarkerId": "B-S03-P02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "長展示層架上由左至右可辨三框；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-P03",
+      "label": "設備牆上方相框第3單元",
+      "canonicalMarkerId": "B-S03-P03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "長展示層架上由左至右可辨三框；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O06",
+      "label": "長層架乾燥花器",
+      "canonicalMarkerId": "B-S03-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "設備牆上方中央",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C06",
+      "label": "遠側玻璃展示櫃左門",
+      "canonicalMarkerId": "B-S03-C06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "餐桌對側、深色玻璃門展示櫃",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-C07",
+      "label": "遠側玻璃展示櫃右門",
+      "canonicalMarkerId": "B-S03-C07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "左門右側",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-F01",
+      "label": "木色洽談餐桌",
+      "canonicalMarkerId": "B-S03-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "黑紅展示桶後方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-CH01",
+      "label": "餐桌深色編織紋靠背椅第1單元",
+      "canonicalMarkerId": "B-S03-CH01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "餐桌後方可辨兩張椅子；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-CH02",
+      "label": "餐桌深色編織紋靠背椅第2單元",
+      "canonicalMarkerId": "B-S03-CH02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "餐桌後方可辨兩張椅子；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-L01",
+      "label": "餐桌白色幾何吊燈第1單元",
+      "canonicalMarkerId": "B-S03-L01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "木色餐桌上方；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-L02",
+      "label": "餐桌白色幾何吊燈第2單元",
+      "canonicalMarkerId": "B-S03-L02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "木色餐桌上方；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O07",
+      "label": "玻璃水果碗",
+      "canonicalMarkerId": "B-S03-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "近景中島另一側的透明碗",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [
+        "IDR-B-004"
+      ],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O08",
+      "label": "水果碗展示水果組",
+      "canonicalMarkerId": "B-S03-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "透明碗內，個數與材質待核對",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S03-O09",
+      "label": "中島金屬疊鍋展示組",
+      "canonicalMarkerId": "B-S03-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC03"
+      ],
+      "anchor": "水果碗旁；各鍋未完全分界",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C01",
+      "label": "黑框玻璃衣櫃門面第1單元",
+      "canonicalMarkerId": "B-S04-C01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C02",
+      "label": "黑框玻璃衣櫃門面第2單元",
+      "canonicalMarkerId": "B-S04-C02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C03",
+      "label": "黑框玻璃衣櫃門面第3單元",
+      "canonicalMarkerId": "B-S04-C03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C04",
+      "label": "黑框玻璃衣櫃門面第4單元",
+      "canonicalMarkerId": "B-S04-C04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C05",
+      "label": "黑框玻璃衣櫃門面第5單元",
+      "canonicalMarkerId": "B-S04-C05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第5單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C06",
+      "label": "黑框玻璃衣櫃門面第6單元",
+      "canonicalMarkerId": "B-S04-C06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第6單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D01",
+      "label": "玻璃衣櫃中央抽屜第1單元",
+      "canonicalMarkerId": "B-S04-D01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D02",
+      "label": "玻璃衣櫃中央抽屜第2單元",
+      "canonicalMarkerId": "B-S04-D02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D03",
+      "label": "玻璃衣櫃中央抽屜第3單元",
+      "canonicalMarkerId": "B-S04-D03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D04",
+      "label": "玻璃衣櫃中央抽屜第4單元",
+      "canonicalMarkerId": "B-S04-D04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第4單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C07",
+      "label": "右側開放掛衣櫃",
+      "canonicalMarkerId": "B-S04-C07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃櫃牆最右側、可見衣架",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D05",
+      "label": "右側開放衣櫃白色淺抽",
+      "canonicalMarkerId": "B-S04-D05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "右側開放掛衣櫃中段",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-C08",
+      "label": "窗側木紋抽屜櫃單元",
+      "canonicalMarkerId": "B-S04-C08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "黃色提袋旁、鏡面左側木紋櫃",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-N01",
+      "label": "窗側木紋櫃抽屜第1單元",
+      "canonicalMarkerId": "B-S04-N01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗側木紋櫃可辨兩層；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-N02",
+      "label": "窗側木紋櫃抽屜第2單元",
+      "canonicalMarkerId": "B-S04-N02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗側木紋櫃可辨兩層；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-S01",
+      "label": "窗側黑框開放掛衣層架",
+      "canonicalMarkerId": "B-S04-S01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "黃色提袋上方黑色橫架",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-S02",
+      "label": "鏡面旁小物收納格模組",
+      "canonicalMarkerId": "B-S04-S02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "木紋工作檯上方多格收納",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-S03",
+      "label": "長鏡前工作檯與層架",
+      "canonicalMarkerId": "B-S04-S03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "小物格模組旁的長檯",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-S04",
+      "label": "走道端黑框收納架",
+      "canonicalMarkerId": "B-S04-S04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗與走道交界處，可見多層格",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-M01",
+      "label": "更衣間長方形鏡面",
+      "canonicalMarkerId": "B-S04-M01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "小物格與木紋工作檯背後",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-D06",
+      "label": "更衣間黑框玻璃隔門",
+      "canonicalMarkerId": "B-S04-D06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "通往走道的黑框雙片玻璃區",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-W01",
+      "label": "更衣間窗組",
+      "canonicalMarkerId": "B-S04-W01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗側掛衣架後方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-F01",
+      "label": "更衣間中央島櫃檯",
+      "canonicalMarkerId": "B-S04-F01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "草編籃所在長形中央島櫃；收納結構待補",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O01",
+      "label": "中央草編收納籃",
+      "canonicalMarkerId": "B-S04-O01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "中央島櫃近端",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O02",
+      "label": "黃色展示提袋",
+      "canonicalMarkerId": "B-S04-O02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗側黑框掛衣架檯面",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-B01",
+      "label": "玻璃櫃內橘色展示盒第1單元",
+      "canonicalMarkerId": "B-S04-B01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "左半玻璃櫃檯面可辨盒件；按本面視角由左至右第1單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-B02",
+      "label": "玻璃櫃內橘色展示盒第2單元",
+      "canonicalMarkerId": "B-S04-B02",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "左半玻璃櫃檯面可辨盒件；按本面視角由左至右第2單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-B03",
+      "label": "玻璃櫃內橘色展示盒第3單元",
+      "canonicalMarkerId": "B-S04-B03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "左半玻璃櫃檯面可辨盒件；按本面視角由左至右第3單元",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O03",
+      "label": "右側開放櫃橘色展示盒",
+      "canonicalMarkerId": "B-S04-O03",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "開放掛衣櫃下部",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O04",
+      "label": "玻璃衣櫃內深色展示衣物",
+      "canonicalMarkerId": "B-S04-O04",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "玻璃櫃右半掛衣桿",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O05",
+      "label": "靠走道淺色展示衣物",
+      "canonicalMarkerId": "B-S04-O05",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "靠走道黑框掛衣架內",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O06",
+      "label": "右側開放衣櫃衣架",
+      "canonicalMarkerId": "B-S04-O06",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "最右開放掛衣櫃上方",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O07",
+      "label": "窗側高枝展示植物",
+      "canonicalMarkerId": "B-S04-O07",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "黃色提袋左側地面花盆",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O08",
+      "label": "高枝植物編紋花盆",
+      "canonicalMarkerId": "B-S04-O08",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "窗側高枝植物下",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O09",
+      "label": "窗側低矮展示植物",
+      "canonicalMarkerId": "B-S04-O09",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "高枝花盆右側地面",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O10",
+      "label": "低矮植物花盆",
+      "canonicalMarkerId": "B-S04-O10",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "低矮植物下",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O11",
+      "label": "開放衣櫃底部鞋狀擺設",
+      "canonicalMarkerId": "B-S04-O11",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "右側白色掛衣櫃底格",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-O12",
+      "label": "開放衣櫃檯面小相框",
+      "canonicalMarkerId": "B-S04-O12",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "右側白色淺抽上",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    },
+    {
+      "houseId": "HOUSE-B",
+      "markerId": "B-S04-P01",
+      "label": "更衣間隔牆白色插座",
+      "canonicalMarkerId": "B-S04-P01",
+      "physicalAssetId": null,
+      "reviewStatus": "needsPhysicalIdentification",
+      "sceneIds": [
+        "B-SC04"
+      ],
+      "anchor": "中央島櫃右側隔牆下部",
+      "sourceIds": [
+        "SRC-B-TOUR"
+      ],
+      "candidateReviewIds": [],
+      "requiredEvidence": "核對場景截圖／拍攝點及物件固定位置；同名或同型號本身不是同一性證據。"
+    }
+  ]
+}

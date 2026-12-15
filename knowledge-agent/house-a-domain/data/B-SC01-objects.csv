@@ -1,0 +1,48 @@
+﻿id,houseId,label,kind,anchor,firstSceneId,actualSpaceId,status,partOf,aliases
+B-S01-U01,HOUSE-B,檯面左段白色上櫃門面第1單元,CabinetFront,面向攪拌機與酒櫃上方；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,上櫃 | 櫃子 | 置物櫃
+B-S01-U02,HOUSE-B,檯面左段白色上櫃門面第2單元,CabinetFront,面向攪拌機與酒櫃上方；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,上櫃 | 櫃子 | 置物櫃
+B-S01-U03,HOUSE-B,檯面左段白色上櫃門面第3單元,CabinetFront,面向攪拌機與酒櫃上方；按本面視角由左至右第3單元,B-SC01,,boundaryProvisional,,上櫃 | 櫃子 | 置物櫃
+B-S01-V01,HOUSE-B,轉角右段白色上櫃門面第1單元,CabinetFront,黑色斜面煙機左上方；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,上櫃 | 櫃子 | 置物櫃
+B-S01-V02,HOUSE-B,轉角右段白色上櫃門面第2單元,CabinetFront,黑色斜面煙機左上方；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,上櫃 | 櫃子 | 置物櫃
+B-S01-D01,HOUSE-B,L形工作檯下可見白色門面第1單元,CabinetFront,酒櫃右側至轉角；分箱待確認；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,下櫃 | 櫃子 | 置物櫃
+B-S01-D02,HOUSE-B,L形工作檯下可見白色門面第2單元,CabinetFront,酒櫃右側至轉角；分箱待確認；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,下櫃 | 櫃子 | 置物櫃
+B-S01-D03,HOUSE-B,L形工作檯下可見白色門面第3單元,CabinetFront,酒櫃右側至轉角；分箱待確認；按本面視角由左至右第3單元,B-SC01,,boundaryProvisional,,下櫃 | 櫃子 | 置物櫃
+B-S01-D04,HOUSE-B,L形工作檯下可見白色門面第4單元,CabinetFront,酒櫃右側至轉角；分箱待確認；按本面視角由左至右第4單元,B-SC01,,boundaryProvisional,,下櫃 | 櫃子 | 置物櫃
+B-S01-H01,HOUSE-B,雙嵌入設備上方白色高櫃門面第1單元,CabinetFront,黑色嵌入設備上方；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,高櫃 | 櫃子 | 置物櫃
+B-S01-H02,HOUSE-B,雙嵌入設備上方白色高櫃門面第2單元,CabinetFront,黑色嵌入設備上方；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,高櫃 | 櫃子 | 置物櫃
+B-S01-C01,HOUSE-B,嵌入設備右側長把手高櫃門面,CabinetFront,雙設備右側靠隔牆,B-SC01,,visuallyObserved,,高櫃 | 置物櫃 | 櫃子
+B-S01-E01,HOUSE-B,黑色斜面抽油煙機,RangeHood,灰色背板中央、右段檯面上方,B-SC01,,visuallyObserved,,抽油煙機
+B-S01-E02,HOUSE-B,左側嵌入式烤箱,Oven,右側白色高櫃的兩台黑色設備中左側；爐腔與烤架外觀可辨,B-SC01,,visuallyObserved,,烤箱
+B-S01-E03,HOUSE-B,右側黑色玻璃門嵌入設備,Appliance,左側烤箱右邊,B-SC01,,visuallyObserved,,設備
+B-S01-E04,HOUSE-B,工作檯下玻璃門層架設備,Appliance,攪拌機下方、轉角工作檯最左端,B-SC01,,visuallyObserved,,設備 | 酒櫃外觀設備
+B-S01-E05,HOUSE-B,銀色攪拌機外觀設備,Appliance,L形檯面左端、資訊立牌右側,B-SC01,,visuallyObserved,,設備 | 攪拌機
+B-S01-E06,HOUSE-B,中島雙圓槽水槽組,Sink,中島靠白色高櫃一端,B-SC01,,visuallyObserved,,水槽
+B-S01-E07,HOUSE-B,工作檯左側平板顯示設備,Appliance,攪拌機左側、立起的螢幕,B-SC01,,visuallyObserved,,設備 | 螢幕
+B-S01-T01,HOUSE-B,L形白色工作檯面,Surface,沿灰色背板轉角延伸,B-SC01,,visuallyObserved,,檯面
+B-S01-T02,HOUSE-B,淺色中島檯面,Surface,雙圓槽與雙色花器所在中島,B-SC01,,visuallyObserved,,檯面 | 島台
+B-S01-X01,HOUSE-B,中島長方形蓋板,Panel,花器旁的灰色平板,B-SC01,,visuallyObserved,,蓋板
+B-S01-O01,HOUSE-B,雙色圓肚玻璃花器,DisplayObject,中島靠工作檯一側,B-SC01,,visuallyObserved,,花器 | 擺設
+B-S01-O02,HOUSE-B,花器內乾燥枝條,DisplayObject,雙色花器內,B-SC01,,visuallyObserved,,擺設
+B-S01-O03,HOUSE-B,有蓋透明展示罐,DisplayObject,煙機右側檯面,B-SC01,,visuallyObserved,,罐子 | 擺設
+B-S01-O04,HOUSE-B,深色展示瓶,DisplayObject,高櫃左側檯面,B-SC01,,visuallyObserved,,瓶子 | 擺設
+B-S01-G01,HOUSE-B,藍色矮玻璃杯第1單元,DisplayObject,透明罐與深色瓶之間；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,杯子 | 擺設
+B-S01-G02,HOUSE-B,藍色矮玻璃杯第2單元,DisplayObject,透明罐與深色瓶之間；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,杯子 | 擺設
+B-S01-O05,HOUSE-B,工作檯香料罐展示組,DisplayAssembly,煙機左側；各小罐未清楚分界,B-SC01,,visuallyObserved,,擺設
+B-S01-O06,HOUSE-B,攪拌機左側資訊立牌,Sign,工作檯左端,B-SC01,,visuallyObserved,,資訊牌 | 擺設
+B-S01-O07,HOUSE-B,隔牆左側抽象畫,Artwork,會客區右側隔牆較大畫框,B-SC01,,visuallyObserved,,畫作 | 擺設
+B-S01-O08,HOUSE-B,隔牆右側小型畫作,Artwork,抽象畫右側上方,B-SC01,,visuallyObserved,,畫作 | 擺設
+B-S01-F01,HOUSE-B,黃框淺色會客沙發,Sofa,遠側地毯與展示書櫃之間,B-SC01,,visuallyObserved,,沙發 | 家具
+B-S01-F02,HOUSE-B,黑色長方形會客桌,Table,黃框沙發旁、三盞吊燈下,B-SC01,,visuallyObserved,,桌子 | 家具
+B-S01-R01,HOUSE-B,會客區淺色地毯,Rug,黃框沙發左前方,B-SC01,,visuallyObserved,,地毯
+B-S01-L01,HOUSE-B,會客桌上方白色吊燈第1單元,Light,會客桌長向排列；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,吊燈
+B-S01-L02,HOUSE-B,會客桌上方白色吊燈第2單元,Light,會客桌長向排列；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,吊燈
+B-S01-L03,HOUSE-B,會客桌上方白色吊燈第3單元,Light,會客桌長向排列；按本面視角由左至右第3單元,B-SC01,,boundaryProvisional,,吊燈
+B-S01-S01,HOUSE-B,遠側開放展示書架模組第1單元,Shelf,黃框沙發背後；按本面視角由左至右第1單元,B-SC01,,boundaryProvisional,,置物架 | 置物櫃 | 櫃子
+B-S01-S02,HOUSE-B,遠側開放展示書架模組第2單元,Shelf,黃框沙發背後；按本面視角由左至右第2單元,B-SC01,,boundaryProvisional,,置物架 | 置物櫃 | 櫃子
+B-S01-S03,HOUSE-B,遠側開放展示書架模組第3單元,Shelf,黃框沙發背後；按本面視角由左至右第3單元,B-SC01,,boundaryProvisional,,置物架 | 置物櫃 | 櫃子
+B-S01-S04,HOUSE-B,遠側開放展示書架模組第4單元,Shelf,黃框沙發背後；按本面視角由左至右第4單元,B-SC01,,boundaryProvisional,,置物架 | 置物櫃 | 櫃子
+B-S01-O09,HOUSE-B,會客桌花器,DisplayObject,黑色會客桌上,B-SC01,,visuallyObserved,,花器 | 擺設
+B-S01-O10,HOUSE-B,會客桌插花,DisplayObject,會客桌花器內,B-SC01,,visuallyObserved,,擺設
+B-S01-O11,HOUSE-B,靠牆地面大型抽象畫,Artwork,黃框沙發左前方牆下,B-SC01,,visuallyObserved,,畫作 | 擺設
+B-S01-E08,HOUSE-B,會客桌旁白色立式設備,Appliance,黑色長桌右側地面；功能不明,B-SC01,,visuallyObserved,,設備
+B-S01-E09,HOUSE-B,牆面黑色突出五金,Fixture,抽象畫隔牆下部,B-SC01,,visuallyObserved,,五金

@@ -1,0 +1,12 @@
+{
+  "houseId": "HOUSE-A",
+  "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+  "objects": 131,
+  "currentClaims": 493,
+  "confirmedClaims": 491,
+  "clearedObsoleteDefaults": 2,
+  "newRevisions": 2,
+  "identityMerges": 0,
+  "identityCandidates": 7,
+  "sourceAttachmentId": "libfile_16a6576161e881919493751a60975736"
+}

@@ -1,0 +1,85 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+taya:07-shapes a owl:Ontology ;
+    dcterms:title "SHACL 資料完整性與身分界線"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+taya:ArticleShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:path taya:articleNumber ],
+        [ sh:class taya:StatuteVersion ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path taya:articleOf ] ;
+    sh:targetClass taya:LegalArticle .
+
+taya:ClaimShape a sh:NodeShape ;
+    sh:or ( taya:ClaimEvidenceBranch taya:ClaimDocumentBranch ) ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:path taya:assertionText ],
+        [ sh:minCount 1 ;
+            sh:path taya:claimAbout ] ;
+    sh:targetClass taya:Claim .
+
+taya:InstructionVideoShape a sh:NodeShape ;
+    sh:property [ sh:minCount 1 ;
+            sh:path taya:about ] ;
+    sh:targetClass taya:VideoContent .
+
+taya:LegalAssessmentShape a sh:NodeShape ;
+    sh:property [ sh:class taya:LegalArticle ;
+            sh:minCount 1 ;
+            sh:path taya:basedOnArticle ],
+        [ sh:datatype xsd:string ;
+            sh:minCount 1 ;
+            sh:path taya:reviewStatus ] ;
+    sh:targetClass taya:LegalAssessment .
+
+taya:MediaShape a sh:NodeShape ;
+    sh:property [ sh:maxCount 0 ;
+            sh:path taya:visibleIn ],
+        [ sh:class taya:Scene ;
+            sh:minCount 1 ;
+            sh:path taya:displayedIn ] ;
+    sh:targetClass taya:MediaContent .
+
+taya:PhysicalIdentityShape a sh:NodeShape ;
+    sh:not [ sh:class taya:InformationContent ] ;
+    sh:property [ sh:minCount 1 ;
+            sh:path rdfs:label ] ;
+    sh:targetClass taya:PhysicalObject .
+
+taya:SceneShape a sh:NodeShape ;
+    sh:not [ sh:class taya:SpatialRegion ] ;
+    sh:targetClass taya:Scene .
+
+taya:StatuteVersionShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:path taya:effectiveUntil ],
+        [ sh:minCount 1 ;
+            sh:path prov:wasDerivedFrom ],
+        [ sh:datatype xsd:date ;
+            sh:maxCount 1 ;
+            sh:path taya:effectiveFrom ],
+        [ sh:class taya:Jurisdiction ;
+            sh:minCount 1 ;
+            sh:path taya:inJurisdiction ] ;
+    sh:targetClass taya:StatuteVersion .
+
+taya:ClaimDocumentBranch sh:property [ sh:class taya:Document ;
+            sh:minCount 1 ;
+            sh:path taya:supportedByDocument ] .
+
+taya:ClaimEvidenceBranch sh:property [ sh:class taya:EvidenceRecord ;
+            sh:minCount 1 ;
+            sh:path taya:supportedBy ] .
+

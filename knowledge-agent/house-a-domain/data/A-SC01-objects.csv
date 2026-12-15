@@ -1,0 +1,40 @@
+﻿id,houseId,label,kind,anchor,status,actualSpaceId,suggestedSpaceId,note
+REC-FR01,HOUSE-A,檯面左側整合式冰箱,Refrigerator,灰色櫃牆檯面左側,userConfirmed,,A-SP01,不因外觀為灰色門板而歸為一般置物櫃。
+REC-C01,HOUSE-A,檯面上方靠冰箱上櫃單元,CabinetFront,面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列,boundaryProvisional,,A-SP01,依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C02,HOUSE-A,檯面上方中央上櫃單元,CabinetFront,面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列,boundaryProvisional,,A-SP01,依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C03,HOUSE-A,檯面上方靠烤箱上櫃單元,CabinetFront,面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列,boundaryProvisional,,A-SP01,依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C04,HOUSE-A,檯面下方左側櫃模組,CabinetFront,靠冰箱的下櫃模組,visuallyObserved,,A-SP01,；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C05,HOUSE-A,檯面下方右側四層抽屜模組,CabinetFront,靠烤箱的下櫃模組,visuallyObserved,,A-SP01,四片可見抽屜面板；容量與開啟機構未確認。；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C07,HOUSE-A,烤箱旁收納高櫃,CabinetFront,烤箱右側窄高櫃,userConfirmed,,A-SP01,；依可見外觀分界建立辨識單元，不保證獨立櫃箱。
+REC-C04-D01,HOUSE-A,左側下櫃上方淺抽,Drawer,REC-C04 上方,visuallyObserved,,A-SP01,
+REC-C04-P01,HOUSE-A,左側下櫃下方大面板,Panel,REC-C04 下方,visuallyObserved,,A-SP01,尚不能確認是門、抽面或其他面板。
+REC-C05-D01,HOUSE-A,右側抽屜櫃第1層抽屜,Drawer,REC-C05 由上到下第1層,visuallyObserved,,A-SP01,
+REC-C05-D02,HOUSE-A,右側抽屜櫃第2層抽屜,Drawer,REC-C05 由上到下第2層,visuallyObserved,,A-SP01,
+REC-C05-D03,HOUSE-A,右側抽屜櫃第3層抽屜,Drawer,REC-C05 由上到下第3層,visuallyObserved,,A-SP01,
+REC-C05-D04,HOUSE-A,右側抽屜櫃第4層抽屜,Drawer,REC-C05 由上到下第4層,visuallyObserved,,A-SP01,
+REC-E01,HOUSE-A,嵌入式烤箱,Oven,櫃牆工作檯面右側，收納高櫃左側,visuallyObserved,,A-SP01,撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。
+REC-E02,HOUSE-A,黑色玻璃爐面,Appliance,島台靠金屬鍋的一端,visuallyObserved,,A-SP01,未確認為電磁爐或其他加熱技術。
+REC-E03,HOUSE-A,黑色單槽水槽,Fixture,島台靠高彈簧式水龍頭的一端,visuallyObserved,,A-SP01,
+REC-E04,HOUSE-A,高彈簧式水龍頭,Fixture,黑色水槽旁,visuallyObserved,,A-SP01,
+REC-S01,HOUSE-A,島台檯面,Surface,連接水槽區與爐面區的白底深色紋路檯面,visuallyObserved,,A-SP01,保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。
+REC-S03,HOUSE-A,櫃牆工作檯面,Surface,三個上櫃下方,visuallyObserved,,A-SP01,
+REC-S04,HOUSE-A,櫃牆背板,Surface,櫃牆工作檯面後方,visuallyObserved,,A-SP01,
+REC-F01,HOUSE-A,接待檯,Furniture,Beckermann 字樣附近的紋路立面,visuallyObserved,,,
+REC-F02,HOUSE-A,後方桌子,Furniture,冰箱使用影片後方可見的實體桌面,visuallyObserved,,,
+REC-O01,HOUSE-A,有蓋金屬鍋,DisplayObject,爐面上,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O02,HOUSE-A,白色壺形花器,DisplayObject,島台中段,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O03,HOUSE-A,插花擺飾,DisplayObject,白色花器內,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O04,HOUSE-A,透明圓筒容器,DisplayObject,白色花器旁,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O06,HOUSE-A,BOSCH 服務資訊立牌,DisplayObject,島台上靠花器,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O08,HOUSE-A,白色研缽狀器皿,DisplayObject,櫃牆檯面書籍旁,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O09,HOUSE-A,紅白資訊展示牌一,DisplayObject,櫃牆檯面中央，靠冰箱側,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O10,HOUSE-A,紅白資訊展示牌二,DisplayObject,櫃牆檯面中央，靠烤箱側,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O11,HOUSE-A,藍白資訊展示牌,DisplayObject,櫃牆檯面右側,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-O12,HOUSE-A,金屬色裝飾物,DisplayObject,藍白資訊牌旁,visuallyObserved,,A-SP01,名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。
+REC-B01,HOUSE-A,Beckermann 品牌字樣,Sign,接待檯後方白色立面,visuallyObserved,,A-SP01,只記錄可見外觀與位置，不由標誌推定其他設備品牌。
+REC-B05,HOUSE-A,出口指示燈,Sign,天花附近,visuallyObserved,,A-SP01,只記錄可見外觀與位置，不由標誌推定其他設備品牌。
+REC-B07,HOUSE-A,地坪,Surface,場景地面,visuallyObserved,,A-SP01,只記錄可見外觀與位置，不由標誌推定其他設備品牌。
+REC-B08,HOUSE-A,透明裝飾吊燈,Light,島台上方天花,visuallyObserved,,,只記錄可見外觀與位置，不由標誌推定其他設備品牌。
+A-S01-L01,HOUSE-A,接待廳上櫃下方第1段條燈,Light,面向櫃牆，由冰箱往烤箱第1段,visuallyObserved,,A-SP01,只記可見燈段，電路與是否共用驅動器待確認。
+A-S01-L02,HOUSE-A,接待廳上櫃下方第2段條燈,Light,面向櫃牆，由冰箱往烤箱第2段,visuallyObserved,,A-SP01,只記可見燈段，電路與是否共用驅動器待確認。
+A-S01-L03,HOUSE-A,接待廳上櫃下方第3段條燈,Light,面向櫃牆，由冰箱往烤箱第3段,visuallyObserved,,A-SP01,只記可見燈段，電路與是否共用驅動器待確認。

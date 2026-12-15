@@ -1,0 +1,14 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+taya:foundation a owl:Ontology ;
+    dcterms:title "大雅看屋專案模組化本體基礎"@zh-Hant ;
+    owl:imports taya:01-core,
+        taya:02-building-equipment,
+        taya:03-terminology,
+        taya:04-legal,
+        taya:05-alignments,
+        taya:06-reception-bridge ;
+    owl:versionInfo "1.0.0" .
+

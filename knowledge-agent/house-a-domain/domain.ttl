@@ -1,0 +1,870 @@
+@prefix dom: <https://example.org/taya/domain/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+dom:Accessory a owl:Class ;
+    rdfs:label "Accessory：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:AccessoryMarker a owl:Class ;
+    rdfs:label "Accessory指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:Artwork a owl:Class ;
+    rdfs:label "Artwork：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObject .
+
+dom:ArtworkMarker a owl:Class ;
+    rdfs:label "Artwork指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObjectMarker,
+        dom:ObjectMarker .
+
+dom:AssetRegistration a owl:Class ;
+    rdfs:label "AssetRegistration" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Book a owl:Class ;
+    rdfs:label "Book：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObject .
+
+dom:BookMarker a owl:Class ;
+    rdfs:label "Book指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObjectMarker,
+        dom:ObjectMarker .
+
+dom:BuildingMarker a owl:Class ;
+    rdfs:label "實體建築指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:CabinetFront a owl:Class ;
+    rdfs:label "櫃體門面或面板：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:CabinetFrontMarker a owl:Class ;
+    rdfs:label "櫃體門面或面板指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:CaptureLocation a owl:Class ;
+    rdfs:label "實際拍攝位置" ;
+    rdfs:subClassOf dom:SpatialRegion .
+
+dom:Chair a owl:Class ;
+    rdfs:label "椅子：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Furniture .
+
+dom:ChairMarker a owl:Class ;
+    rdfs:label "椅子指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FurnitureMarker,
+        dom:ObjectMarker .
+
+dom:ControlPanel a owl:Class ;
+    rdfs:label "ControlPanel：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Equipment .
+
+dom:ControlPanelMarker a owl:Class ;
+    rdfs:label "ControlPanel指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:EquipmentMarker,
+        dom:ObjectMarker .
+
+dom:Cooktop a owl:Class ;
+    rdfs:label "Cooktop：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Appliance .
+
+dom:CooktopMarker a owl:Class ;
+    rdfs:label "Cooktop指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ApplianceMarker,
+        dom:ObjectMarker .
+
+dom:Curtain a owl:Class ;
+    rdfs:label "Curtain：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:CurtainMarker a owl:Class ;
+    rdfs:label "Curtain指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:DimensionExample a owl:Class ;
+    rdfs:label "DimensionExample" ;
+    rdfs:subClassOf dom:DimensionSpecification .
+
+dom:DisplayAssembly a owl:Class ;
+    rdfs:label "DisplayAssembly：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:DisplayAssemblyMarker a owl:Class ;
+    rdfs:label "DisplayAssembly指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:DisplayObject a owl:Class ;
+    rdfs:label "DisplayObject：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObject .
+
+dom:DisplayObjectMarker a owl:Class ;
+    rdfs:label "DisplayObject指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObjectMarker,
+        dom:ObjectMarker .
+
+dom:Door a owl:Class ;
+    rdfs:label "Door：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:DoorMarker a owl:Class ;
+    rdfs:label "Door指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:Drawer a owl:Class ;
+    rdfs:label "Drawer：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:DrawerMarker a owl:Class ;
+    rdfs:label "Drawer指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:Faucet a owl:Class ;
+    rdfs:label "Faucet：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Fixture .
+
+dom:FaucetMarker a owl:Class ;
+    rdfs:label "Faucet指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FixtureMarker,
+        dom:ObjectMarker .
+
+dom:ImageContent a owl:Class ;
+    rdfs:label "ImageContent" ;
+    rdfs:subClassOf dom:Media .
+
+dom:InstallationEvent a owl:Class ;
+    rdfs:label "InstallationEvent" ;
+    rdfs:subClassOf dom:Event .
+
+dom:InventoryGap a owl:Class ;
+    rdfs:label "未完成盤點事項"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Light a owl:Class ;
+    rdfs:label "Light：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Equipment .
+
+dom:LightMarker a owl:Class ;
+    rdfs:label "Light指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:EquipmentMarker,
+        dom:ObjectMarker .
+
+dom:MaintenanceEvent a owl:Class ;
+    rdfs:label "MaintenanceEvent" ;
+    rdfs:subClassOf dom:Event .
+
+dom:Mirror a owl:Class ;
+    rdfs:label "Mirror：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:MirrorMarker a owl:Class ;
+    rdfs:label "Mirror指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:ObservationEvent a owl:Class ;
+    rdfs:label "ObservationEvent" ;
+    rdfs:subClassOf dom:Event .
+
+dom:Outlet a owl:Class ;
+    rdfs:label "Outlet：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Fixture .
+
+dom:OutletMarker a owl:Class ;
+    rdfs:label "Outlet指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FixtureMarker,
+        dom:ObjectMarker .
+
+dom:Oven a owl:Class ;
+    rdfs:label "烤箱：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Appliance .
+
+dom:OvenMarker a owl:Class ;
+    rdfs:label "烤箱指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ApplianceMarker,
+        dom:ObjectMarker .
+
+dom:Panel a owl:Class ;
+    rdfs:label "Panel：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:PanelMarker a owl:Class ;
+    rdfs:label "Panel指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:Plant a owl:Class ;
+    rdfs:label "Plant：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:PlantMarker a owl:Class ;
+    rdfs:label "Plant指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:PolicyApplication a owl:Class ;
+    rdfs:label "PolicyApplication" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:RangeHood a owl:Class ;
+    rdfs:label "RangeHood：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Appliance .
+
+dom:RangeHoodMarker a owl:Class ;
+    rdfs:label "RangeHood指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ApplianceMarker,
+        dom:ObjectMarker .
+
+dom:Refrigerator a owl:Class ;
+    rdfs:label "Refrigerator：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Appliance .
+
+dom:RefrigeratorMarker a owl:Class ;
+    rdfs:label "Refrigerator指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ApplianceMarker,
+        dom:ObjectMarker .
+
+dom:RegionRegistration a owl:Class ;
+    rdfs:label "RegionRegistration" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Rug a owl:Class ;
+    rdfs:label "Rug：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObject .
+
+dom:RugMarker a owl:Class ;
+    rdfs:label "Rug指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:MovableObjectMarker,
+        dom:ObjectMarker .
+
+dom:Shelf a owl:Class ;
+    rdfs:label "Shelf：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:StorageFurniture .
+
+dom:ShelfMarker a owl:Class ;
+    rdfs:label "Shelf指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:StorageFurnitureMarker .
+
+dom:Sign a owl:Class ;
+    rdfs:label "Sign：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:SignMarker a owl:Class ;
+    rdfs:label "Sign指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:Sink a owl:Class ;
+    rdfs:label "Sink：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Fixture .
+
+dom:SinkMarker a owl:Class ;
+    rdfs:label "Sink指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FixtureMarker,
+        dom:ObjectMarker .
+
+dom:Sofa a owl:Class ;
+    rdfs:label "沙發：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Furniture .
+
+dom:SofaMarker a owl:Class ;
+    rdfs:label "沙發指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FurnitureMarker,
+        dom:ObjectMarker .
+
+dom:StorageExample a owl:Class ;
+    rdfs:label "StorageExample" ;
+    rdfs:subClassOf dom:StorageSpecification .
+
+dom:Surface a owl:Class ;
+    rdfs:label "Surface：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:SurfaceMarker a owl:Class ;
+    rdfs:label "Surface指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:Table a owl:Class ;
+    rdfs:label "桌子：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Furniture .
+
+dom:TableMarker a owl:Class ;
+    rdfs:label "桌子指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FurnitureMarker,
+        dom:ObjectMarker .
+
+dom:UsageEvent a owl:Class ;
+    rdfs:label "UsageEvent" ;
+    rdfs:subClassOf dom:Event .
+
+dom:ValuationExample a owl:Class ;
+    rdfs:label "ValuationExample" ;
+    rdfs:subClassOf dom:ValuationSpecification .
+
+dom:Wardrobe a owl:Class ;
+    rdfs:label "衣櫃：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:CabinetUnit .
+
+dom:WardrobeMarker a owl:Class ;
+    rdfs:label "衣櫃指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:CabinetUnitMarker,
+        dom:ObjectMarker .
+
+dom:Window a owl:Class ;
+    rdfs:label "Window：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalComponent .
+
+dom:WindowMarker a owl:Class ;
+    rdfs:label "Window指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:PhysicalComponentMarker .
+
+dom:aboutObject a owl:ObjectProperty ;
+    rdfs:domain dom:Media ;
+    rdfs:range dom:ObjectMarker .
+
+dom:actualSpace a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:SpaceRecord .
+
+dom:aggregation a owl:DatatypeProperty .
+
+dom:alias a owl:DatatypeProperty .
+
+dom:amount a owl:DatatypeProperty .
+
+dom:anchor a owl:DatatypeProperty .
+
+dom:assertionSource a owl:ObjectProperty ;
+    rdfs:range dom:Source .
+
+dom:basis a owl:DatatypeProperty .
+
+dom:canonicalMarker a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:ObjectMarker .
+
+dom:capacityBasis a owl:DatatypeProperty .
+
+dom:capacityText a owl:DatatypeProperty .
+
+dom:capturesSpace a owl:ObjectProperty ;
+    rdfs:domain dom:CapturePoint ;
+    rdfs:range dom:SpaceRecord .
+
+dom:changeReason a owl:DatatypeProperty .
+
+dom:claimAboutMarker a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:ObjectMarker .
+
+dom:confirmationEvidence a owl:DatatypeProperty .
+
+dom:currency a owl:DatatypeProperty .
+
+dom:decision a owl:DatatypeProperty .
+
+dom:denotesPhysicalObject a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:PhysicalObject .
+
+dom:depictsPlace a owl:ObjectProperty ;
+    rdfs:domain dom:TourCollection ;
+    rdfs:range dom:ShowroomPlace .
+
+dom:depthCm a owl:DatatypeProperty .
+
+dom:derivedFromAssertion a owl:ObjectProperty ;
+    rdfs:domain dom:InformationRecord ;
+    rdfs:range dom:KnowledgeAssertion .
+
+dom:describesPhysicalSpace a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:domain dom:SpaceRecord ;
+    rdfs:range dom:PhysicalSpace .
+
+dom:displayedIn a owl:ObjectProperty ;
+    rdfs:domain dom:Media ;
+    rdfs:range dom:Scene .
+
+dom:effectiveFrom a owl:DatatypeProperty .
+
+dom:envelopeLitres a owl:DatatypeProperty .
+
+dom:estimateText a owl:DatatypeProperty .
+
+dom:evidence a owl:DatatypeProperty .
+
+dom:expectedIntent a owl:DatatypeProperty .
+
+dom:fieldName a owl:DatatypeProperty .
+
+dom:formula a owl:DatatypeProperty .
+
+dom:governedByPolicy a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:SalePolicy .
+
+dom:hasAssertion a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeProfile ;
+    rdfs:range dom:KnowledgeAssertion .
+
+dom:hasCapturePoint a owl:ObjectProperty ;
+    rdfs:range dom:CapturePoint .
+
+dom:hasCurrentAssertion a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeProfile ;
+    rdfs:range dom:KnowledgeAssertion .
+
+dom:hasDepth a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasEnvelopeVolume a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasHeight a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasInnerDepth a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasInnerHeight a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasInnerWidth a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasInstructionVideo a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:Media .
+
+dom:hasKnowledgeProfile a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:KnowledgeProfile .
+
+dom:hasKnownValue a owl:DatatypeProperty .
+
+dom:hasObjectMarker a owl:ObjectProperty .
+
+dom:hasPhysicalInstructionVideo a owl:ObjectProperty ;
+    rdfs:domain dom:PhysicalObject ;
+    rdfs:range dom:VideoContent .
+
+dom:hasPlanningVolume a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:hasProductModel a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:ProductModel .
+
+dom:hasScene a owl:ObjectProperty .
+
+dom:hasStep a owl:ObjectProperty ;
+    rdfs:domain dom:UsageInstruction ;
+    rdfs:range dom:InstructionStep .
+
+dom:hasStructuredValue a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:InformationRecord .
+
+dom:hasWidth a owl:ObjectProperty ;
+    rdfs:range dom:QuantityValue .
+
+dom:heightCm a owl:DatatypeProperty .
+
+dom:hypothesizedKind a owl:DatatypeProperty .
+
+dom:identifier a owl:DatatypeProperty .
+
+dom:identityStatus a owl:DatatypeProperty .
+
+dom:inHouse a owl:FunctionalProperty,
+        owl:ObjectProperty ;
+    rdfs:range dom:House ;
+    rdfs:subPropertyOf dom:belongsToTour .
+
+dom:includedInParentId a owl:DatatypeProperty .
+
+dom:includedInSale a owl:DatatypeProperty .
+
+dom:innerDepthCm a owl:DatatypeProperty .
+
+dom:innerHeightCm a owl:DatatypeProperty .
+
+dom:innerWidthCm a owl:DatatypeProperty .
+
+dom:instructionText a owl:DatatypeProperty .
+
+dom:knowledgeStatus a owl:DatatypeProperty .
+
+dom:label a owl:DatatypeProperty .
+
+dom:leftMarker a owl:ObjectProperty ;
+    rdfs:domain dom:IdentityReview ;
+    rdfs:range dom:ObjectMarker .
+
+dom:lifecycleState a owl:DatatypeProperty .
+
+dom:maxTwd a owl:DatatypeProperty .
+
+dom:maximumEstimate a owl:ObjectProperty ;
+    rdfs:domain dom:ValuationSpecification ;
+    rdfs:range dom:QuantityValue .
+
+dom:measurementText a owl:DatatypeProperty .
+
+dom:measurementUnit a owl:DatatypeProperty .
+
+dom:minTwd a owl:DatatypeProperty .
+
+dom:minimumEstimate a owl:ObjectProperty ;
+    rdfs:domain dom:ValuationSpecification ;
+    rdfs:range dom:QuantityValue .
+
+dom:note a owl:DatatypeProperty .
+
+dom:numericValue a owl:DatatypeProperty .
+
+dom:observedInScene a owl:ObjectProperty ;
+    rdfs:domain dom:Observation ;
+    rdfs:range dom:Scene .
+
+dom:observedObject a owl:ObjectProperty ;
+    rdfs:domain dom:Observation ;
+    rdfs:range dom:ObjectMarker .
+
+dom:ontology a owl:Ontology ;
+    rdfs:comment "獨立領域設計；本版不匯入或對應上層本體。物件標記數非確認獨立實體數。"@zh-Hant .
+
+dom:partOf a owl:ObjectProperty ;
+    rdfs:comment "標記層的部件紀錄；不可直接對齊物理 partOf。"@zh-Hant ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:ObjectMarker .
+
+dom:partOfBuilding a owl:ObjectProperty ;
+    rdfs:domain dom:ShowroomPlace ;
+    rdfs:range dom:Building .
+
+dom:physicalPartOf a owl:ObjectProperty ;
+    rdfs:domain dom:PhysicalObject ;
+    rdfs:range dom:PhysicalObject .
+
+dom:placedOn a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:ObjectMarker .
+
+dom:planningUsableLitres a owl:DatatypeProperty .
+
+dom:pricingUnit a owl:DatatypeProperty .
+
+dom:proposesObject a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:PhysicalObjectHypothesis .
+
+dom:proposesRegion a owl:ObjectProperty ;
+    rdfs:domain dom:SpaceRecord ;
+    rdfs:range dom:SpatialRegionHypothesis .
+
+dom:questionAboutObject a owl:ObjectProperty ;
+    rdfs:domain dom:CompetencyQuestion ;
+    rdfs:range dom:ObjectMarker .
+
+dom:questionText a owl:DatatypeProperty .
+
+dom:quotedObject a owl:ObjectProperty ;
+    rdfs:domain dom:Quote ;
+    rdfs:range dom:ObjectMarker .
+
+dom:quotedOn a owl:DatatypeProperty .
+
+dom:recordedAt a owl:DatatypeProperty .
+
+dom:recordedBy a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:SoftwareAgent .
+
+dom:recordedInEvent a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:ClaimRecordingEvent .
+
+dom:revision a owl:DatatypeProperty .
+
+dom:rightMarker a owl:ObjectProperty ;
+    rdfs:domain dom:IdentityReview ;
+    rdfs:range dom:ObjectMarker .
+
+dom:role a owl:DatatypeProperty .
+
+dom:roleConcept a owl:ObjectProperty ;
+    rdfs:domain dom:RoleAssignment ;
+    rdfs:range dom:UsageRoleConcept .
+
+dom:source a owl:ObjectProperty ;
+    rdfs:range dom:Source .
+
+dom:sphericalCoordinates a owl:DatatypeProperty .
+
+dom:status a owl:DatatypeProperty .
+
+dom:stepOrder a owl:DatatypeProperty .
+
+dom:suggestedSpace a owl:ObjectProperty ;
+    rdfs:domain dom:ObjectMarker ;
+    rdfs:range dom:SpaceRecord .
+
+dom:supersedes a owl:ObjectProperty ;
+    rdfs:domain dom:KnowledgeAssertion ;
+    rdfs:range dom:KnowledgeAssertion .
+
+dom:unit a owl:ObjectProperty ;
+    rdfs:domain dom:QuantityValue .
+
+dom:unitCode a owl:DatatypeProperty .
+
+dom:url a owl:DatatypeProperty .
+
+dom:usableFactor a owl:DatatypeProperty .
+
+dom:valueJson a owl:DatatypeProperty .
+
+dom:virtuallyLinksToScene a owl:ObjectProperty ;
+    rdfs:comment "同房屋內數位場景切換；不表示相鄰或可直接步行。"@zh-Hant .
+
+dom:visibleInScene a owl:ObjectProperty .
+
+dom:widthCm a owl:DatatypeProperty .
+
+dom:Building a owl:Class ;
+    rdfs:label "實體建築：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:CabinetUnit a owl:Class ;
+    rdfs:label "櫃體：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:StorageFurniture .
+
+dom:CabinetUnitMarker a owl:Class ;
+    rdfs:label "櫃體指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker,
+        dom:StorageFurnitureMarker .
+
+dom:CapturePointRecord a owl:Class ;
+    rdfs:label "CapturePointRecord" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:ClaimRecordingEvent a owl:Class ;
+    rdfs:label "ClaimRecordingEvent" ;
+    rdfs:subClassOf dom:Event .
+
+dom:CompetencyQuestion a owl:Class ;
+    rdfs:label "CompetencyQuestion" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:DimensionSpecification a owl:Class ;
+    rdfs:label "DimensionSpecification" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:FixedFixture a owl:Class ;
+    rdfs:label "FixedFixture：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:FixedFixtureMarker a owl:Class ;
+    rdfs:label "FixedFixture指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:House a owl:Class ;
+    rdfs:label "導覽資料集合（相容舊 House 名稱，非建築個體）"@zh-Hant ;
+    rdfs:subClassOf dom:TourCollection .
+
+dom:InstructionStep a owl:Class ;
+    rdfs:label "InstructionStep" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:PhysicalObjectHypothesis a owl:Class ;
+    rdfs:label "待確認物件指認假設" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:PhysicalSpace a owl:Class ;
+    rdfs:label "確證空間區域" ;
+    rdfs:subClassOf dom:SpatialRegion .
+
+dom:ProductModel a owl:Class ;
+    rdfs:label "共用產品型號，與各房屋實體分開"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Quote a owl:Class ;
+    rdfs:label "有日期與來源的個別報價"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:RoleAssignment a owl:Class ;
+    rdfs:label "RoleAssignment" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:SalePolicy a owl:Class ;
+    rdfs:label "SalePolicy" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:SoftwareAgent a owl:Class ;
+    rdfs:label "SoftwareAgent" .
+
+dom:SpatialRegionHypothesis a owl:Class ;
+    rdfs:label "待確認空間假設" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:StorageSpecification a owl:Class ;
+    rdfs:label "StorageSpecification" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:UsageInstruction a owl:Class ;
+    rdfs:label "使用與維護說明文件" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:UsageRoleConcept a owl:Class ;
+    rdfs:label "UsageRoleConcept" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:VideoContent a owl:Class ;
+    rdfs:label "VideoContent" ;
+    rdfs:subClassOf dom:Media .
+
+dom:belongsToTour a owl:ObjectProperty ;
+    rdfs:range dom:TourCollection .
+
+dom:CapturePoint a owl:Class ;
+    rdfs:label "拍攝點資料紀錄，不是實際空間點"@zh-Hant ;
+    rdfs:subClassOf dom:CapturePointRecord,
+        dom:InformationRecord .
+
+dom:IdentityReview a owl:Class ;
+    rdfs:label "身分核對紀錄"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Observation a owl:Class ;
+    rdfs:label "特定場景的觀察紀錄"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Scene a owl:Class ;
+    rdfs:label "全景導覽場景"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord ;
+    owl:disjointWith dom:SpaceRecord .
+
+dom:ShowroomPlace a owl:Class ;
+    rdfs:label "展示場所空間" ;
+    rdfs:subClassOf dom:SpatialRegion .
+
+dom:Source a owl:Class ;
+    rdfs:label "資訊來源紀錄"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:StorageFurniture a owl:Class ;
+    rdfs:label "收納家具：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Furniture .
+
+dom:StorageFurnitureMarker a owl:Class ;
+    rdfs:label "收納家具指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FurnitureMarker,
+        dom:ObjectMarker .
+
+dom:Equipment a owl:Class ;
+    rdfs:label "Equipment：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:EquipmentMarker a owl:Class ;
+    rdfs:label "Equipment指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:Fixture a owl:Class ;
+    rdfs:label "Fixture：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:FixedFixture .
+
+dom:FixtureMarker a owl:Class ;
+    rdfs:label "Fixture指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:FixedFixtureMarker,
+        dom:ObjectMarker .
+
+dom:KnowledgeProfile a owl:Class ;
+    rdfs:label "KnowledgeProfile" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:TourCollection a owl:Class ;
+    rdfs:label "導覽資料集合" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:ValuationSpecification a owl:Class ;
+    rdfs:label "ValuationSpecification" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:Appliance a owl:Class ;
+    rdfs:label "Appliance：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:Equipment .
+
+dom:ApplianceMarker a owl:Class ;
+    rdfs:label "Appliance指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:EquipmentMarker,
+        dom:ObjectMarker .
+
+dom:Furniture a owl:Class ;
+    rdfs:label "家具：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:FurnitureMarker a owl:Class ;
+    rdfs:label "家具指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:MovableObject a owl:Class ;
+    rdfs:label "MovableObject：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:MovableObjectMarker a owl:Class ;
+    rdfs:label "MovableObject指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:SpatialRegion a owl:Class ;
+    rdfs:label "實際空間區域" .
+
+dom:Media a owl:Class ;
+    rdfs:label "疊加媒體，與實體標記分開"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord ;
+    owl:disjointWith dom:ObjectMarker .
+
+dom:Event a owl:Class ;
+    rdfs:label "事件或過程" .
+
+dom:PhysicalComponent a owl:Class ;
+    rdfs:label "PhysicalComponent：物理物件類型"@zh-Hant ;
+    rdfs:subClassOf dom:PhysicalObject .
+
+dom:PhysicalComponentMarker a owl:Class ;
+    rdfs:label "PhysicalComponent指認標記"@zh-Hant ;
+    rdfs:subClassOf dom:ObjectMarker .
+
+dom:SpaceRecord a owl:Class ;
+    rdfs:label "拍攝區域紀錄，邊界與獨立房間性待確認"@zh-Hant ;
+    rdfs:comment "描述區域的資訊紀錄，不是空間區域本身。"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:KnowledgeAssertion a owl:Class ;
+    rdfs:label "有來源與版本的知識主張" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:QuantityValue a owl:Class ;
+    rdfs:label "帶單位數值" ;
+    rdfs:subClassOf dom:InformationRecord .
+
+dom:PhysicalObject a owl:Class ;
+    rdfs:label "物理物件" .
+
+dom:InformationRecord a owl:Class ;
+    rdfs:label "資訊紀錄" .
+
+dom:ObjectMarker a owl:Class ;
+    rdfs:label "對實體或部件的穩定指認標記；跨場景身分可能尚未確認"@zh-Hant ;
+    rdfs:subClassOf dom:InformationRecord .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( dom:PhysicalObject dom:InformationRecord dom:SpatialRegion dom:Event ) .
+

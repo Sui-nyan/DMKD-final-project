@@ -1,0 +1,192 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+taya:01-core a owl:Ontology ;
+    dcterms:title "通用基礎核心：物件、資訊、空間、事件與部分"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+taya:ImageContent a owl:Class ;
+    rdfs:label "圖片內容"@zh-Hant ;
+    rdfs:subClassOf taya:MediaContent ;
+    skos:definition "圖片形式的資訊內容。"@zh-Hant .
+
+taya:InventoryTask a owl:Class ;
+    rdfs:label "待盤點紀錄"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "尚待辨識或補證據的盤點工作，不作為已確認物件。"@zh-Hant .
+
+taya:Organization a owl:Class ;
+    rdfs:label "組織"@zh-Hant ;
+    rdfs:subClassOf taya:Agent ;
+    skos:definition "品牌公司、管理組織等行動者。"@zh-Hant .
+
+taya:ViewRegion a owl:Class ;
+    rdfs:label "辨識分區"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"@zh-Hant .
+
+taya:about a owl:ObjectProperty ;
+    rdfs:label "內容關於"@zh-Hant ;
+    rdfs:domain taya:InformationContent ;
+    rdfs:range taya:Entity .
+
+taya:assertedBy a owl:ObjectProperty ;
+    rdfs:label "由…提出"@zh-Hant ;
+    rdfs:domain taya:Claim ;
+    rdfs:range taya:Agent .
+
+taya:assertionText a owl:DatatypeProperty ;
+    rdfs:label "說法內容"@zh-Hant ;
+    rdfs:domain taya:Claim ;
+    rdfs:range xsd:string .
+
+taya:canonicalObject a owl:ObjectProperty ;
+    rdfs:label "舊編號轉向物件"@zh-Hant ;
+    rdfs:domain taya:RetiredIdentifierRecord ;
+    rdfs:range taya:Entity .
+
+taya:claimAbout a owl:ObjectProperty ;
+    rdfs:label "說法所指對象"@zh-Hant ;
+    rdfs:domain taya:Claim ;
+    rdfs:range taya:Entity .
+
+taya:depictsSpace a owl:ObjectProperty ;
+    rdfs:label "拍攝或呈現空間"@zh-Hant ;
+    rdfs:domain taya:Scene ;
+    rdfs:range taya:SpatialRegion .
+
+taya:directPartOf a owl:ObjectProperty ;
+    rdfs:label "直接隸屬於"@zh-Hant ;
+    rdfs:domain taya:Entity ;
+    rdfs:range taya:Entity ;
+    rdfs:subPropertyOf taya:partOf .
+
+taya:displayedIn a owl:ObjectProperty ;
+    rdfs:label "在場景展示媒體"@zh-Hant ;
+    rdfs:domain taya:MediaContent ;
+    rdfs:range taya:Scene .
+
+taya:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "具有證據"@zh-Hant ;
+    rdfs:domain taya:InformationContent ;
+    rdfs:range taya:EvidenceRecord .
+
+taya:hasInstructionVideo a owl:ObjectProperty ;
+    rdfs:label "有操作說明影片"@zh-Hant ;
+    rdfs:domain taya:PhysicalObject ;
+    rdfs:range taya:VideoContent .
+
+taya:hasPart a owl:ObjectProperty ;
+    rdfs:label "包含部分"@zh-Hant ;
+    rdfs:domain taya:Entity ;
+    rdfs:range taya:Entity ;
+    owl:inverseOf taya:partOf .
+
+taya:legacyIdentifier a owl:DatatypeProperty ;
+    rdfs:label "舊盤點編號"@zh-Hant ;
+    rdfs:domain taya:RetiredIdentifierRecord ;
+    rdfs:range xsd:string .
+
+taya:locatedIn a owl:ObjectProperty ;
+    rdfs:label "實際位於"@zh-Hant ;
+    rdfs:domain taya:PhysicalObject ;
+    rdfs:range taya:SpatialRegion .
+
+taya:referenceFrame a owl:DatatypeProperty ;
+    rdfs:label "位置參考方向"@zh-Hant ;
+    rdfs:domain taya:InformationContent ;
+    rdfs:range xsd:string .
+
+taya:supportedBy a owl:ObjectProperty ;
+    rdfs:label "由證據支持"@zh-Hant ;
+    rdfs:domain taya:Claim ;
+    rdfs:range taya:EvidenceRecord .
+
+taya:supportedByDocument a owl:ObjectProperty ;
+    rdfs:label "由文件支持"@zh-Hant ;
+    rdfs:domain taya:Claim ;
+    rdfs:range taya:Document .
+
+taya:visibleIn a owl:ObjectProperty ;
+    rdfs:label "在場景中可見"@zh-Hant ;
+    rdfs:domain taya:PhysicalObject ;
+    rdfs:range taya:Scene .
+
+taya:Document a owl:Class ;
+    rdfs:label "文件內容"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "有組織的資訊內容，例如手冊、報價文件或設計說明。"@zh-Hant .
+
+taya:Event a owl:Class ;
+    rdfs:label "事件或過程"@zh-Hant ;
+    rdfs:subClassOf taya:Entity ;
+    skos:definition "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"@zh-Hant .
+
+taya:VideoContent a owl:Class ;
+    rdfs:label "影片內容"@zh-Hant ;
+    rdfs:subClassOf taya:MediaContent ;
+    skos:definition "影片形式的資訊內容；可介紹設備、流程或其他事物。"@zh-Hant .
+
+taya:Agent a owl:Class ;
+    rdfs:label "行動者"@zh-Hant ;
+    rdfs:subClassOf taya:Entity ;
+    skos:definition "對活動或資訊負責的人、組織或其他行動者。"@zh-Hant .
+
+taya:EvidenceRecord a owl:Class ;
+    rdfs:label "證據紀錄"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "用來支持說法的觀察、文件或確認紀錄。"@zh-Hant .
+
+taya:RetiredIdentifierRecord a owl:Class ;
+    rdfs:label "舊編號修訂紀錄"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"@zh-Hant .
+
+taya:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "是…的一部分"@zh-Hant ;
+    rdfs:domain taya:Entity ;
+    rdfs:range taya:Entity .
+
+taya:MediaContent a owl:Class ;
+    rdfs:label "媒體內容"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "供使用者觀看的資訊內容，不是展示空間的實體設備。"@zh-Hant .
+
+taya:Scene a owl:Class ;
+    rdfs:label "拍攝場景"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "一個全景拍攝或展示場景的資訊表示，不等同實際空間。"@zh-Hant .
+
+taya:SpatialRegion a owl:Class ;
+    rdfs:label "空間區域"@zh-Hant ;
+    rdfs:subClassOf taya:Entity ;
+    skos:definition "具有空間範圍的區域；名稱或全景照片本身不是該區域。"@zh-Hant .
+
+taya:PhysicalObject a owl:Class ;
+    rdfs:label "物理物件"@zh-Hant ;
+    rdfs:subClassOf taya:Entity ;
+    skos:definition "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"@zh-Hant .
+
+taya:Claim a owl:Class ;
+    rdfs:label "有來源的說法"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"@zh-Hant .
+
+taya:InformationContent a owl:Class ;
+    rdfs:label "資訊內容"@zh-Hant ;
+    rdfs:subClassOf taya:Entity ;
+    skos:definition "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"@zh-Hant .
+
+taya:Entity a owl:Class ;
+    rdfs:label "實體"@zh-Hant ;
+    skos:definition "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"@zh-Hant .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( taya:PhysicalObject taya:InformationContent taya:SpatialRegion taya:Event ) .
+

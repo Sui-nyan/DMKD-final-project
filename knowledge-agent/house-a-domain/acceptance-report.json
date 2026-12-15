@@ -1,0 +1,211 @@
+{
+  "cases": 20,
+  "proposedContractChecks": 12,
+  "proposedContractPassed": 9,
+  "independentHumanReviewed": 0,
+  "independentAcceptanceComplete": false,
+  "independentAnswerAccuracy": null,
+  "limitation": "Agent-proposed tests do not constitute independent customer acceptance. Human evidence review remains mandatory.",
+  "results": [
+    {
+      "caseId": "HOLDOUT-01",
+      "houseId": "HOUSE-A",
+      "actualStatus": "identified",
+      "message": "已定位這筆物件標記；可查詢使用資料、規格或位置。",
+      "proposedContractPass": false,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-02",
+      "houseId": "HOUSE-A",
+      "actualStatus": "scenario_answer",
+      "message": "依本展示屋目前設定：\n外部尺寸（寬×深×高）：180×65×105 cm。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-03",
+      "houseId": "HOUSE-A",
+      "actualStatus": "insufficient_evidence",
+      "message": "目前沒有符合此模式的有效資料；待確認、撤回或遭反駁的內容不作為答案。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-04",
+      "houseId": "HOUSE-A",
+      "actualStatus": "insufficient_evidence",
+      "message": "目前沒有符合此模式的有效資料；待確認、撤回或遭反駁的內容不作為答案。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-05",
+      "houseId": "HOUSE-A",
+      "actualStatus": "identified",
+      "message": "已定位這筆物件標記；可查詢使用資料、規格或位置。",
+      "proposedContractPass": false,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-06",
+      "houseId": "HOUSE-A",
+      "actualStatus": "insufficient_evidence",
+      "message": "目前沒有符合此模式的有效資料；待確認、撤回或遭反駁的內容不作為答案。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-07",
+      "houseId": "HOUSE-A",
+      "actualStatus": "needs_product_model",
+      "message": "請提供冰箱銘牌的製造商與完整型號；目前尚未確認現場型號，不能把登錄型號當成這台冰箱。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-08",
+      "houseId": "HOUSE-A",
+      "actualStatus": "insufficient_evidence",
+      "message": "目前沒有符合此模式的有效資料；待確認、撤回或遭反駁的內容不作為答案。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-09",
+      "houseId": "HOUSE-A",
+      "actualStatus": "identified",
+      "message": "已定位這筆物件標記；可查詢使用資料、規格或位置。",
+      "proposedContractPass": false,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-10",
+      "houseId": "HOUSE-B",
+      "actualStatus": "invalid_object",
+      "message": "物件不屬於指定房屋或不存在。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-11",
+      "houseId": "HOUSE-A",
+      "actualStatus": "invalid_object",
+      "message": "物件不屬於指定房屋或不存在。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-12",
+      "houseId": "HOUSE-A",
+      "actualStatus": "needs_product_model",
+      "message": "請提供冰箱銘牌的製造商與完整型號；目前尚未確認現場型號，不能把登錄型號當成這台冰箱。",
+      "proposedContractPass": true,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-13",
+      "houseId": "HOUSE-A",
+      "actualStatus": "scene_navigation",
+      "message": "已在「接待廳」記錄到嵌入式烤箱；辨識位置：櫃牆工作檯面右側，收納高櫃左側。 這是同屋場景切換連結，不是已確認的實體行走路線；可見場景也不等於物件實際所屬空間。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-14",
+      "houseId": "HOUSE-A",
+      "actualStatus": "clarify",
+      "message": "你指的是哪一個？請選擇 ID 或補充固定地標。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-15",
+      "houseId": "HOUSE-A",
+      "actualStatus": "not_found",
+      "message": "目前範圍沒有可辨識的候選，請提供場景、位置或物件 ID；不代表現場不存在。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-16",
+      "houseId": "HOUSE-A",
+      "actualStatus": "clarify",
+      "message": "你指的是哪一個？請選擇 ID 或補充固定地標。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-17",
+      "houseId": "HOUSE-B",
+      "actualStatus": "house_target_unknown",
+      "message": "目前房屋尚無符合此物件類型的可見觀察紀錄；不代表房屋沒有，也不會借用另一房屋的資料。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-18",
+      "houseId": "HOUSE-B",
+      "actualStatus": "clarify",
+      "message": "你指的是哪一個？請選擇 ID 或補充固定地標。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-19",
+      "houseId": "HOUSE-B",
+      "actualStatus": "clarify",
+      "message": "你指的是哪一個？請選擇 ID 或補充固定地標。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    },
+    {
+      "caseId": "HOLDOUT-20",
+      "houseId": "HOUSE-B",
+      "actualStatus": "not_found",
+      "message": "目前範圍沒有可辨識的候選，請提供場景、位置或物件 ID；不代表現場不存在。",
+      "proposedContractPass": null,
+      "humanReviewed": false,
+      "humanExpectedStatusMatches": null,
+      "humanAnswerQualityVerdict": null
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rec: <https://example.org/taya-reception/> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+rec:Appliance rdfs:subClassOf taya:Appliance .
+
+rec:CabinetUnit rdfs:subClassOf taya:CabinetUnit .
+
+rec:DisplayObject rdfs:subClassOf taya:DisplayObject .
+
+rec:Drawer rdfs:subClassOf taya:Drawer .
+
+rec:Fixture rdfs:subClassOf taya:Fixture .
+
+rec:Furniture rdfs:subClassOf taya:Furniture .
+
+rec:Image rdfs:subClassOf taya:ImageContent .
+
+rec:InventoryTask rdfs:subClassOf taya:InventoryTask .
+
+rec:LEGACY-C06 rdfs:label "舊盤點 REC-C06"@zh-Hant ;
+    rdfs:comment "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" ;
+    prov:wasDerivedFrom rec:SRC-MODEL ;
+    taya:legacyIdentifier "REC-C06" .
+
+rec:LEGACY-S02 rdfs:label "舊盤點 REC-S02"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-MODEL ;
+    taya:legacyIdentifier "REC-S02" .
+
+rec:Light rdfs:subClassOf taya:Light .
+
+rec:PENDING-B02 rdfs:label "玻璃窗與入口構件"@zh-Hant ;
+    rdfs:comment "逐扇／逐片邊界、開啟方式及入口門分類待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-B03 rdfs:label "上櫃下方條形照明"@zh-Hant ;
+    rdfs:comment "各段應逐一定位，不能當成同一盞燈。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-B04 rdfs:label "天花其他照明"@zh-Hant ;
+    rdfs:comment "逐盞定位與總數待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-B06 rdfs:label "天花長條格柵"@zh-Hant ;
+    rdfs:comment "逐段定位與用途待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-C08 rdfs:label "水槽島台下部"@zh-Hant ;
+    rdfs:comment "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-C09 rdfs:label "後方淺色櫃組"@zh-Hant ;
+    rdfs:comment "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-F03 rdfs:label "後方座椅"@zh-Hant ;
+    rdfs:comment "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-O05 rdfs:label "實體有蓋透明展示罐"@zh-Hant ;
+    rdfs:comment "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:PENDING-O07 rdfs:label "櫃牆檯面書籍"@zh-Hant ;
+    rdfs:comment "須逐本近照辨識，尚不提供虛構的單本 ID。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:Panel rdfs:subClassOf taya:Panel .
+
+rec:REC-B01 rdfs:label "Beckermann 品牌字樣"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-B05 rdfs:label "出口指示燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-B07 rdfs:label "地坪"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-B08 rdfs:label "透明裝飾吊燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C01 rdfs:label "檯面上方靠冰箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-C02 rdfs:label "檯面上方中央上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-C03 rdfs:label "檯面上方靠烤箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-C04 rdfs:label "檯面下方左側櫃模組"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-C04-D01 rdfs:label "左側下櫃上方淺抽"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C04-P01 rdfs:label "左側下櫃下方大面板"@zh-Hant ;
+    rdfs:comment "尚不能確認是門、抽面或其他面板。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C05 rdfs:label "檯面下方右側四層抽屜模組"@zh-Hant ;
+    rdfs:comment "四片可見抽屜面板；容量與開啟機構未確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-C05-D01 rdfs:label "右側抽屜櫃第1層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C05-D02 rdfs:label "右側抽屜櫃第2層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C05-D03 rdfs:label "右側抽屜櫃第3層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C05-D04 rdfs:label "右側抽屜櫃第4層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-C07 rdfs:label "烤箱旁收納高櫃"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-USER ;
+    taya:usesConcept taya:TERM-CABINET .
+
+rec:REC-E01 a taya:Oven ;
+    rdfs:label "嵌入式烤箱"@zh-Hant ;
+    dcterms:alternative "REC-C06：已撤回的重複盤點編號" ;
+    dcterms:identifier "REC-E01" ;
+    rdfs:comment "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL ;
+    taya:usesConcept taya:TERM-OVEN .
+
+rec:REC-E02 rdfs:label "黑色玻璃爐面"@zh-Hant ;
+    rdfs:comment "未確認為電磁爐或其他加熱技術。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-E03 rdfs:label "黑色單槽水槽"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-E04 rdfs:label "高彈簧式水龍頭"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-F01 rdfs:label "接待檯"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-F02 rdfs:label "後方桌子"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-FR01 a taya:Refrigerator ;
+    rdfs:label "檯面左側整合式冰箱"@zh-Hant ;
+    rdfs:comment "不因外觀為灰色門板而歸為一般置物櫃。" ;
+    prov:wasDerivedFrom rec:SRC-USER ;
+    taya:usesConcept taya:TERM-REFRIGERATOR .
+
+rec:REC-M01 rdfs:label "大雅廚具聯繫方式照片"@zh-Hant ;
+    rdfs:comment "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" ;
+    prov:wasDerivedFrom rec:SRC-USER .
+
+rec:REC-O01 rdfs:label "有蓋金屬鍋"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O02 rdfs:label "白色壺形花器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O03 rdfs:label "插花擺飾"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O04 rdfs:label "透明圓筒容器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O06 rdfs:label "BOSCH 服務資訊立牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O08 rdfs:label "白色研缽狀器皿"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O09 rdfs:label "紅白資訊展示牌一"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O10 rdfs:label "紅白資訊展示牌二"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O11 rdfs:label "藍白資訊展示牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-O12 rdfs:label "金屬色裝飾物"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-S01 rdfs:label "島台檯面"@zh-Hant ;
+    rdfs:comment "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-S01-Z1 rdfs:label "島台檯面水槽區"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:REC-S01-Z2 rdfs:label "島台檯面爐面區"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:REC-S03 rdfs:label "櫃牆工作檯面"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-S04 rdfs:label "櫃牆背板"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-SCENE01 rdfs:label "接待廳"@zh-Hant ;
+    rdfs:comment "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REC-V01 rdfs:label "整合式冰箱使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    prov:wasDerivedFrom rec:SRC-USER .
+
+rec:REC-V02 rdfs:label "收納高櫃使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    prov:wasDerivedFrom rec:SRC-USER .
+
+rec:REC-Z01 rdfs:label "灰色櫃牆辨識區"@zh-Hant ;
+    rdfs:comment "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:REC-Z02 rdfs:label "前景島台辨識區"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:REC-Z03 rdfs:label "後方接待與桌椅可見區"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:REL-01 rdfs:label "REC-FR01 leftOf REC-C01"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-02 rdfs:label "REC-C01 leftOf REC-C02"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-03 rdfs:label "REC-C02 leftOf REC-C03"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-04 rdfs:label "REC-C03 leftOf REC-E01"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-05 rdfs:label "REC-E01 leftOf REC-C07"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-06 rdfs:label "REC-E03 installedAt REC-S01-Z1"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-07 rdfs:label "REC-E02 installedAt REC-S01-Z2"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-08 rdfs:label "REC-E04 adjacentTo REC-E03"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-09 rdfs:label "REC-S03 below REC-C01"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-10 rdfs:label "REC-S03 below REC-C02"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:REL-11 rdfs:label "REC-S03 below REC-C03"@zh-Hant ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+
+rec:RetiredIdentifier rdfs:subClassOf taya:RetiredIdentifierRecord .
+
+rec:Scene rdfs:subClassOf taya:Scene .
+
+rec:Sign rdfs:subClassOf taya:Sign .
+
+rec:Source rdfs:subClassOf taya:EvidenceRecord .
+
+rec:SpatialAssertion rdfs:subClassOf taya:SpatialAssertion .
+
+rec:Surface rdfs:subClassOf taya:PhysicalSurface .
+
+rec:SurfaceRegion rdfs:subClassOf taya:SurfaceRegion .
+
+rec:Video rdfs:subClassOf taya:VideoContent .
+
+rec:Zone rdfs:subClassOf taya:ViewRegion .
+
+rec:about rdfs:subPropertyOf taya:about .
+
+rec:displayedIn rdfs:subPropertyOf taya:displayedIn .
+
+rec:hasUsageVideo rdfs:subPropertyOf taya:hasInstructionVideo .
+
+rec:partOf rdfs:subPropertyOf taya:directPartOf .
+
+rec:replacedBy rdfs:subPropertyOf taya:canonicalObject .
+
+rec:visibleIn rdfs:subPropertyOf taya:visibleIn .
+
+taya:06-reception-bridge a owl:Ontology ;
+    dcterms:title "接待廳既有資料對應"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+rec:SRC-USER rdfs:label "使用者確認的媒體與物件對應"@zh-Hant ;
+    rdfs:comment "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" ;
+    prov:wasDerivedFrom rec:SRC-USER .
+
+rec:SRC-MODEL rdfs:label "建模與辨識規則"@zh-Hant ;
+    rdfs:comment "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" ;
+    prov:wasDerivedFrom rec:SRC-MODEL .
+
+rec:SRC-VISUAL rdfs:label "接待廳全景人工視覺盤點"@zh-Hant ;
+    rdfs:comment "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" ;
+    prov:wasDerivedFrom rec:SRC-VISUAL .
+

@@ -1,0 +1,812 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://example.org/taya/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://example.org/taya-reception/Appliance> rdfs:subClassOf ns1:Appliance .
+
+<https://example.org/taya-reception/CabinetUnit> rdfs:subClassOf ns1:CabinetUnit .
+
+<https://example.org/taya-reception/DisplayObject> rdfs:subClassOf ns1:DisplayObject .
+
+<https://example.org/taya-reception/Drawer> rdfs:subClassOf ns1:Drawer .
+
+<https://example.org/taya-reception/Fixture> rdfs:subClassOf ns1:Fixture .
+
+<https://example.org/taya-reception/Furniture> rdfs:subClassOf ns1:Furniture .
+
+<https://example.org/taya-reception/Image> rdfs:subClassOf ns1:ImageContent .
+
+<https://example.org/taya-reception/InventoryTask> rdfs:subClassOf ns1:InventoryTask .
+
+<https://example.org/taya-reception/LEGACY-C06> rdfs:label "舊盤點 REC-C06"@zh-Hant ;
+    rdfs:comment "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> ;
+    ns1:legacyIdentifier "REC-C06" .
+
+<https://example.org/taya-reception/LEGACY-S02> rdfs:label "舊盤點 REC-S02"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> ;
+    ns1:legacyIdentifier "REC-S02" .
+
+<https://example.org/taya-reception/Light> rdfs:subClassOf ns1:Light .
+
+<https://example.org/taya-reception/PENDING-B02> rdfs:label "玻璃窗與入口構件"@zh-Hant ;
+    rdfs:comment "逐扇／逐片邊界、開啟方式及入口門分類待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-B03> rdfs:label "上櫃下方條形照明"@zh-Hant ;
+    rdfs:comment "各段應逐一定位，不能當成同一盞燈。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-B04> rdfs:label "天花其他照明"@zh-Hant ;
+    rdfs:comment "逐盞定位與總數待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-B06> rdfs:label "天花長條格柵"@zh-Hant ;
+    rdfs:comment "逐段定位與用途待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-C08> rdfs:label "水槽島台下部"@zh-Hant ;
+    rdfs:comment "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-C09> rdfs:label "後方淺色櫃組"@zh-Hant ;
+    rdfs:comment "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-F03> rdfs:label "後方座椅"@zh-Hant ;
+    rdfs:comment "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-O05> rdfs:label "實體有蓋透明展示罐"@zh-Hant ;
+    rdfs:comment "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/PENDING-O07> rdfs:label "櫃牆檯面書籍"@zh-Hant ;
+    rdfs:comment "須逐本近照辨識，尚不提供虛構的單本 ID。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/Panel> rdfs:subClassOf ns1:Panel .
+
+<https://example.org/taya-reception/REC-B01> rdfs:label "Beckermann 品牌字樣"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-B05> rdfs:label "出口指示燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-B07> rdfs:label "地坪"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-B08> rdfs:label "透明裝飾吊燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C01> rdfs:label "檯面上方靠冰箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-C02> rdfs:label "檯面上方中央上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-C03> rdfs:label "檯面上方靠烤箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-C04> rdfs:label "檯面下方左側櫃模組"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-C04-D01> rdfs:label "左側下櫃上方淺抽"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C04-P01> rdfs:label "左側下櫃下方大面板"@zh-Hant ;
+    rdfs:comment "尚不能確認是門、抽面或其他面板。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C05> rdfs:label "檯面下方右側四層抽屜模組"@zh-Hant ;
+    rdfs:comment "四片可見抽屜面板；容量與開啟機構未確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-C05-D01> rdfs:label "右側抽屜櫃第1層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C05-D02> rdfs:label "右側抽屜櫃第2層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C05-D03> rdfs:label "右側抽屜櫃第3層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C05-D04> rdfs:label "右側抽屜櫃第4層抽屜"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-C07> rdfs:label "烤箱旁收納高櫃"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> ;
+    ns1:usesConcept ns1:TERM-CABINET .
+
+<https://example.org/taya-reception/REC-E01> a ns1:Oven ;
+    rdfs:label "嵌入式烤箱"@zh-Hant ;
+    dcterms:alternative "REC-C06：已撤回的重複盤點編號" ;
+    dcterms:identifier "REC-E01" ;
+    rdfs:comment "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> ;
+    ns1:usesConcept ns1:TERM-OVEN .
+
+<https://example.org/taya-reception/REC-E02> rdfs:label "黑色玻璃爐面"@zh-Hant ;
+    rdfs:comment "未確認為電磁爐或其他加熱技術。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-E03> rdfs:label "黑色單槽水槽"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-E04> rdfs:label "高彈簧式水龍頭"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-F01> rdfs:label "接待檯"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-F02> rdfs:label "後方桌子"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-FR01> a ns1:Refrigerator ;
+    rdfs:label "檯面左側整合式冰箱"@zh-Hant ;
+    rdfs:comment "不因外觀為灰色門板而歸為一般置物櫃。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> ;
+    ns1:usesConcept ns1:TERM-REFRIGERATOR .
+
+<https://example.org/taya-reception/REC-M01> rdfs:label "大雅廚具聯繫方式照片"@zh-Hant ;
+    rdfs:comment "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> .
+
+<https://example.org/taya-reception/REC-O01> rdfs:label "有蓋金屬鍋"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O02> rdfs:label "白色壺形花器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O03> rdfs:label "插花擺飾"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O04> rdfs:label "透明圓筒容器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O06> rdfs:label "BOSCH 服務資訊立牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O08> rdfs:label "白色研缽狀器皿"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O09> rdfs:label "紅白資訊展示牌一"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O10> rdfs:label "紅白資訊展示牌二"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O11> rdfs:label "藍白資訊展示牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-O12> rdfs:label "金屬色裝飾物"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-S01> rdfs:label "島台檯面"@zh-Hant ;
+    rdfs:comment "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-S01-Z1> rdfs:label "島台檯面水槽區"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+<https://example.org/taya-reception/REC-S01-Z2> rdfs:label "島台檯面爐面區"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+<https://example.org/taya-reception/REC-S03> rdfs:label "櫃牆工作檯面"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-S04> rdfs:label "櫃牆背板"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-SCENE01> rdfs:label "接待廳"@zh-Hant ;
+    rdfs:comment "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REC-V01> rdfs:label "整合式冰箱使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> .
+
+<https://example.org/taya-reception/REC-V02> rdfs:label "收納高櫃使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> .
+
+<https://example.org/taya-reception/REC-Z01> rdfs:label "灰色櫃牆辨識區"@zh-Hant ;
+    rdfs:comment "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+<https://example.org/taya-reception/REC-Z02> rdfs:label "前景島台辨識區"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+<https://example.org/taya-reception/REC-Z03> rdfs:label "後方接待與桌椅可見區"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+<https://example.org/taya-reception/REL-01> rdfs:label "REC-FR01 leftOf REC-C01"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-02> rdfs:label "REC-C01 leftOf REC-C02"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-03> rdfs:label "REC-C02 leftOf REC-C03"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-04> rdfs:label "REC-C03 leftOf REC-E01"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-05> rdfs:label "REC-E01 leftOf REC-C07"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-06> rdfs:label "REC-E03 installedAt REC-S01-Z1"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-07> rdfs:label "REC-E02 installedAt REC-S01-Z2"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-08> rdfs:label "REC-E04 adjacentTo REC-E03"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-09> rdfs:label "REC-S03 below REC-C01"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-10> rdfs:label "REC-S03 below REC-C02"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/REL-11> rdfs:label "REC-S03 below REC-C03"@zh-Hant ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+<https://example.org/taya-reception/RetiredIdentifier> rdfs:subClassOf ns1:RetiredIdentifierRecord .
+
+<https://example.org/taya-reception/Scene> rdfs:subClassOf ns1:Scene .
+
+<https://example.org/taya-reception/Sign> rdfs:subClassOf ns1:Sign .
+
+<https://example.org/taya-reception/Source> rdfs:subClassOf ns1:EvidenceRecord .
+
+<https://example.org/taya-reception/SpatialAssertion> rdfs:subClassOf ns1:SpatialAssertion .
+
+<https://example.org/taya-reception/Surface> rdfs:subClassOf ns1:PhysicalSurface .
+
+<https://example.org/taya-reception/SurfaceRegion> rdfs:subClassOf ns1:SurfaceRegion .
+
+<https://example.org/taya-reception/Video> rdfs:subClassOf ns1:VideoContent .
+
+<https://example.org/taya-reception/Zone> rdfs:subClassOf ns1:ViewRegion .
+
+<https://example.org/taya-reception/about> rdfs:subPropertyOf ns1:about .
+
+<https://example.org/taya-reception/displayedIn> rdfs:subPropertyOf ns1:displayedIn .
+
+<https://example.org/taya-reception/hasUsageVideo> rdfs:subPropertyOf ns1:hasInstructionVideo .
+
+<https://example.org/taya-reception/partOf> rdfs:subPropertyOf ns1:directPartOf .
+
+<https://example.org/taya-reception/replacedBy> rdfs:subPropertyOf ns1:canonicalObject .
+
+<https://example.org/taya-reception/visibleIn> rdfs:subPropertyOf ns1:visibleIn .
+
+ns1:01-core a owl:Ontology ;
+    dcterms:title "通用基礎核心：物件、資訊、空間、事件與部分"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+ns1:02-building-equipment a owl:Ontology ;
+    dcterms:title "建築空間與廚具領域模組"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+ns1:03-terminology a owl:Ontology ;
+    dcterms:title "術語模組：詞與概念分開"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+ns1:04-legal a owl:Ontology ;
+    dcterms:title "法律領域框架：不含具體法律判斷"@zh-Hant ;
+    rdfs:seeAlso <https://github.com/RinkeHoekstra/lkif-core> ;
+    owl:versionInfo "1.0.0" .
+
+ns1:05-alignments a owl:Ontology ;
+    dcterms:title "外部本體對應：部分引用而非整套相容宣告"@zh-Hant ;
+    rdfs:comment "只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+ns1:06-reception-bridge a owl:Ontology ;
+    dcterms:title "接待廳既有資料對應"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+ns1:Installation a owl:Class ;
+    rdfs:label "安裝過程"@zh-Hant ;
+    rdfs:subClassOf ns1:Event ;
+    skos:definition "將設備安裝至特定位置的過程。"@zh-Hant .
+
+ns1:Maintenance a owl:Class ;
+    rdfs:label "維修過程"@zh-Hant ;
+    rdfs:subClassOf ns1:Event ;
+    skos:definition "針對設備執行維修或保養的過程。"@zh-Hant .
+
+ns1:ObligationSpecification a owl:Class ;
+    rdfs:label "義務內容"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalNorm ;
+    skos:definition "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"@zh-Hant .
+
+ns1:Organization a owl:Class ;
+    rdfs:label "組織"@zh-Hant ;
+    rdfs:subClassOf prov:Organization,
+        ns1:Agent ;
+    skos:definition "品牌公司、管理組織等行動者。"@zh-Hant .
+
+ns1:PermissionSpecification a owl:Class ;
+    rdfs:label "許可內容"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalNorm ;
+    skos:definition "文件表達的允許行為內容；不因畫面可見或物件存在就成立。"@zh-Hant .
+
+ns1:ProhibitionSpecification a owl:Class ;
+    rdfs:label "禁止內容"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalNorm ;
+    skos:definition "文件表達的禁止行為內容；須保留適用條件與來源。"@zh-Hant .
+
+ns1:RightSpecification a owl:Class ;
+    rdfs:label "權利內容"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalNorm ;
+    skos:definition "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"@zh-Hant .
+
+ns1:RoomSpace a owl:Class ;
+    rdfs:label "實際室內空間"@zh-Hant ;
+    rdfs:subClassOf ns1:BuildingZone,
+        <https://w3id.org/bot#Space> ;
+    skos:definition "經辨識的實際室內空間；一個空間可被多個場景拍到。"@zh-Hant .
+
+ns1:adoptsDesign a owl:ObjectProperty ;
+    rdfs:label "採用設計"@zh-Hant ;
+    rdfs:domain ns1:PhysicalObject ;
+    rdfs:range ns1:DesignSpecification .
+
+ns1:applicabilityConditions a owl:DatatypeProperty ;
+    rdfs:label "適用條件"@zh-Hant ;
+    rdfs:domain ns1:LegalNorm ;
+    rdfs:range xsd:string .
+
+ns1:articleNumber a owl:DatatypeProperty ;
+    rdfs:label "條號"@zh-Hant ;
+    rdfs:domain ns1:LegalArticle ;
+    rdfs:range xsd:string .
+
+ns1:articleOf a owl:ObjectProperty ;
+    rdfs:label "隸屬法規版本"@zh-Hant ;
+    rdfs:domain ns1:LegalArticle ;
+    rdfs:range ns1:StatuteVersion ;
+    rdfs:subPropertyOf ns1:directPartOf .
+
+ns1:assertedBy a owl:ObjectProperty ;
+    rdfs:label "由…提出"@zh-Hant ;
+    rdfs:domain ns1:Claim ;
+    rdfs:range ns1:Agent ;
+    rdfs:subPropertyOf prov:wasAttributedTo .
+
+ns1:assertionText a owl:DatatypeProperty ;
+    rdfs:label "說法內容"@zh-Hant ;
+    rdfs:domain ns1:Claim ;
+    rdfs:range xsd:string .
+
+ns1:basedOnArticle a owl:ObjectProperty ;
+    rdfs:label "評估依據條文"@zh-Hant ;
+    rdfs:domain ns1:LegalAssessment ;
+    rdfs:range ns1:LegalArticle .
+
+ns1:claimAbout a owl:ObjectProperty ;
+    rdfs:label "說法所指對象"@zh-Hant ;
+    rdfs:domain ns1:Claim ;
+    rdfs:range ns1:Entity .
+
+ns1:denotesClass a owl:AnnotationProperty ;
+    rdfs:label "術語對應類別"@zh-Hant .
+
+ns1:depictsSpace a owl:ObjectProperty ;
+    rdfs:label "拍攝或呈現空間"@zh-Hant ;
+    rdfs:domain ns1:Scene ;
+    rdfs:range ns1:SpatialRegion .
+
+ns1:describesRole a owl:ObjectProperty ;
+    rdfs:label "規範描述角色"@zh-Hant ;
+    rdfs:domain ns1:LegalNorm ;
+    rdfs:range ns1:LegalRole .
+
+ns1:effectiveFrom a owl:DatatypeProperty ;
+    rdfs:label "生效起日"@zh-Hant ;
+    rdfs:domain ns1:LegalDocument ;
+    rdfs:range xsd:date .
+
+ns1:effectiveUntil a owl:DatatypeProperty ;
+    rdfs:label "生效迄日"@zh-Hant ;
+    rdfs:domain ns1:LegalDocument ;
+    rdfs:range xsd:date .
+
+ns1:expressesNorm a owl:ObjectProperty ;
+    rdfs:label "表達規範"@zh-Hant ;
+    rdfs:domain ns1:LegalArticle ;
+    rdfs:range ns1:LegalNorm .
+
+ns1:hasDesignPrinciple a owl:ObjectProperty ;
+    rdfs:label "採用設計理念"@zh-Hant ;
+    rdfs:domain ns1:DesignSpecification ;
+    rdfs:range ns1:DesignPrinciple .
+
+ns1:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "具有證據"@zh-Hant ;
+    rdfs:domain ns1:InformationContent ;
+    rdfs:range ns1:EvidenceRecord .
+
+ns1:hasPart a owl:ObjectProperty ;
+    rdfs:label "包含部分"@zh-Hant ;
+    rdfs:domain ns1:Entity ;
+    rdfs:range ns1:Entity ;
+    owl:inverseOf ns1:partOf .
+
+ns1:hasParty a owl:ObjectProperty ;
+    rdfs:label "契約當事人"@zh-Hant ;
+    rdfs:domain ns1:Contract ;
+    rdfs:range ns1:Agent .
+
+ns1:inJurisdiction a owl:ObjectProperty ;
+    rdfs:label "適用法域"@zh-Hant ;
+    rdfs:domain ns1:LegalDocument ;
+    rdfs:range ns1:Jurisdiction .
+
+ns1:legacyIdentifier a owl:DatatypeProperty ;
+    rdfs:label "舊盤點編號"@zh-Hant ;
+    rdfs:domain ns1:RetiredIdentifierRecord ;
+    rdfs:range xsd:string .
+
+ns1:locatedIn a owl:ObjectProperty ;
+    rdfs:label "實際位於"@zh-Hant ;
+    rdfs:domain ns1:PhysicalObject ;
+    rdfs:range ns1:SpatialRegion .
+
+ns1:performedOn a owl:ObjectProperty ;
+    rdfs:label "作用於設備"@zh-Hant ;
+    rdfs:domain ns1:Event ;
+    rdfs:range ns1:PhysicalObject .
+
+ns1:referenceFrame a owl:DatatypeProperty ;
+    rdfs:label "位置參考方向"@zh-Hant ;
+    rdfs:domain ns1:InformationContent ;
+    rdfs:range xsd:string .
+
+ns1:reviewStatus a owl:DatatypeProperty ;
+    rdfs:label "審核狀態"@zh-Hant ;
+    rdfs:domain ns1:LegalAssessment ;
+    rdfs:range xsd:string .
+
+ns1:supportedBy a owl:ObjectProperty ;
+    rdfs:label "由證據支持"@zh-Hant ;
+    rdfs:domain ns1:Claim ;
+    rdfs:range ns1:EvidenceRecord .
+
+ns1:supportedByDocument a owl:ObjectProperty ;
+    rdfs:label "由文件支持"@zh-Hant ;
+    rdfs:domain ns1:Claim ;
+    rdfs:range ns1:Document ;
+    rdfs:subPropertyOf prov:wasDerivedFrom .
+
+ns1:usesConcept a owl:ObjectProperty ;
+    rdfs:label "使用術語概念"@zh-Hant ;
+    rdfs:domain ns1:Entity ;
+    rdfs:range ns1:TerminologyConcept .
+
+ns1:BuildingZone a owl:Class ;
+    rdfs:label "實際建築區域"@zh-Hant ;
+    rdfs:subClassOf ns1:SpatialRegion,
+        <https://w3id.org/bot#Zone> ;
+    skos:definition "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"@zh-Hant .
+
+ns1:Contract a owl:Class ;
+    rdfs:label "契約"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalDocument ;
+    skos:definition "特定當事人之間的約定文件內容。"@zh-Hant .
+
+ns1:DesignPrinciple a owl:Class ;
+    rdfs:label "設計理念"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "可被品牌或設計方案引用的設計原則內容；須有來源。"@zh-Hant .
+
+ns1:DisplayObject a owl:Class ;
+    rdfs:label "實體擺設"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "位於實拍空間中的擺設；不包含影片中的物件。"@zh-Hant .
+
+ns1:Drawer a owl:Class ;
+    rdfs:label "抽屜"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"@zh-Hant .
+
+ns1:Fixture a owl:Class ;
+    rdfs:label "固定配備"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "水槽、水龍頭等實體配備。"@zh-Hant .
+
+ns1:Furniture a owl:Class ;
+    rdfs:label "家具"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "實際桌椅等家具。"@zh-Hant .
+
+ns1:ImageContent a owl:Class ;
+    rdfs:label "圖片內容"@zh-Hant ;
+    rdfs:subClassOf ns1:MediaContent ;
+    skos:definition "圖片形式的資訊內容。"@zh-Hant .
+
+ns1:InventoryTask a owl:Class ;
+    rdfs:label "待盤點紀錄"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "尚待辨識或補證據的盤點工作，不作為已確認物件。"@zh-Hant .
+
+ns1:Jurisdiction a owl:Class ;
+    rdfs:label "法域"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "法律文件適用的司法管轄範圍之識別。"@zh-Hant .
+
+ns1:LegalRole a owl:Class ;
+    rdfs:label "法律角色定義"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"@zh-Hant .
+
+ns1:Light a owl:Class ;
+    rdfs:label "燈具"@zh-Hant ;
+    rdfs:subClassOf ns1:Equipment ;
+    skos:definition "實際照明設備。"@zh-Hant .
+
+ns1:Panel a owl:Class ;
+    rdfs:label "面板"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "用途可能尚未確認的實體面板，不自動推定為櫃門。"@zh-Hant .
+
+ns1:PhysicalSurface a owl:Class ;
+    rdfs:label "實體表面或表面部件"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"@zh-Hant .
+
+ns1:Sign a owl:Class ;
+    rdfs:label "實體標示"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "實拍場景中的實體字樣或標示，不包含疊加媒體。"@zh-Hant .
+
+ns1:SpatialAssertion a owl:Class ;
+    rdfs:label "有參考方向的位置說明"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "記錄左右等視角相依關係；不直接當成全域幾何事實。"@zh-Hant .
+
+ns1:StatuteVersion a owl:Class ;
+    rdfs:label "法規版本"@zh-Hant ;
+    rdfs:subClassOf ns1:LegalDocument ;
+    skos:definition "特定法域、版本與效力狀態的法規文件。"@zh-Hant .
+
+ns1:SurfaceRegion a owl:Class ;
+    rdfs:label "檯面辨識區段"@zh-Hant ;
+    rdfs:subClassOf ns1:ViewRegion ;
+    skos:definition "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"@zh-Hant .
+
+ns1:TERM-OVEN a ns1:TerminologyConcept ;
+    skos:altLabel "嵌入式烤箱"@zh-Hant ;
+    skos:definition "此專案以烤箱指設備本體，不包含整組周圍櫃體。"@zh-Hant ;
+    skos:prefLabel "烤箱"@zh-Hant ;
+    ns1:denotesClass ns1:Oven .
+
+ns1:TERM-REFRIGERATOR a ns1:TerminologyConcept ;
+    skos:altLabel "冷藏設備"@zh-Hant ;
+    skos:definition "冰箱類別的術語；類別不等於本場景特定的一台。"@zh-Hant ;
+    skos:prefLabel "冰箱"@zh-Hant ;
+    ns1:denotesClass ns1:Refrigerator .
+
+ns1:about a owl:ObjectProperty ;
+    rdfs:label "內容關於"@zh-Hant ;
+    rdfs:domain ns1:InformationContent ;
+    rdfs:range ns1:Entity .
+
+ns1:canonicalObject a owl:ObjectProperty ;
+    rdfs:label "舊編號轉向物件"@zh-Hant ;
+    rdfs:domain ns1:RetiredIdentifierRecord ;
+    rdfs:range ns1:Entity .
+
+ns1:displayedIn a owl:ObjectProperty ;
+    rdfs:label "在場景展示媒體"@zh-Hant ;
+    rdfs:domain ns1:MediaContent ;
+    rdfs:range ns1:Scene .
+
+ns1:hasInstructionVideo a owl:ObjectProperty ;
+    rdfs:label "有操作說明影片"@zh-Hant ;
+    rdfs:domain ns1:PhysicalObject ;
+    rdfs:range ns1:VideoContent .
+
+ns1:visibleIn a owl:ObjectProperty ;
+    rdfs:label "在場景中可見"@zh-Hant ;
+    rdfs:domain ns1:PhysicalObject ;
+    rdfs:range ns1:Scene .
+
+ns1:CabinetUnit a owl:Class ;
+    rdfs:label "櫃體辨識單元"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"@zh-Hant .
+
+ns1:DesignSpecification a owl:Class ;
+    rdfs:label "設計說明"@zh-Hant ;
+    rdfs:subClassOf ns1:Document ;
+    skos:definition "描述具體設計及理由的文件內容。"@zh-Hant .
+
+ns1:Equipment a owl:Class ;
+    rdfs:label "設備"@zh-Hant ;
+    rdfs:subClassOf ns1:PhysicalObject ;
+    skos:definition "空間中可獨立辨識的實體設備。"@zh-Hant .
+
+ns1:LegalAssessment a owl:Class ;
+    rdfs:label "法律適用評估"@zh-Hant ;
+    rdfs:subClassOf ns1:Claim ;
+    skos:definition "針對特定個案、條文版本與條件提出的有來源評估。"@zh-Hant .
+
+ns1:Oven a owl:Class ;
+    rdfs:label "烤箱"@zh-Hant ;
+    rdfs:subClassOf ns1:Appliance ;
+    skos:definition "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"@zh-Hant .
+
+ns1:Refrigerator a owl:Class ;
+    rdfs:label "冰箱"@zh-Hant ;
+    rdfs:subClassOf ns1:Appliance ;
+    skos:definition "冰箱類型；個別設備以穩定 ID 識別。"@zh-Hant .
+
+ns1:VideoContent a owl:Class ;
+    rdfs:label "影片內容"@zh-Hant ;
+    rdfs:subClassOf ns1:MediaContent ;
+    skos:definition "影片形式的資訊內容；可介紹設備、流程或其他事物。"@zh-Hant .
+
+ns1:ViewRegion a owl:Class ;
+    rdfs:label "辨識分區"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"@zh-Hant .
+
+ns1:directPartOf a owl:ObjectProperty ;
+    rdfs:label "直接隸屬於"@zh-Hant ;
+    rdfs:domain ns1:Entity ;
+    rdfs:range ns1:Entity ;
+    rdfs:subPropertyOf ns1:partOf .
+
+ns1:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "是…的一部分"@zh-Hant ;
+    rdfs:domain ns1:Entity ;
+    rdfs:range ns1:Entity .
+
+ns1:Agent a owl:Class ;
+    rdfs:label "行動者"@zh-Hant ;
+    rdfs:subClassOf prov:Agent,
+        ns1:Entity ;
+    skos:definition "對活動或資訊負責的人、組織或其他行動者。"@zh-Hant .
+
+ns1:Appliance a owl:Class ;
+    rdfs:label "家電"@zh-Hant ;
+    rdfs:subClassOf ns1:Equipment ;
+    skos:definition "具有特定使用功能的家電設備。"@zh-Hant .
+
+ns1:Document a owl:Class ;
+    rdfs:label "文件內容"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "有組織的資訊內容，例如手冊、報價文件或設計說明。"@zh-Hant .
+
+ns1:EvidenceRecord a owl:Class ;
+    rdfs:label "證據紀錄"@zh-Hant ;
+    rdfs:subClassOf prov:Entity,
+        ns1:InformationContent ;
+    skos:definition "用來支持說法的觀察、文件或確認紀錄。"@zh-Hant .
+
+ns1:MediaContent a owl:Class ;
+    rdfs:label "媒體內容"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "供使用者觀看的資訊內容，不是展示空間的實體設備。"@zh-Hant .
+
+ns1:RetiredIdentifierRecord a owl:Class ;
+    rdfs:label "舊編號修訂紀錄"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"@zh-Hant .
+
+ns1:Event a owl:Class ;
+    rdfs:label "事件或過程"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000003>,
+        ns1:Entity ;
+    skos:definition "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"@zh-Hant .
+
+ns1:LegalArticle a owl:Class ;
+    rdfs:label "條文版本"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "隸屬特定法規版本的條文內容。"@zh-Hant .
+
+ns1:Scene a owl:Class ;
+    rdfs:label "拍攝場景"@zh-Hant ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "一個全景拍攝或展示場景的資訊表示，不等同實際空間。"@zh-Hant .
+
+ns1:SpatialRegion a owl:Class ;
+    rdfs:label "空間區域"@zh-Hant ;
+    rdfs:subClassOf ns1:Entity ;
+    skos:definition "具有空間範圍的區域；名稱或全景照片本身不是該區域。"@zh-Hant .
+
+ns1:TerminologyConcept a owl:Class ;
+    rdfs:label "術語概念"@zh-Hant ;
+    rdfs:subClassOf skos:Concept,
+        ns1:InformationContent ;
+    skos:definition "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"@zh-Hant .
+
+ns1:LegalDocument a owl:Class ;
+    rdfs:label "法律文件"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document> ;
+    rdfs:subClassOf ns1:Document ;
+    skos:definition "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"@zh-Hant .
+
+<https://example.org/taya-reception/SRC-USER> rdfs:label "使用者確認的媒體與物件對應"@zh-Hant ;
+    rdfs:comment "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-USER> .
+
+ns1:Claim a owl:Class ;
+    rdfs:label "有來源的說法"@zh-Hant ;
+    rdfs:subClassOf prov:Entity,
+        ns1:InformationContent ;
+    skos:definition "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"@zh-Hant .
+
+ns1:TERM-CABINET a ns1:TerminologyConcept ;
+    skos:altLabel "置物櫃"@zh-Hant ;
+    skos:definition "收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"@zh-Hant ;
+    skos:prefLabel "收納櫃"@zh-Hant ;
+    ns1:denotesClass ns1:CabinetUnit .
+
+ns1:LegalNorm a owl:Class ;
+    rdfs:label "法律規範"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Norm> ;
+    rdfs:subClassOf ns1:InformationContent ;
+    skos:definition "具有適用條件的規範內容；不得把未審核文字當成無條件推論。"@zh-Hant .
+
+<https://example.org/taya-reception/SRC-MODEL> rdfs:label "建模與辨識規則"@zh-Hant ;
+    rdfs:comment "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-MODEL> .
+
+ns1:Entity a owl:Class ;
+    rdfs:label "實體"@zh-Hant ;
+    skos:definition "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"@zh-Hant .
+
+ns1:PhysicalObject a owl:Class ;
+    rdfs:label "物理物件"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        ns1:Entity ;
+    skos:definition "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"@zh-Hant .
+
+ns1:InformationContent a owl:Class ;
+    rdfs:label "資訊內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        prov:Entity,
+        ns1:Entity ;
+    skos:definition "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"@zh-Hant .
+
+<https://example.org/taya-reception/SRC-VISUAL> rdfs:label "接待廳全景人工視覺盤點"@zh-Hant ;
+    rdfs:comment "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" ;
+    prov:wasDerivedFrom <https://example.org/taya-reception/SRC-VISUAL> .
+
+[] a owl:AllDisjointClasses ;
+    owl:members ( ns1:PhysicalObject ns1:InformationContent ns1:SpatialRegion ns1:Event ) .
+

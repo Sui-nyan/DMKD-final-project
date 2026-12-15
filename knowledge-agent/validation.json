@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "scope": "Local OWL RL closure plus SHACL only. Full upstream BFO/IAO/BOT/LKIF import closure and OWL DL satisfiability were not tested. No field factual or legal applicability verification.",
+  "local_classes": 51,
+  "local_object_properties": 25,
+  "local_datatype_properties": 8,
+  "schema_triples": 621,
+  "asserted_combined_triples": 1183,
+  "inferred_combined_triples": 3249,
+  "serializations_isomorphic": true,
+  "shacl_conforms": true,
+  "explicit_disjoint_types_consistent": true,
+  "unreviewed_identity_merges": 0,
+  "queries": {
+    "01-cabinets.rq": {
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    "02-instruction-videos.rq": {
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    "03-parts.rq": {
+      "expected": 4,
+      "actual": 4,
+      "passed": true
+    },
+    "04-physical-only.rq": {
+      "expected": 36,
+      "actual": 36,
+      "passed": true
+    },
+    "05-legacy-resolution.rq": {
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    "06-term-candidates.rq": {
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    "07-real-space-known.rq": {
+      "expected": false,
+      "actual": false,
+      "passed": true
+    },
+    "08-legal-articles.rq": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    }
+  },
+  "behavior_tests": {
+    "part_transitivity_and_inverse_without_direct_transitivity": true,
+    "media_as_physical_rejected": true,
+    "scene_as_actual_space_rejected": true,
+    "claim_without_evidence_rejected": true,
+    "statute_without_jurisdiction_and_source_rejected": true,
+    "supported_claim_accepted": true
+  }
+}

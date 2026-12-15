@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "checks": {
+    "174_objects_have_confirmed_background": true,
+    "all_668_confirmed_claims_in_rdf": true,
+    "all_confirmed_claims_keep_evidence": true,
+    "no_house_a_import_contamination": true,
+    "all_668_confirmed_claims_indexed": true,
+    "B-S01-U01_confirmed_dimensions": true,
+    "B-S01-U01_formal_retrieval": true,
+    "B-S02-F01_confirmed_dimensions": true,
+    "B-S02-F01_formal_retrieval": true,
+    "B-S03-F01_confirmed_dimensions": true,
+    "B-S03-F01_formal_retrieval": true,
+    "B-S04-O01_confirmed_dimensions": true,
+    "B-S04-O01_formal_retrieval": true,
+    "house_a_cannot_retrieve_b": true,
+    "house_a_cannot_query_b": true
+  },
+  "checkCount": 15,
+  "confirmedClaims": 668,
+  "objects": 174,
+  "modelCalled": false
+}

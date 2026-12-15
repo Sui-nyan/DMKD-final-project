@@ -1,0 +1,68 @@
+{
+  "release": "6.1",
+  "implementation": "updated in existing VS Code project",
+  "publicationModes": [
+    "formal",
+    "showroom"
+  ],
+  "openData": {
+    "datasetId": "16452",
+    "licenseUrl": "https://data.gov.tw/license",
+    "snapshotId": "MOEA-FRIDGE-8e61b44a07adad13",
+    "rowCount": 1803
+  },
+  "identity": {
+    "markers": 344,
+    "confirmedBindings": 3,
+    "awaitingEvidence": 341
+  },
+  "acceptance": {
+    "cases": 20,
+    "proposedContractChecks": 12,
+    "proposedContractPassed": 9,
+    "independentHumanReviewed": 0,
+    "independentAcceptanceComplete": false,
+    "independentAnswerAccuracy": null,
+    "limitation": "Agent-proposed tests do not constitute independent customer acceptance. Human evidence review remains mandatory."
+  },
+  "checks": {
+    "release": 45,
+    "service": 18,
+    "http": 10
+  },
+  "scopedInference": {
+    "passed": true,
+    "houses": [
+      {
+        "houseId": "HOUSE-A",
+        "triples": 117180,
+        "foreignHouseReferences": 0,
+        "passed": true
+      },
+      {
+        "houseId": "HOUSE-B",
+        "triples": 129394,
+        "foreignHouseReferences": 0,
+        "passed": true
+      }
+    ]
+  },
+  "rag": {
+    "capabilities": [
+      "cabinet clarification and follow-up",
+      "published RDF object facts",
+      "same-house scene navigation"
+    ],
+    "model": {
+      "provider": "gemini",
+      "configured": true,
+      "model": "gemini-4-hydrogen",
+      "reason": "live_verified",
+      "strategy": "validated evidence selection; server renders source facts"
+    },
+    "validationChecks": 35,
+    "geminiLiveTested": true,
+    "uiBrowserTested": true,
+    "arContextAutomatic": false
+  }
+}

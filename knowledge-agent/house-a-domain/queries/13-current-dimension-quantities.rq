@@ -1,0 +1,10 @@
+PREFIX dom: <https://example.org/taya/domain/>
+PREFIX a: <https://example.org/taya/house-a/>
+SELECT ?marker ?claim ?status ?width ?unit WHERE {
+ VALUES ?tour { a:HOUSE-A }
+ ?marker dom:inHouse ?tour ; dom:hasKnowledgeProfile ?profile .
+ ?profile dom:hasCurrentAssertion ?claim .
+ ?claim dom:fieldName "dimensions" ; dom:knowledgeStatus ?status ; dom:hasStructuredValue ?spec .
+ ?spec dom:hasWidth ?quantity .
+ ?quantity dom:numericValue ?width ; dom:unit ?unit .
+}

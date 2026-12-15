@@ -1,0 +1,60 @@
+[
+  {
+    "name": "BFO 2020",
+    "url": "https://github.com/BFO-ontology/BFO-2020",
+    "license": "CC BY 4.0",
+    "use": "引用 PhysicalObject→BFO material entity、Event→BFO occurrent；未匯入全量公理"
+  },
+  {
+    "name": "IAO",
+    "url": "https://github.com/information-artifact-ontology/IAO",
+    "license": "CC BY 4.0",
+    "use": "InformationContent→IAO information content entity；未匯入全量公理"
+  },
+  {
+    "name": "BOT",
+    "url": "https://w3c-lbd-cg.github.io/bot/",
+    "license": "原始 bot.ttl 標示 CC BY 1.0；規格頁另列社群條款",
+    "use": "RoomSpace→bot:Space、BuildingZone→bot:Zone；未把全景 Scene 當空間"
+  },
+  {
+    "name": "PROV-O",
+    "url": "https://www.w3.org/TR/prov-o/",
+    "license": "W3C 公開規格，見原站權利條款",
+    "use": "Entity、Agent、Organization、wasDerivedFrom、wasAttributedTo"
+  },
+  {
+    "name": "SKOS",
+    "url": "https://www.w3.org/TR/skos-reference/",
+    "license": "W3C 公開規格，見原站權利條款",
+    "use": "Concept、prefLabel、altLabel、definition；不把概念等同實體"
+  },
+  {
+    "name": "LKIF Core",
+    "url": "https://github.com/RinkeHoekstra/lkif-core",
+    "license": "CC BY 4.0，應鎖定實際採用版本",
+    "use": "法律架構參考與 seeAlso；沒有宣告 equivalentClass 或匯入完整 LKIF"
+  },
+  {
+    "name": "台灣法律開放資料",
+    "url": "https://data.gov.tw/dataset/18289",
+    "license": "政府資料開放授權條款第1版",
+    "use": "後續接入點；本版未下載或匯入任何條文"
+  },
+  {
+    "name": "台灣命令開放資料",
+    "url": "https://data.gov.tw/dataset/18290",
+    "license": "政府資料開放授權條款第1版",
+    "use": "後續接入點；本版未下載或匯入任何條文"
+  },
+  {
+    "name": "Unit 3",
+    "url": "https://gamma.app/docs/Unit-3-115-1-Data-Mining-and-Knowledge-Discovery-nggqk7uywcm44p4?mode=doc",
+    "use": "第13、15頁分層，第44頁類別與實例"
+  },
+  {
+    "name": "不動產補充教材",
+    "url": "https://morphogenesis.web.app/ontology/60q/",
+    "use": "詞與概念、同一性、整體部分、事實與說法、規則與證據"
+  }
+]

@@ -1,0 +1,64 @@
+{
+  "checkedDate": "2026-12-14",
+  "pipelineVersion": "service-recovery-v5",
+  "screenshotError": "planner_api_unavailable",
+  "runtimeVersionObservedBeforeChanges": "generic-dialogue-v4",
+  "observations": {
+    "authenticatedModelCatalog": {
+      "httpStatus": 200,
+      "elapsedSeconds": 7.86,
+      "oldModelListed": true
+    },
+    "oldModelGeneration": [
+      {
+        "model": "gemini-4-hydrogen",
+        "httpStatus": 503,
+        "elapsedSeconds": 20.1
+      },
+      {
+        "model": "gemini-4-hydrogen",
+        "exceptionType": "TimeoutError",
+        "elapsedSeconds": 38.85,
+        "configuredSocketTimeoutSeconds": 30
+      }
+    ],
+    "oldPlannerHardCapSeconds": 12,
+    "configuredTimeoutSeconds": 30,
+    "verifiedReplacement": {
+      "model": "gemini-3.5-flash-lite",
+      "httpStatus": 200,
+      "validStructuredPlan": true,
+      "elapsedSeconds": 8.23
+    },
+    "realNewCodeConversation": {
+      "mocked": false,
+      "statuses": [
+        "clarify",
+        "clarify",
+        "answered"
+      ],
+      "candidateCounts": [
+        6,
+        3,
+        0
+      ],
+      "finalObjectId": "REC-C02",
+      "finalFields": [
+        "dimensions"
+      ],
+      "firstPlannerSeconds": 4.978,
+      "secondPlannerSeconds": 9.635,
+      "secondPlannerAttempts": 2,
+      "evidenceSelectionUsed": true
+    }
+  },
+  "fixes": [
+    "honor_configured_timeout",
+    "separate_transport_and_validation_errors_from_semantic_clarification",
+    "bounded_transient_http_retry",
+    "retain_unprocessed_turns_for_recovery",
+    "preserve_pending_goal_when_only_constraints_added",
+    "record_model_proposed_and_applied_task_operations"
+  ],
+  "secretsIncluded": false
+}

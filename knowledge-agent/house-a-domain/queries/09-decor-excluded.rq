@@ -1,0 +1,7 @@
+PREFIX dom: <https://example.org/taya/domain/>
+SELECT ?object WHERE {
+ ?object dom:hasKnowledgeProfile ?p .
+ ?p dom:hasAssertion ?role, ?sale .
+ ?role dom:role "decoration" .
+ ?sale dom:includedInSale false ; dom:knowledgeStatus "projectPolicy" .
+}

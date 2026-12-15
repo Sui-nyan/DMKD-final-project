@@ -1,0 +1,631 @@
+{
+  "classes": [
+    {
+      "id": "taya:Agent",
+      "label": "行動者",
+      "definition": "對活動或資訊負責的人、組織或其他行動者。",
+      "parents": [
+        "https://example.org/taya/ontology/Entity",
+        "http://www.w3.org/ns/prov#Agent"
+      ]
+    },
+    {
+      "id": "taya:Appliance",
+      "label": "家電",
+      "definition": "具有特定使用功能的家電設備。",
+      "parents": [
+        "https://example.org/taya/ontology/Equipment"
+      ]
+    },
+    {
+      "id": "taya:BuildingZone",
+      "label": "實際建築區域",
+      "definition": "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。",
+      "parents": [
+        "https://example.org/taya/ontology/SpatialRegion",
+        "https://w3id.org/bot#Zone"
+      ]
+    },
+    {
+      "id": "taya:CabinetUnit",
+      "label": "櫃體辨識單元",
+      "definition": "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:Claim",
+      "label": "有來源的說法",
+      "definition": "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent",
+        "http://www.w3.org/ns/prov#Entity"
+      ]
+    },
+    {
+      "id": "taya:Contract",
+      "label": "契約",
+      "definition": "特定當事人之間的約定文件內容。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalDocument"
+      ]
+    },
+    {
+      "id": "taya:DesignPrinciple",
+      "label": "設計理念",
+      "definition": "可被品牌或設計方案引用的設計原則內容；須有來源。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:DesignSpecification",
+      "label": "設計說明",
+      "definition": "描述具體設計及理由的文件內容。",
+      "parents": [
+        "https://example.org/taya/ontology/Document"
+      ]
+    },
+    {
+      "id": "taya:DisplayObject",
+      "label": "實體擺設",
+      "definition": "位於實拍空間中的擺設；不包含影片中的物件。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:Document",
+      "label": "文件內容",
+      "definition": "有組織的資訊內容，例如手冊、報價文件或設計說明。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:Drawer",
+      "label": "抽屜",
+      "definition": "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:Entity",
+      "label": "實體",
+      "definition": "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。",
+      "parents": []
+    },
+    {
+      "id": "taya:Equipment",
+      "label": "設備",
+      "definition": "空間中可獨立辨識的實體設備。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:Event",
+      "label": "事件或過程",
+      "definition": "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。",
+      "parents": [
+        "https://example.org/taya/ontology/Entity",
+        "http://purl.obolibrary.org/obo/BFO_0000003"
+      ]
+    },
+    {
+      "id": "taya:EvidenceRecord",
+      "label": "證據紀錄",
+      "definition": "用來支持說法的觀察、文件或確認紀錄。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent",
+        "http://www.w3.org/ns/prov#Entity"
+      ]
+    },
+    {
+      "id": "taya:Fixture",
+      "label": "固定配備",
+      "definition": "水槽、水龍頭等實體配備。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:Furniture",
+      "label": "家具",
+      "definition": "實際桌椅等家具。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:ImageContent",
+      "label": "圖片內容",
+      "definition": "圖片形式的資訊內容。",
+      "parents": [
+        "https://example.org/taya/ontology/MediaContent"
+      ]
+    },
+    {
+      "id": "taya:InformationContent",
+      "label": "資訊內容",
+      "definition": "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。",
+      "parents": [
+        "https://example.org/taya/ontology/Entity",
+        "http://www.w3.org/ns/prov#Entity",
+        "http://purl.obolibrary.org/obo/IAO_0000030"
+      ]
+    },
+    {
+      "id": "taya:Installation",
+      "label": "安裝過程",
+      "definition": "將設備安裝至特定位置的過程。",
+      "parents": [
+        "https://example.org/taya/ontology/Event"
+      ]
+    },
+    {
+      "id": "taya:InventoryTask",
+      "label": "待盤點紀錄",
+      "definition": "尚待辨識或補證據的盤點工作，不作為已確認物件。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:Jurisdiction",
+      "label": "法域",
+      "definition": "法律文件適用的司法管轄範圍之識別。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:LegalArticle",
+      "label": "條文版本",
+      "definition": "隸屬特定法規版本的條文內容。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:LegalAssessment",
+      "label": "法律適用評估",
+      "definition": "針對特定個案、條文版本與條件提出的有來源評估。",
+      "parents": [
+        "https://example.org/taya/ontology/Claim"
+      ]
+    },
+    {
+      "id": "taya:LegalDocument",
+      "label": "法律文件",
+      "definition": "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。",
+      "parents": [
+        "https://example.org/taya/ontology/Document"
+      ]
+    },
+    {
+      "id": "taya:LegalNorm",
+      "label": "法律規範",
+      "definition": "具有適用條件的規範內容；不得把未審核文字當成無條件推論。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:LegalRole",
+      "label": "法律角色定義",
+      "definition": "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:Light",
+      "label": "燈具",
+      "definition": "實際照明設備。",
+      "parents": [
+        "https://example.org/taya/ontology/Equipment"
+      ]
+    },
+    {
+      "id": "taya:Maintenance",
+      "label": "維修過程",
+      "definition": "針對設備執行維修或保養的過程。",
+      "parents": [
+        "https://example.org/taya/ontology/Event"
+      ]
+    },
+    {
+      "id": "taya:MediaContent",
+      "label": "媒體內容",
+      "definition": "供使用者觀看的資訊內容，不是展示空間的實體設備。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:ObligationSpecification",
+      "label": "義務內容",
+      "definition": "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalNorm"
+      ]
+    },
+    {
+      "id": "taya:Organization",
+      "label": "組織",
+      "definition": "品牌公司、管理組織等行動者。",
+      "parents": [
+        "https://example.org/taya/ontology/Agent",
+        "http://www.w3.org/ns/prov#Organization"
+      ]
+    },
+    {
+      "id": "taya:Oven",
+      "label": "烤箱",
+      "definition": "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。",
+      "parents": [
+        "https://example.org/taya/ontology/Appliance"
+      ]
+    },
+    {
+      "id": "taya:Panel",
+      "label": "面板",
+      "definition": "用途可能尚未確認的實體面板，不自動推定為櫃門。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:PermissionSpecification",
+      "label": "許可內容",
+      "definition": "文件表達的允許行為內容；不因畫面可見或物件存在就成立。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalNorm"
+      ]
+    },
+    {
+      "id": "taya:PhysicalObject",
+      "label": "物理物件",
+      "definition": "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。",
+      "parents": [
+        "https://example.org/taya/ontology/Entity",
+        "http://purl.obolibrary.org/obo/BFO_0000040"
+      ]
+    },
+    {
+      "id": "taya:PhysicalSurface",
+      "label": "實體表面或表面部件",
+      "definition": "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:ProhibitionSpecification",
+      "label": "禁止內容",
+      "definition": "文件表達的禁止行為內容；須保留適用條件與來源。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalNorm"
+      ]
+    },
+    {
+      "id": "taya:Refrigerator",
+      "label": "冰箱",
+      "definition": "冰箱類型；個別設備以穩定 ID 識別。",
+      "parents": [
+        "https://example.org/taya/ontology/Appliance"
+      ]
+    },
+    {
+      "id": "taya:RetiredIdentifierRecord",
+      "label": "舊編號修訂紀錄",
+      "definition": "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:RightSpecification",
+      "label": "權利內容",
+      "definition": "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalNorm"
+      ]
+    },
+    {
+      "id": "taya:RoomSpace",
+      "label": "實際室內空間",
+      "definition": "經辨識的實際室內空間；一個空間可被多個場景拍到。",
+      "parents": [
+        "https://example.org/taya/ontology/BuildingZone",
+        "https://w3id.org/bot#Space"
+      ]
+    },
+    {
+      "id": "taya:Scene",
+      "label": "拍攝場景",
+      "definition": "一個全景拍攝或展示場景的資訊表示，不等同實際空間。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:Sign",
+      "label": "實體標示",
+      "definition": "實拍場景中的實體字樣或標示，不包含疊加媒體。",
+      "parents": [
+        "https://example.org/taya/ontology/PhysicalObject"
+      ]
+    },
+    {
+      "id": "taya:SpatialAssertion",
+      "label": "有參考方向的位置說明",
+      "definition": "記錄左右等視角相依關係；不直接當成全域幾何事實。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:SpatialRegion",
+      "label": "空間區域",
+      "definition": "具有空間範圍的區域；名稱或全景照片本身不是該區域。",
+      "parents": [
+        "https://example.org/taya/ontology/Entity"
+      ]
+    },
+    {
+      "id": "taya:StatuteVersion",
+      "label": "法規版本",
+      "definition": "特定法域、版本與效力狀態的法規文件。",
+      "parents": [
+        "https://example.org/taya/ontology/LegalDocument"
+      ]
+    },
+    {
+      "id": "taya:SurfaceRegion",
+      "label": "檯面辨識區段",
+      "definition": "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。",
+      "parents": [
+        "https://example.org/taya/ontology/ViewRegion"
+      ]
+    },
+    {
+      "id": "taya:TerminologyConcept",
+      "label": "術語概念",
+      "definition": "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。",
+      "parents": [
+        "http://www.w3.org/2004/02/skos/core#Concept",
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    },
+    {
+      "id": "taya:VideoContent",
+      "label": "影片內容",
+      "definition": "影片形式的資訊內容；可介紹設備、流程或其他事物。",
+      "parents": [
+        "https://example.org/taya/ontology/MediaContent"
+      ]
+    },
+    {
+      "id": "taya:ViewRegion",
+      "label": "辨識分區",
+      "definition": "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。",
+      "parents": [
+        "https://example.org/taya/ontology/InformationContent"
+      ]
+    }
+  ],
+  "objectProperties": [
+    {
+      "id": "taya:about",
+      "label": "內容關於",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:adoptsDesign",
+      "label": "採用設計",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:articleOf",
+      "label": "隸屬法規版本",
+      "definition": "",
+      "parents": [
+        "https://example.org/taya/ontology/directPartOf"
+      ]
+    },
+    {
+      "id": "taya:assertedBy",
+      "label": "由…提出",
+      "definition": "",
+      "parents": [
+        "http://www.w3.org/ns/prov#wasAttributedTo"
+      ]
+    },
+    {
+      "id": "taya:basedOnArticle",
+      "label": "評估依據條文",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:canonicalObject",
+      "label": "舊編號轉向物件",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:claimAbout",
+      "label": "說法所指對象",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:depictsSpace",
+      "label": "拍攝或呈現空間",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:describesRole",
+      "label": "規範描述角色",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:directPartOf",
+      "label": "直接隸屬於",
+      "definition": "",
+      "parents": [
+        "https://example.org/taya/ontology/partOf"
+      ]
+    },
+    {
+      "id": "taya:displayedIn",
+      "label": "在場景展示媒體",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:expressesNorm",
+      "label": "表達規範",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:hasDesignPrinciple",
+      "label": "採用設計理念",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:hasEvidence",
+      "label": "具有證據",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:hasInstructionVideo",
+      "label": "有操作說明影片",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:hasPart",
+      "label": "包含部分",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:hasParty",
+      "label": "契約當事人",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:inJurisdiction",
+      "label": "適用法域",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:locatedIn",
+      "label": "實際位於",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:partOf",
+      "label": "是…的一部分",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:performedOn",
+      "label": "作用於設備",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:supportedBy",
+      "label": "由證據支持",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:supportedByDocument",
+      "label": "由文件支持",
+      "definition": "",
+      "parents": [
+        "http://www.w3.org/ns/prov#wasDerivedFrom"
+      ]
+    },
+    {
+      "id": "taya:usesConcept",
+      "label": "使用術語概念",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:visibleIn",
+      "label": "在場景中可見",
+      "definition": "",
+      "parents": []
+    }
+  ],
+  "dataProperties": [
+    {
+      "id": "taya:applicabilityConditions",
+      "label": "適用條件",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:articleNumber",
+      "label": "條號",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:assertionText",
+      "label": "說法內容",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:effectiveFrom",
+      "label": "生效起日",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:effectiveUntil",
+      "label": "生效迄日",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:legacyIdentifier",
+      "label": "舊盤點編號",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:referenceFrame",
+      "label": "位置參考方向",
+      "definition": "",
+      "parents": []
+    },
+    {
+      "id": "taya:reviewStatus",
+      "label": "審核狀態",
+      "definition": "",
+      "parents": []
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "checks": {
+    "missing_oven_routes_to_reception": true,
+    "target_url_and_observation_evidence": true,
+    "no_absence_or_room_claim": true,
+    "bare_oven_lookup_falls_back_same_house": true,
+    "visible_oven_identified": true,
+    "all_five_same_house_scenes_linked": true,
+    "stale_selection_does_not_override_named_oven": true,
+    "ambiguous_faucets_require_choice": true,
+    "unidentified_appliances_not_assumed_ovens": true,
+    "unknown_house_not_borrowed": true,
+    "approved_same_collects_multiple_scene_observations": true,
+    "pending_markers_not_combined": true,
+    "navigation_isolated_HOUSE-A": true,
+    "navigation_isolated_HOUSE-B": true,
+    "no_cross_house_virtual_link": true,
+    "wrong_house_scene_rejected": true,
+    "wrong_house_object_rejected": true,
+    "aggregate_isolation": true,
+    "reject_cross_house_observation": true,
+    "reject_cross_house_part": true,
+    "reject_cross_house_media": true,
+    "reject_cross_house_identity": true,
+    "rdf_visual_oven_chain": true,
+    "rdf_virtual_links": true,
+    "house_scoped_sparql_oven": true
+  },
+  "example": {
+    "status": "scene_navigation",
+    "houseId": "HOUSE-A",
+    "fromSceneId": "A-SC03",
+    "object": {
+      "id": "REC-E01",
+      "canonicalId": "REC-E01",
+      "label": "嵌入式烤箱",
+      "anchor": "櫃牆工作檯面右側，收納高櫃左側",
+      "houseId": "HOUSE-A",
+      "objectStatus": "visuallyObserved",
+      "destinations": [
+        {
+          "sceneId": "A-SC01",
+          "label": "接待廳",
+          "url": "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219?index=1",
+          "houseId": "HOUSE-A",
+          "isCurrentScene": false,
+          "navigationKind": "virtualSceneSwitch",
+          "physicalRoute": null,
+          "evidenceObservationIds": [
+            "OBS-REC-E01"
+          ],
+          "sourceIds": [
+            "SRC-A-LEGACY"
+          ]
+        }
+      ]
+    },
+    "routes": [
+      {
+        "sceneId": "A-SC01",
+        "label": "接待廳",
+        "url": "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219?index=1",
+        "houseId": "HOUSE-A",
+        "isCurrentScene": false,
+        "navigationKind": "virtualSceneSwitch",
+        "physicalRoute": null,
+        "evidenceObservationIds": [
+          "OBS-REC-E01"
+        ],
+        "sourceIds": [
+          "SRC-A-LEGACY"
+        ]
+      }
+    ],
+    "visibleInCurrentScene": false,
+    "actualSpaceId": null,
+    "message": "目前場景沒有這個物件的可見紀錄，不能據此認定不存在。你可以切換到「接待廳」觀看嵌入式烤箱；辨識位置：櫃牆工作檯面右側，收納高櫃左側。 這是同屋場景切換連結，不是已確認的實體行走路線；可見場景也不等於物件實際所屬空間。"
+  },
+  "notes": "House B fixture is test-only; physical adjacency and platform teleport API are not implemented."
+}

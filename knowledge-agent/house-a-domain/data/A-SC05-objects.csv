@@ -1,0 +1,40 @@
+﻿id,houseId,label,kind,anchor,status,actualSpaceId,suggestedSpaceId,note
+A-S05-E01,HOUSE-A,白色水槽,Sink,兩本展示書籍右側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-E02,HOUSE-A,金屬色水平出水龍頭,Faucet,白色水槽後方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-E03,HOUSE-A,黑色三爐頭爐具,Cooktop,白框門廚房爐具側檯面,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-E04,HOUSE-A,銀黑色抽油煙機,RangeHood,黑色三爐頭爐具上方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-E05,HOUSE-A,爐具下方嵌入式設備,Appliance,由通道可見的爐具下方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-T01,HOUSE-A,帶灰色紋路的廚房檯面,Surface,沿白色水槽、轉角與爐具分布,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-C01,HOUSE-A,窗側白色高櫃門面,CabinetFront,水槽窗側、收納展示媒體旁,boundaryProvisional,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O01,HOUSE-A,Apartment 展示書,Book,水槽側檯面靠轉角的較大展示書,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O02,HOUSE-A,BAKING 展示書,Book,Apartment 展示書右側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O03,HOUSE-A,STORER 小型展示書,Book,Apartment 書左側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O04,HOUSE-A,書籍旁實體資訊牌,Sign,BAKING 書與罐子之間,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O05,HOUSE-A,水槽旁小型透明有蓋罐,DisplayObject,書籍與水槽間，較小的一罐,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O06,HOUSE-A,水槽旁大型透明有蓋罐,DisplayObject,小型罐右側，白色顆粒內容物,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O07,HOUSE-A,轉角白色花器,DisplayObject,轉角插花下方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O08,HOUSE-A,轉角綠白色插花,DisplayObject,白色花器內,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O09,HOUSE-A,紅色茶罐,DisplayObject,轉角花器前方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O10,HOUSE-A,綠色圓形展示牌,Sign,轉角花器左側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O11,HOUSE-A,金屬色桌上器皿架一,DisplayAssembly,轉角檯面靠爐具一側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O12,HOUSE-A,金屬色桌上器皿架二,DisplayAssembly,綠色圓牌前方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O13,HOUSE-A,資訊展示牌一,Sign,爐具與綠色圓牌之間，靠爐具側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O14,HOUSE-A,資訊展示牌二,Sign,資訊牌一右側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O15,HOUSE-A,綠色瓶身展示瓶,DisplayObject,爐具側檯面、白色波紋器皿左側,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O16,HOUSE-A,白色波紋器皿一,DisplayObject,綠色瓶子右側，三個白色波紋器皿最左,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O17,HOUSE-A,白色波紋器皿二,DisplayObject,三個白色波紋器皿中間,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O18,HOUSE-A,白色波紋器皿三,DisplayObject,三個白色波紋器皿最右,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O19,HOUSE-A,壁面調味架,Shelf,轉角上方，承放五個容器,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O20,HOUSE-A,調味架左側圓罐,DisplayObject,壁面架由左到右第一罐,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O21,HOUSE-A,調味架中央圓罐,DisplayObject,壁面架由左到右第二罐,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O22,HOUSE-A,調味架右側圓罐,DisplayObject,壁面架由左到右第三罐,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O23,HOUSE-A,調味架左側長嘴容器,DisplayObject,三個圓罐右側、兩個長嘴容器中的左個,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O24,HOUSE-A,調味架右側長嘴容器,DisplayObject,壁面架最右長嘴容器,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O25,HOUSE-A,壁面紙巾架,Accessory,壁面調味架左上方,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O26,HOUSE-A,紙巾捲,DisplayObject,壁面紙巾架上,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O27,HOUSE-A,爐具旁小型德國旗,DisplayObject,爐具靠通道一端的檯面,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-O28,HOUSE-A,爐具旁黑白圖案牌,Sign,小型旗子旁,visuallyObserved,,A-SP05,外觀名稱；標示文字不作為設備品牌、購買日期、食品種類或材質的推定。
+A-S05-U01,HOUSE-A,水槽側白框上櫃第1門面,CabinetFront,面向水槽側上櫃，轉角往窗側第1個可辨識把手門面,boundaryProvisional,,A-SP05,依本次可辨識把手與門面暫編，完整門數、方向與櫃箱需使用者近照複核。
+A-S05-U02,HOUSE-A,水槽側白框上櫃第2門面,CabinetFront,面向水槽側上櫃，轉角往窗側第2個可辨識把手門面,boundaryProvisional,,A-SP05,依本次可辨識把手與門面暫編，完整門數、方向與櫃箱需使用者近照複核。
+A-S05-U03,HOUSE-A,水槽側白框上櫃第3門面,CabinetFront,面向水槽側上櫃，轉角往窗側第3個可辨識把手門面,boundaryProvisional,,A-SP05,依本次可辨識把手與門面暫編，完整門數、方向與櫃箱需使用者近照複核。
+A-S05-U04,HOUSE-A,水槽側白框上櫃第4門面,CabinetFront,面向水槽側上櫃，轉角往窗側第4個可辨識把手門面,boundaryProvisional,,A-SP05,依本次可辨識把手與門面暫編，完整門數、方向與櫃箱需使用者近照複核。

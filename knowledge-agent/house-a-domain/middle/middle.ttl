@@ -1,0 +1,353 @@
+@prefix mid: <https://example.org/taya/middle/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+mid:CapacitySpecification a owl:Class ;
+    rdfs:label "容納空間規格描述"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:CaptureLocation a owl:Class ;
+    rdfs:label "實際拍攝位置"@zh-Hant ;
+    rdfs:subClassOf mid:SpatialExtent .
+
+mid:CapturePointDescription a owl:Class ;
+    rdfs:label "拍攝點描述紀錄"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ContextualRoleAssignment a owl:Class ;
+    rdfs:label "情境用途指派"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:DimensionalSpecification a owl:Class ;
+    rdfs:label "尺寸規格描述"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:EvidenceSourceDescription a owl:Class ;
+    rdfs:label "來源描述紀錄"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ImageDescription a owl:Class ;
+    rdfs:label "圖片資訊內容"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        mid:MediaDescription,
+        taya:ImageContent .
+
+mid:InstallationActivity a owl:Class ;
+    rdfs:label "安裝活動"@zh-Hant ;
+    rdfs:subClassOf mid:Activity,
+        taya:Installation .
+
+mid:MaintenanceActivity a owl:Class ;
+    rdfs:label "維護活動"@zh-Hant ;
+    rdfs:subClassOf mid:Activity,
+        taya:Maintenance .
+
+mid:MonetaryEstimate a owl:Class ;
+    rdfs:label "金額估計描述"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ObservationActivity a owl:Class ;
+    rdfs:label "實際觀察活動"@zh-Hant ;
+    rdfs:subClassOf mid:Activity .
+
+mid:PhysicalCabinet a owl:Class ;
+    rdfs:label "實體櫃體"@zh-Hant ;
+    rdfs:subClassOf mid:PhysicalFurniture,
+        mid:SituatedPhysicalEntity,
+        taya:CabinetUnit .
+
+mid:PhysicalDisplayItem a owl:Class ;
+    rdfs:label "實體展示物"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:DisplayObject .
+
+mid:PhysicalDrawer a owl:Class ;
+    rdfs:label "實體抽屜"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Drawer .
+
+mid:PhysicalFixture a owl:Class ;
+    rdfs:label "實體固定配備"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Fixture .
+
+mid:PhysicalLight a owl:Class ;
+    rdfs:label "實體照明設備"@zh-Hant ;
+    rdfs:subClassOf mid:PhysicalEquipment,
+        mid:SituatedPhysicalEntity,
+        taya:Light .
+
+mid:PhysicalOven a owl:Class ;
+    rdfs:label "實體烤箱"@zh-Hant ;
+    rdfs:subClassOf mid:PhysicalAppliance,
+        mid:SituatedPhysicalEntity,
+        taya:Oven .
+
+mid:PhysicalPanel a owl:Class ;
+    rdfs:label "實體面板"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Panel .
+
+mid:PhysicalRefrigerator a owl:Class ;
+    rdfs:label "實體冰箱"@zh-Hant ;
+    rdfs:subClassOf mid:PhysicalAppliance,
+        mid:SituatedPhysicalEntity,
+        taya:Refrigerator .
+
+mid:PhysicalSign a owl:Class ;
+    rdfs:label "實體標示物"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Sign .
+
+mid:PhysicalSurface a owl:Class ;
+    rdfs:label "實體表面構件"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:PhysicalSurface .
+
+mid:ProductTypeDescription a owl:Class ;
+    rdfs:label "產品型號描述"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:RecordingActivity a owl:Class ;
+    rdfs:label "知識記錄活動"@zh-Hant ;
+    rdfs:subClassOf mid:Activity .
+
+mid:ScopedPolicyApplication a owl:Class ;
+    rdfs:label "有範圍的政策套用"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:SoftwareActor a owl:Class ;
+    rdfs:label "軟體行動者"@zh-Hant ;
+    rdfs:subClassOf taya:Agent .
+
+mid:UsageActivity a owl:Class ;
+    rdfs:label "實際使用活動"@zh-Hant ;
+    rdfs:subClassOf mid:Activity .
+
+mid:assertionText a owl:DatatypeProperty ;
+    rdfs:subPropertyOf taya:assertionText .
+
+mid:belongsToDataset a owl:ObjectProperty ;
+    rdfs:range mid:TourDataset .
+
+mid:claimAboutMarker a owl:ObjectProperty ;
+    rdfs:domain mid:VersionedAssertion ;
+    rdfs:range mid:ReferentialMarker ;
+    rdfs:subPropertyOf mid:claimAboutEntity .
+
+mid:denotesSituatedEntity a owl:ObjectProperty ;
+    rdfs:domain mid:ReferentialMarker ;
+    rdfs:range mid:SituatedPhysicalEntity .
+
+mid:describesConfirmedArea a owl:ObjectProperty ;
+    rdfs:domain mid:AreaDescription ;
+    rdfs:range mid:ConfirmedArea .
+
+mid:describesEntity a owl:ObjectProperty ;
+    rdfs:domain mid:DescriptionRecord ;
+    rdfs:range taya:Entity ;
+    rdfs:subPropertyOf taya:about .
+
+mid:directPhysicalPartOf a owl:ObjectProperty ;
+    rdfs:domain mid:SituatedPhysicalEntity ;
+    rdfs:range mid:SituatedPhysicalEntity ;
+    rdfs:subPropertyOf taya:directPartOf .
+
+mid:displayedInScene a owl:ObjectProperty ;
+    rdfs:domain mid:MediaDescription ;
+    rdfs:range mid:ViewingScene ;
+    rdfs:subPropertyOf taya:displayedIn .
+
+mid:effectiveFrom a owl:DatatypeProperty .
+
+mid:hasAreaHypothesis a owl:ObjectProperty ;
+    rdfs:domain mid:AreaDescription ;
+    rdfs:range mid:AreaHypothesis .
+
+mid:hasCurrentAssertion a owl:ObjectProperty ;
+    rdfs:domain mid:ClaimCollection ;
+    rdfs:range mid:VersionedAssertion .
+
+mid:hasHypothesizedReferent a owl:ObjectProperty ;
+    rdfs:domain mid:ReferentialMarker ;
+    rdfs:range mid:ReferentHypothesis .
+
+mid:hasOperationVideo a owl:ObjectProperty ;
+    rdfs:domain mid:SituatedPhysicalEntity ;
+    rdfs:range mid:VideoDescription ;
+    rdfs:subPropertyOf taya:hasInstructionVideo .
+
+mid:hasOrderedStep a owl:ObjectProperty ;
+    rdfs:domain mid:InstructionDocument ;
+    rdfs:range mid:OrderedInstructionStep .
+
+mid:hasStructuredDescription a owl:ObjectProperty ;
+    rdfs:domain mid:VersionedAssertion ;
+    rdfs:range mid:DescriptionRecord .
+
+mid:instructionText a owl:DatatypeProperty .
+
+mid:knowledgeStatus a owl:DatatypeProperty .
+
+mid:lifecycleState a owl:DatatypeProperty .
+
+mid:markerVisibleInScene a owl:ObjectProperty ;
+    rdfs:domain mid:ReferentialMarker ;
+    rdfs:range mid:ViewingScene .
+
+mid:numericValue a owl:DatatypeProperty .
+
+mid:observedInScene a owl:ObjectProperty ;
+    rdfs:domain mid:ObservationRecord ;
+    rdfs:range mid:ViewingScene .
+
+mid:observedMarker a owl:ObjectProperty ;
+    rdfs:domain mid:ObservationRecord ;
+    rdfs:range mid:ReferentialMarker .
+
+mid:ontology a owl:Ontology ;
+    rdfs:comment "可重用的展示導覽與有來源知識描述概念；不含 A/B 個體或生成示例。"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+mid:presentsVenue a owl:ObjectProperty ;
+    rdfs:domain mid:TourDataset ;
+    rdfs:range mid:IdentifiedVenue .
+
+mid:recordedAt a owl:DatatypeProperty .
+
+mid:revision a owl:DatatypeProperty .
+
+mid:stepOrder a owl:DatatypeProperty .
+
+mid:supersedesAssertion a owl:ObjectProperty ;
+    rdfs:domain mid:VersionedAssertion ;
+    rdfs:range mid:VersionedAssertion .
+
+mid:supportedByProvenance a owl:ObjectProperty ;
+    rdfs:domain mid:VersionedAssertion ;
+    rdfs:range mid:ProvenanceRecord ;
+    rdfs:subPropertyOf taya:supportedBy .
+
+mid:unit a owl:ObjectProperty ;
+    rdfs:domain mid:UnitBearingValue ;
+    rdfs:range mid:UnitConcept .
+
+mid:AreaHypothesis a owl:Class ;
+    rdfs:label "待確認區域假設"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ClaimCollection a owl:Class ;
+    rdfs:label "主張集合"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ConfirmedArea a owl:Class ;
+    rdfs:label "已確證空間區域"@zh-Hant ;
+    rdfs:subClassOf mid:SpatialExtent .
+
+mid:IdentifiedVenue a owl:Class ;
+    rdfs:label "已辨識展示場所"@zh-Hant ;
+    rdfs:subClassOf mid:SpatialExtent .
+
+mid:InstructionDocument a owl:Class ;
+    rdfs:label "使用與維護說明文件"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        taya:Document .
+
+mid:OrderedInstructionStep a owl:Class ;
+    rdfs:label "有順序的說明步驟"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:PhysicalFurniture a owl:Class ;
+    rdfs:label "實體家具"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Furniture .
+
+mid:PresentationResource a owl:Class ;
+    rdfs:label "展示資訊資源或熱點"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ProvenanceRecord a owl:Class ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        taya:EvidenceRecord .
+
+mid:ReferentHypothesis a owl:Class ;
+    rdfs:label "物件指認假設"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:UnitBearingValue a owl:Class ;
+    rdfs:label "帶單位數值"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:UnitConcept a owl:Class ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:VideoDescription a owl:Class ;
+    rdfs:label "影片資訊內容"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        mid:MediaDescription,
+        taya:VideoContent .
+
+mid:claimAboutEntity a owl:ObjectProperty ;
+    rdfs:domain mid:VersionedAssertion ;
+    rdfs:range taya:Entity ;
+    rdfs:subPropertyOf taya:claimAbout .
+
+mid:AreaDescription a owl:Class ;
+    rdfs:label "區域描述紀錄"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:ObservationRecord a owl:Class ;
+    rdfs:label "觀察證據紀錄"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        taya:EvidenceRecord .
+
+mid:PhysicalAppliance a owl:Class ;
+    rdfs:label "實體家電"@zh-Hant ;
+    rdfs:subClassOf mid:PhysicalEquipment,
+        mid:SituatedPhysicalEntity,
+        taya:Appliance .
+
+mid:PhysicalEquipment a owl:Class ;
+    rdfs:label "實體設備"@zh-Hant ;
+    rdfs:subClassOf mid:SituatedPhysicalEntity,
+        taya:Equipment .
+
+mid:TourDataset a owl:Class ;
+    rdfs:label "導覽資料集合"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:MediaDescription a owl:Class ;
+    rdfs:subClassOf mid:PresentationResource,
+        taya:MediaContent .
+
+mid:SpatialExtent a owl:Class ;
+    rdfs:label "實際空間範圍"@zh-Hant ;
+    rdfs:subClassOf taya:SpatialRegion .
+
+mid:ViewingScene a owl:Class ;
+    rdfs:label "觀看場景資訊"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        taya:Scene .
+
+mid:Activity a owl:Class ;
+    rdfs:label "活動或過程"@zh-Hant ;
+    rdfs:subClassOf taya:Event .
+
+mid:ReferentialMarker a owl:Class ;
+    rdfs:label "物件指認紀錄"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord .
+
+mid:VersionedAssertion a owl:Class ;
+    rdfs:label "可修訂知識主張"@zh-Hant ;
+    rdfs:subClassOf mid:DescriptionRecord,
+        taya:Claim .
+
+mid:SituatedPhysicalEntity a owl:Class ;
+    rdfs:label "具場所脈絡的物理實體"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject .
+
+mid:DescriptionRecord a owl:Class ;
+    rdfs:label "描述紀錄"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent .
+

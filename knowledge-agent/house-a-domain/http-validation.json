@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "checks": {
+    "review_data_scoped_HOUSE-A": true,
+    "identity_scoped_HOUSE-A": true,
+    "acceptance_scoped_HOUSE-A": true,
+    "review_data_scoped_HOUSE-B": true,
+    "identity_scoped_HOUSE-B": true,
+    "acceptance_scoped_HOUSE-B": true,
+    "formal_answer_gate": true,
+    "showroom_defaults": true,
+    "real_open_data_query": true,
+    "persistent_store_health": true
+  }
+}

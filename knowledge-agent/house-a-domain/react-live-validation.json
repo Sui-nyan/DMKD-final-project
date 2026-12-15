@@ -1,0 +1,33 @@
+{
+  "pipelineVersion": "bounded-react-v6",
+  "model": "gemini-3.5-flash-lite",
+  "mocked": false,
+  "cases": [
+    {
+      "intent": "known_dimensions",
+      "status": "answered",
+      "toolSequence": [
+        "get_object_facts"
+      ],
+      "terminal": "answer_with_sources",
+      "toolCalls": 1,
+      "objectId": "REC-F01",
+      "citationIds": [
+        "KP-REC-F01-dimensions-r3"
+      ],
+      "valueText": "160×65×105 cm"
+    },
+    {
+      "intent": "unknown_warranty",
+      "status": "insufficient_evidence",
+      "toolSequence": [
+        "get_object_facts",
+        "search_related_evidence"
+      ],
+      "terminal": "abstain",
+      "toolCalls": 2,
+      "citationCount": 0
+    }
+  ],
+  "scope": "Two real API cases; not an independent natural-language accuracy benchmark"
+}

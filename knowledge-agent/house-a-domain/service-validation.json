@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "checks": {
+    "raw_valid_observation": true,
+    "raw_rejects_missing_subject_type_before_domain_inference": true,
+    "raw_rejects_media_before_range_inference": true,
+    "raw_rejects_reverse_edge_subject": true,
+    "persistent_store_has_house_a": true,
+    "persistent_store_has_house_b": true,
+    "a_does_not_see_b_graph": true,
+    "b_does_not_see_a_object": true,
+    "reject_update": true,
+    "reject_service": true,
+    "reject_from": true,
+    "structured_current_fields_read_from_rdf": true,
+    "customer_message_omits_generation_label": true,
+    "internal_provenance_preserved": true,
+    "no_false_measured_claim": true,
+    "retrieval_returns_matching_object": true,
+    "retrieval_has_kg_context": true,
+    "retrieval_house_isolation": true
+  }
+}

@@ -1,0 +1,5 @@
+PREFIX dom: <https://example.org/taya/domain/>
+SELECT ?object ?litres ?usable ?status WHERE {
+ ?object dom:hasKnowledgeProfile ?p . ?p dom:hasAssertion ?s .
+ ?s a dom:StorageExample ; dom:envelopeLitres ?litres ; dom:planningUsableLitres ?usable ; dom:knowledgeStatus ?status .
+}

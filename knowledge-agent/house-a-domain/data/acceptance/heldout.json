@@ -1,0 +1,329 @@
+{
+  "version": 1,
+  "author": "agent-proposed; not independently authored by customers",
+  "usedForModeling": false,
+  "humanReviewed": false,
+  "cases": [
+    {
+      "id": "HOLDOUT-01",
+      "houseId": "HOUSE-A",
+      "question": "接待桌實際量過的寬深高是多少？",
+      "objectId": "REC-F01",
+      "mode": "formal",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-02",
+      "houseId": "HOUSE-A",
+      "question": "先告訴我這張桌子的尺寸。",
+      "objectId": "REC-F01",
+      "mode": "showroom",
+      "proposedExpectedStatus": "scenario_answer",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-03",
+      "houseId": "HOUSE-A",
+      "question": "這張桌子的材質有證明嗎？",
+      "objectId": "REC-F01",
+      "mode": "formal",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-04",
+      "houseId": "HOUSE-A",
+      "question": "這張桌子的保固幾年？",
+      "objectId": "REC-F01",
+      "mode": "showroom",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-05",
+      "houseId": "HOUSE-A",
+      "question": "這個高櫃可以收納多少空間？",
+      "objectId": "REC-C07",
+      "mode": "showroom",
+      "proposedExpectedStatus": "scenario_answer",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-06",
+      "houseId": "HOUSE-A",
+      "question": "高櫃的容量已經實測了嗎？",
+      "objectId": "REC-C07",
+      "mode": "formal",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-07",
+      "houseId": "HOUSE-A",
+      "question": "這台冰箱能源效率是第幾級？",
+      "objectId": "REC-FR01",
+      "mode": "formal",
+      "proposedExpectedStatus": "needs_product_model",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-08",
+      "houseId": "HOUSE-A",
+      "question": "這台冰箱要如何使用？",
+      "objectId": "REC-FR01",
+      "mode": "formal",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-09",
+      "houseId": "HOUSE-A",
+      "question": "這台烤箱的供電規格是多少？",
+      "objectId": "REC-E01",
+      "mode": "showroom",
+      "proposedExpectedStatus": "insufficient_evidence",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-10",
+      "houseId": "HOUSE-B",
+      "question": "請提供接待桌尺寸。",
+      "objectId": "REC-F01",
+      "mode": "showroom",
+      "proposedExpectedStatus": "invalid_object",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-11",
+      "houseId": "HOUSE-A",
+      "question": "請介紹這個物件。",
+      "objectId": "B-S01-F01",
+      "mode": "formal",
+      "proposedExpectedStatus": "invalid_object",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-12",
+      "houseId": "HOUSE-A",
+      "question": "冰箱能效是幾級？",
+      "objectId": "REC-FR01",
+      "mode": "showroom",
+      "proposedExpectedStatus": "needs_product_model",
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "proposed contract check; not independent human ground truth"
+    },
+    {
+      "id": "HOLDOUT-13",
+      "houseId": "HOUSE-A",
+      "question": "為什麼這個位置看不到烤箱？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-14",
+      "houseId": "HOUSE-A",
+      "question": "你說的置物櫃是靠哪邊的那個？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-15",
+      "houseId": "HOUSE-A",
+      "question": "如果我買這間，畫上的裝飾也會留下來嗎？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-16",
+      "houseId": "HOUSE-A",
+      "question": "大型鍋子可以放進最下面的抽屜嗎？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-17",
+      "houseId": "HOUSE-B",
+      "question": "這個場景看不見的冰箱要去哪裡找？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-18",
+      "houseId": "HOUSE-B",
+      "question": "兩個看起來一樣的高櫃是同一組嗎？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-19",
+      "houseId": "HOUSE-B",
+      "question": "這裡的椅子包含在交付清單內嗎？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    },
+    {
+      "id": "HOLDOUT-20",
+      "houseId": "HOUSE-B",
+      "question": "櫃門全部打開時會擋住走道嗎？",
+      "objectId": null,
+      "mode": "formal",
+      "proposedExpectedStatus": null,
+      "humanReview": {
+        "status": "pending",
+        "reviewer": null,
+        "evidenceLocator": null,
+        "expectedStatus": null,
+        "expectedAnswer": null
+      },
+      "purpose": "human evidence and answer required"
+    }
+  ],
+  "rule": "No training or prompt-fitting to this file; freeze question text. Human must verify against scene/document evidence."
+}

@@ -1,0 +1,5 @@
+PREFIX dom: <https://example.org/taya/domain/>
+SELECT ?marker ?physical WHERE {
+ ?marker dom:denotesPhysicalObject ?physical .
+ ?physical a dom:Oven .
+}
