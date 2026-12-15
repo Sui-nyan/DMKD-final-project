@@ -15,6 +15,7 @@ import {
   extractKgPresentations,
 } from "./kg-result-card";
 import { PropertyCard } from "./property-card";
+import { getTourBlocks, TourResults } from "./tour-results";
 
 export type ToolResultsProps = {
   message: UIMessage;
@@ -27,9 +28,9 @@ export type ToolResultsProps = {
 };
 
 /**
- * Renders successful search_housing outputs as property cards and KG
- * presentations as authoritative KG cards. Every payload is validated at
- * runtime so a provider change cannot crash the chat UI.
+ * Renders successful search_housing outputs as property cards, tour tool
+ * outputs and KG presentations as authoritative KG cards. Every payload is
+ * validated at runtime so a provider change cannot crash the chat UI.
  */
 export function ToolResults({
   message,
@@ -59,9 +60,10 @@ export function ToolResults({
     return [{ key: part.toolCallId, items: parsed.data.items }];
   });
 
+  const tourBlocks = getTourBlocks(message);
   const kgResults = extractKgPresentations(message);
 
-  if (groups.length === 0 && kgResults.length === 0) {
+  if (groups.length === 0 && tourBlocks.length === 0 && kgResults.length === 0) {
     return null;
   }
 
@@ -77,6 +79,8 @@ export function ToolResults({
           ))}
         </Stack>
       ))}
+
+      <TourResults message={message} locale={locale} blocks={tourBlocks} />
 
       {kgResults.map((result) => (
         <KgResultCard

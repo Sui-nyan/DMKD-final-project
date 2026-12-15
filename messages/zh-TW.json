@@ -79,7 +79,21 @@
     "tools": {
       "resultsLabel": "符合條件的房源",
       "viewTour": "觀看 360° 導覽",
-      "perMonth": "每月"
+      "perMonth": "每月",
+      "tourLabel": "360° 導覽",
+      "scenesLabel": "導覽中的空間",
+      "markersLabel": "標記的特色",
+      "matchesLabel": "符合的特色",
+      "markerLabel": "特色",
+      "categories": {
+        "livingRoom": "客廳",
+        "kitchen": "廚房",
+        "bedroom": "臥室",
+        "bathroom": "衛浴",
+        "window": "窗戶",
+        "storage": "收納",
+        "appliance": "家電"
+      }
     },
     "newConversation": "新對話",
     "errors": {

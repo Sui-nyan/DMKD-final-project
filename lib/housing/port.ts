@@ -42,10 +42,40 @@ export type TourRef = {
   url: string;
   embedUrl?: string;
   provider?: string;
+  /** Provider id for the tour. Every tour-scene lookup takes this value. */
+  tourId?: string;
 };
 
 export interface HousingProvider {
   search(query: HousingQuery): Promise<HousingSearchResult>;
   getDetails(id: string): Promise<HousingOption | null>;
   getTour(id: string): Promise<TourRef | null>;
+}
+
+export type TourMarker = {
+  id: string;
+  /** Translated at render time; the graph stores both languages. */
+  name: LocalizedText;
+  /** Language-neutral codes such as "Kitchen" or "Storage". */
+  category?: string[];
+  description?: LocalizedText;
+};
+
+export type TourPanorama = {
+  id: string;
+  name: LocalizedText;
+  markers: TourMarker[];
+};
+
+export type TourScene = {
+  tourId: string;
+  panoramas: TourPanorama[];
+};
+
+/**
+ * The tour viewer is an opaque iframe, so this stays read-only: a backend
+ * cannot move the camera, it can only describe what is in the tour.
+ */
+export interface TourSceneProvider {
+  getScene(tourId: string): Promise<TourScene | null>;
 }

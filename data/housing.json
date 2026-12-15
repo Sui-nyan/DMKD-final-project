@@ -1,0 +1,28 @@
+{
+"housing": [
+        {
+            "id": 1,
+            "address": "123 Xinyi Rd Sec 4",
+            "city": "Da'an District",
+            "state": "Taipei City",
+            "zip": "106",
+            "price": 32800000,
+            "bedrooms": 3,
+            "bathrooms": 2,
+            "square_feet": 1500,
+            "tour_id": "5dbfef55-0b14-4f3f-ac35-719ad5dee219"
+        },
+        {
+            "id": 2,
+            "address": "456 Wenhua Rd Sec 2",
+            "city": "Banqiao District",
+            "state": "New Taipei City",
+            "zip": "220",
+            "price": 21500000,
+            "bedrooms": 2,
+            "bathrooms": 1,
+            "square_feet": 1200,
+            "tour_id": "8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9"
+        }
+    ]
+}

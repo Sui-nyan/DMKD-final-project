@@ -15,7 +15,7 @@ import { composeSystemPrompt } from "@/lib/agent/prompts";
 import { prepareMessagesForModel } from "@/lib/agent/kg/history";
 import { createChatTools } from "@/lib/agent/tools";
 import { env } from "@/lib/env";
-import { getHousingProvider } from "@/lib/housing";
+import { getHousingProvider, getTourSceneProvider } from "@/lib/housing";
 import {
   createSelectionUiStream,
   handleAskKgTurn,
@@ -161,6 +161,7 @@ export async function POST(request: Request) {
     ? getShowroomScene(resolvedContext.tourSlug, resolvedContext.sceneId)
     : undefined;
   const housingProvider = getHousingProvider();
+  const tourSceneProvider = housingProvider ? getTourSceneProvider() : null;
   const kgDeps =
     kgAvailable && scope
       ? {
@@ -179,7 +180,12 @@ export async function POST(request: Request) {
   const tools =
     housingProvider || kgDeps
       ? createChatTools({
-          ...(housingProvider ? { housing: housingProvider } : {}),
+          ...(housingProvider
+            ? {
+                housing: housingProvider,
+                ...(tourSceneProvider ? { tourScenes: tourSceneProvider } : {}),
+              }
+            : {}),
           ...(kgDeps ? { kg: kgDeps } : {}),
         })
       : undefined;
@@ -208,7 +214,7 @@ export async function POST(request: Request) {
         sceneLabel: contextScene?.label,
       }),
       messages: modelMessages,
-      ...(tools ? { tools, stopWhen: stepCountIs(4) } : {}),
+      ...(tools ? { tools, stopWhen: stepCountIs(5) } : {}),
       temperature: 0.2,
       maxOutputTokens: 800,
       onStepEnd: (step) => {
