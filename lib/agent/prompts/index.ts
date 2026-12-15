@@ -1,6 +1,5 @@
-import "server-only";
-
 import type { AppLocale } from "@/i18n/routing";
+import { kgToolPolicies } from "@/lib/agent/kg/prompt";
 
 import { enSystemPrompt } from "./en";
 import { toolPolicies } from "./tools";
@@ -13,8 +12,14 @@ export const systemPrompts = {
 
 export function composeSystemPrompt(
   locale: AppLocale,
-  { toolsEnabled }: { toolsEnabled: boolean },
+  { toolsEnabled, kgEnabled = false }: { toolsEnabled: boolean; kgEnabled?: boolean },
 ) {
-  const base = systemPrompts[locale];
-  return toolsEnabled ? `${base}\n\n${toolPolicies[locale]}` : base;
+  let prompt = systemPrompts[locale];
+  if (toolsEnabled) {
+    prompt = `${prompt}\n\n${toolPolicies[locale]}`;
+  }
+  if (kgEnabled) {
+    prompt = `${prompt}\n\n${kgToolPolicies[locale]}`;
+  }
+  return prompt;
 }

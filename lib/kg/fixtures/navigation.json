@@ -1,0 +1,41 @@
+{
+  "status": "scene_navigation",
+  "conversationId": "66666666-6666-4666-8666-666666666666",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC05",
+  "publicationMode": "showroom",
+  "message": "目前場景沒有這個物件的可見紀錄，不能據此認定不存在。你可以切換到「接待廳」觀看檯面左側整合式冰箱；辨識位置：灰色櫃牆檯面左側。 這是同屋場景切換連結，不是已確認的實體行走路線；可見場景也不等於物件實際所屬空間。",
+  "routes": [
+    {
+      "sceneId": "A-SC01",
+      "label": "接待廳",
+      "url": "https://evil.example/must-not-be-forwarded",
+      "houseId": "HOUSE-A",
+      "isCurrentScene": false,
+      "navigationKind": "virtualSceneSwitch",
+      "physicalRoute": null
+    },
+    {
+      "sceneId": "B-SC03",
+      "label": "跨屋場景",
+      "url": "https://evil.example/other",
+      "houseId": "HOUSE-B",
+      "isCurrentScene": false
+    }
+  ],
+  "citations": [
+    {
+      "id": "OBS-REC-FR01",
+      "houseId": "HOUSE-A",
+      "objectId": "REC-FR01",
+      "kind": "observation",
+      "sceneId": "A-SC01"
+    }
+  ],
+  "object": {
+    "id": "REC-FR01",
+    "label": "檯面左側整合式冰箱",
+    "houseId": "HOUSE-A"
+  },
+  "fromSceneId": "A-SC05"
+}

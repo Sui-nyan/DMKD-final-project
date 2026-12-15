@@ -1,0 +1,9 @@
+{
+  "status": "clarify_understanding",
+  "conversationId": "55555555-5555-4555-8555-555555555555",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "目前還無法確定你要查詢的單一物件或資訊，請補充名稱、位置及想了解的內容。",
+  "generation": { "used": false, "provider": "gemini", "reason": "query_understanding_requires_clarification" }
+}

@@ -75,12 +75,45 @@
       "title": "The assistant couldn't reply",
       "body": "Please try again in a moment.",
       "retry": "Try again"
+    },
+    "context": {
+      "title": "Showroom context",
+      "houseLabel": "Showroom",
+      "sceneLabel": "Chat context scene",
+      "noShowroom": "No showroom",
+      "noScene": "Whole showroom (no scene)",
+      "chipWithScene": "{house} · Chat context scene: {scene}",
+      "chipNoScene": "{house} · Whole showroom",
+      "openTour": "Open tour",
+      "invalidScene": "That scene does not belong to this showroom. Chat context uses the showroom without a scene.",
+      "sceneNote": "The chat context scene is chosen explicitly and is not read from the tour viewer."
+    },
+    "kg": {
+      "sources": "Sources",
+      "notConfirmed": "Not confirmed",
+      "withheldItem": "{field} ({reason})",
+      "candidates": "Choose an object",
+      "sceneSwitches": "Virtual scene switches",
+      "switchScene": "Switch to {scene}",
+      "currentScene": "Current chat context scene",
+      "originalLabel": "Original (Traditional Chinese)",
+      "unavailable": "The showroom knowledge service is temporarily unavailable. Please try again.",
+      "contractMismatch": "The showroom knowledge service returned an unexpected response. Please try again.",
+      "invalidRequest": "I couldn't complete that showroom lookup. Please try again.",
+      "selectionExpired": "That selection is no longer valid. Please ask again.",
+      "conversationExpired": "This showroom conversation expired. Please ask your question again.",
+      "conversationScopeMismatch": "This showroom conversation is no longer in scope. Please ask your question again.",
+      "invalidScope": "That request is outside the current showroom scope. Please ask about this showroom.",
+      "crossHouseReference": "One question cannot mix different showrooms. Please ask about objects in the current showroom.",
+      "translationFailed": "I couldn't safely translate this question, so nothing was sent to the showroom knowledge service. Please try again.",
+      "translationUnavailableNotice": "Automatic English translation was unavailable; the original Traditional Chinese answer is shown above."
     }
   },
   "Tour": {
     "title": "Property tour",
     "subtitle": "The 360° viewer and the property-scoped chat arrive in milestone 4.",
     "slugLabel": "Property slug",
+    "sceneLabel": "Chat context scene",
     "backToChat": "Back to the chat"
   },
   "NotFound": {

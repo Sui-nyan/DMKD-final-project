@@ -2,8 +2,9 @@
 from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse,parse_qs
 from pathlib import Path
-import argparse,json
+import argparse,json,os
 from domain import ROOT,load,load_all,decisions,query,resolve
+from request_errors import KgRequestError
 
 class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
@@ -22,7 +23,8 @@ class Handler(BaseHTTPRequestHandler):
             from rag import converse
             result=converse(body.get('question'),body.get('houseId','HOUSE-A'),body.get('sceneId'),body.get('objectId'),body.get('conversationId'),body.get('mode','showroom'),body.get('useLlm',True),use_react=True)
             self.send_json(result)
-        except (ValueError,TypeError) as e:self.send_json({'error':str(e)},400)
+        except KgRequestError as e:self.send_json({'code':e.code,'error':str(e)},400)
+        except (ValueError,TypeError) as e:self.send_json({'code':'invalid_request','error':str(e)},400)
         except (ImportError,OSError) as e:self.send_json({'error':'RAG unavailable: '+str(e)},503)
 
     def do_GET(self):
@@ -98,6 +100,6 @@ class Handler(BaseHTTPRequestHandler):
         self.send_header('Content-Length',str(len(content)));self.end_headers();self.wfile.write(content)
     def log_message(self,*args):pass
 if __name__=='__main__':
-    p=argparse.ArgumentParser();p.add_argument('--port',type=int,default=8765);args=p.parse_args()
-    print(f'House A/B review: http://127.0.0.1:{args.port}',flush=True)
-    ThreadingHTTPServer(('127.0.0.1',args.port),Handler).serve_forever()
+    p=argparse.ArgumentParser();p.add_argument('--host',default=os.environ.get('APP_HOST','127.0.0.1'));p.add_argument('--port',type=int,default=int(os.environ.get('APP_PORT','8765')));args=p.parse_args()
+    print(f'House A/B review: http://{args.host}:{args.port}',flush=True)
+    ThreadingHTTPServer((args.host,args.port),Handler).serve_forever()

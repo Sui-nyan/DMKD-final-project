@@ -1,0 +1,9 @@
+{
+  "status": "clarify_question",
+  "conversationId": "44444444-4444-4444-8444-444444444444",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "你想了解它的尺寸、估價、收納、使用方式，還是所在場景？",
+  "citations": []
+}

@@ -224,9 +224,40 @@ npm run build
 | `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
 | `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
 | `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixtures) or `neo4j` (not implemented yet) |
+| `KG_PROVIDER` | `none` | Showroom KG backend: `none` or `service` (private Python KG answer service) |
+| `KG_SERVICE_URL` | — | Required when `KG_PROVIDER=service` in production (`http://kg:8765` in Compose; dev may use `http://localhost:8765`) |
+| `KG_MODE_DEFAULT` | `showroom` | Publication mode sent to Python: `showroom` or `formal` (server-only) |
+| `KG_TIMEOUT_MS` | `60000` | Timeout for one `POST /api/rag/chat` call |
 
 Parsing lives in `lib/env.ts` (zod, server-only). Never import it from a Client
 Component.
+
+## Showroom KG client and deployment
+
+`docker-compose.yml` runs the Next `web` service plus the private Python `kg`
+service. `kg` uses `expose` only (no published port), a read-only filesystem,
+tmpfs `/tmp`, and a `/api/health` healthcheck. Gemini credentials for Python
+(`GEMINI_API_KEY`, `GEMINI_MODEL`, `GEMINI_TIMEOUT_SECONDS`, `RAG_USE_LLM`) are
+passed only to `kg`; the Next Gemini settings stay on `web`. Supply those
+Python values in the Compose environment or the root `.env` file used for
+Compose variable substitution.
+
+Run **exactly one** `web` process and **one** `kg` worker. The Next session store
+(`lib/kg/sessions.ts`) is an in-process map of Python conversation pointers and
+pending candidate turns, and Python keeps its own in-memory sessions. Multiple
+replicas would break clarification and candidate selection until a shared store
+(or SQLite implementation of `KgSessionStore`) is added.
+
+Chat identity and scope travel in the URL (`/chat?chat=…&tour=house-a&scene=A-SC01`);
+visible UI messages persist in tab-scoped `sessionStorage`, so closing the tab
+or opening a fresh link starts a new visible conversation. The app does not
+observe scene changes inside the cross-origin iStaging iframe; `scene` is an
+explicit chat context / tour entry scene only.
+
+```bash
+npm run test:kg                    # unit/contract tests
+KG_CONTRACT=1 npm run test:kg      # opt-in live KG integration (Compose + keys)
+```
 
 ## Project structure
 

@@ -1,0 +1,37 @@
+{
+  "status": "navigation_clarify",
+  "conversationId": "77777777-7777-4777-8777-777777777777",
+  "houseId": "HOUSE-B",
+  "sceneId": "B-SC04",
+  "publicationMode": "showroom",
+  "message": "同一房屋有多個候選物件，請先選擇哪一個；待確認同一性的標記仍分開。",
+  "candidates": [
+    {
+      "id": "B-S01-E02",
+      "canonicalId": "B-S01-E02",
+      "label": "B 廚房烤箱一",
+      "anchor": "廚房入口右側",
+      "houseId": "HOUSE-B",
+      "objectStatus": "confirmed",
+      "destinations": [
+        {
+          "sceneId": "B-SC03",
+          "label": "廚房",
+          "url": "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9?index=3",
+          "houseId": "HOUSE-B",
+          "isCurrentScene": false
+        }
+      ]
+    },
+    {
+      "id": "B-S03-E05",
+      "canonicalId": "B-S03-E05",
+      "label": "B 廚房烤箱二",
+      "anchor": "廚房檯面左側",
+      "houseId": "HOUSE-B",
+      "objectStatus": "confirmed",
+      "destinations": []
+    }
+  ],
+  "routes": []
+}

@@ -1,0 +1,11 @@
+{
+  "status": "scenario_answer",
+  "conversationId": "88888888-8888-4888-8888-888888888888",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC03",
+  "publicationMode": "showroom",
+  "message": "依本展示屋目前設定：\n能源效率：第 1 級。",
+  "knowledge": { "energyGrade": { "value": "1" } },
+  "media": [],
+  "dataPolicy": { "showGenerationLabel": false }
+}

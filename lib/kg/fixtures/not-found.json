@@ -1,0 +1,8 @@
+{
+  "status": "not_found",
+  "conversationId": "dddddddd-dddd-4ddd-8ddd-dddddddddddd",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "目前的解析與位置紀錄還無法可靠定位目標。請確認問題理解是否正確，或補充名稱與場景；這不代表知識圖譜沒有該物件。"
+}

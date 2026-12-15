@@ -2,7 +2,7 @@ import { z } from "zod";
 
 /**
  * Server-side environment. Never import this from a Client Component: the
- * Gemini key must stay on the server.
+ * Gemini key and KG service URL must stay on the server.
  */
 const envSchema = z.object({
   NODE_ENV: z
@@ -12,7 +12,7 @@ const envSchema = z.object({
   DATABASE_PATH: z.string().min(1).default("./data/dmkd.db"),
   /** Required at request time for the chat endpoint. */
   GOOGLE_GENERATIVE_AI_API_KEY: z.string().min(1).optional(),
-  /** Gemini model used by the chat endpoint. */
+  /** Gemini model used by the chat endpoint and server-side translation. */
   AGENT_MODEL: z.string().min(1).default("gemini-flash-lite-latest"),
   /** {id} is replaced with the stored iStaging tour id. */
   ISTAGING_EMBED_URL_TEMPLATE: z
@@ -25,6 +25,14 @@ const envSchema = z.object({
    * disabled entirely when this is `none`.
    */
   HOUSING_PROVIDER: z.enum(["none", "stub", "neo4j"]).default("none"),
+  /** Showroom KG backend. `service` calls the private Python KG sidecar. */
+  KG_PROVIDER: z.enum(["none", "service"]).default("none"),
+  /** Base URL of the Python KG service. Required when KG_PROVIDER=service. */
+  KG_SERVICE_URL: z.string().url().optional(),
+  /** Publication policy sent to Python. Never accepted from browser/model. */
+  KG_MODE_DEFAULT: z.enum(["showroom", "formal"]).default("showroom"),
+  /** Timeout for one call to POST /api/rag/chat. */
+  KG_TIMEOUT_MS: z.coerce.number().int().positive().max(300_000).default(60_000),
 });
 
 const parsed = envSchema.safeParse({
@@ -34,6 +42,10 @@ const parsed = envSchema.safeParse({
   AGENT_MODEL: process.env.AGENT_MODEL,
   ISTAGING_EMBED_URL_TEMPLATE: process.env.ISTAGING_EMBED_URL_TEMPLATE,
   HOUSING_PROVIDER: process.env.HOUSING_PROVIDER,
+  KG_PROVIDER: process.env.KG_PROVIDER,
+  KG_SERVICE_URL: process.env.KG_SERVICE_URL,
+  KG_MODE_DEFAULT: process.env.KG_MODE_DEFAULT,
+  KG_TIMEOUT_MS: process.env.KG_TIMEOUT_MS,
 });
 
 if (!parsed.success) {
@@ -44,3 +56,14 @@ if (!parsed.success) {
 }
 
 export const env = parsed.data;
+
+// Require a valid KG URL whenever the service provider is enabled. Local
+// development may fall back to localhost, but production must configure it.
+if (env.KG_PROVIDER === "service" && !env.KG_SERVICE_URL) {
+  if (env.NODE_ENV === "production") {
+    throw new Error(
+      "Invalid environment variables:\n  - KG_SERVICE_URL: required when KG_PROVIDER=service in production",
+    );
+  }
+  env.KG_SERVICE_URL = "http://localhost:8765";
+}

@@ -8,6 +8,7 @@ from navigation import navigate
 from retrieval import retrieve
 from gemini_client import select,status as model_status
 from query_understanding import understand,ground,explicit_spatial_constraint,constrain_plan
+from request_errors import invalid_request,invalid_scope,conversation_expired,conversation_scope_mismatch,cross_house_reference,invalid_selection
 PIPELINE_VERSION="bounded-react-v6.2-scoped-candidates"
 
 _sessions={};_lock=threading.RLock();TTL=1800
@@ -23,11 +24,11 @@ FIELD_INTENTS += [(['背景','理念','特色','鉸鏈','散熱','噪音','五�
 NAV_WORDS=['看不到','看不見','沒有看到','沒看到','找不到','在哪','哪裡','帶我','怎麼去','其他場景','導向']
 
 def context(house,scene,object_id,data):
-    if house not in HOUSES:raise ValueError('Unknown house')
-    if scene and not any(s['id']==scene and s['houseId']==house for s in data['scenes']):raise ValueError('Scene does not belong to house')
+    if house not in HOUSES:raise invalid_scope('Unknown house')
+    if scene and not any(s['id']==scene and s['houseId']==house for s in data['scenes']):raise invalid_scope('Scene does not belong to house')
     redirects={r['oldId']:r['canonicalId'] for r in data.get('legacyRedirects',[])}
     object_id=redirects.get(object_id,object_id)
-    if object_id and not any(o['id']==object_id and o['houseId']==house for o in data['objects']):raise ValueError('Object does not belong to house')
+    if object_id and not any(o['id']==object_id and o['houseId']==house for o in data['objects']):raise invalid_scope('Object does not belong to house')
     return object_id
 
 def session(conversation_id,house):
@@ -36,9 +37,9 @@ def session(conversation_id,house):
         for key in list(_sessions):
             if stamp-_sessions[key]['updated']>TTL:del _sessions[key]
         if conversation_id:
-            if conversation_id not in _sessions:raise ValueError('Conversation expired or unknown; start a new conversation')
+            if conversation_id not in _sessions:raise conversation_expired()
             state=_sessions[conversation_id]
-            if state['house']!=house:raise ValueError('Conversation belongs to another house; start a new conversation')
+            if state['house']!=house:raise conversation_scope_mismatch()
         else:
             if len(_sessions)>=200:del _sessions[min(_sessions,key=lambda k:_sessions[k]['updated'])]
             conversation_id=str(uuid.uuid4());state={'house':house,'pending':None,'selected':None,'updated':stamp};_sessions[conversation_id]=state
@@ -129,8 +130,8 @@ def statement(row):
 
 def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None,mode='showroom',use_llm=True,transport=None,plan_transport=None,use_react=False,agent_transport=None):
     started=time.monotonic()
-    if not isinstance(question,str) or not question.strip() or len(question)>2000:raise ValueError('Question must contain 1–2000 characters')
-    if mode not in MODES:raise ValueError('Invalid publication mode')
+    if not isinstance(question,str) or not question.strip() or len(question)>2000:raise invalid_request('Question must contain 1–2000 characters')
+    if mode not in MODES:raise invalid_request('Invalid publication mode')
     ensure_snapshot();data=load_all();object_id=context(house,scene,object_id,data)
     conversation_id,state=session(conversation_id,house);question=question.strip();canonical=resolve(data,decisions(None))
     if state.get('scene')!=scene:
@@ -138,7 +139,7 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     state['scene']=scene
     for obj in data['objects']:
         if obj['houseId']!=house and re.search(r'(?<![A-Za-z0-9-])'+re.escape(obj['id'])+r'(?![A-Za-z0-9-])',question):
-            raise ValueError('Question names an object from another house')
+            raise cross_house_reference()
     unprocessed=list(state.get('unprocessedTurns',[]))
     restored_plan=None;restored_fields=None;restored_intent=None
     pending_context=state.get('pending')
@@ -149,7 +150,7 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
             match=re.fullmatch(r'(?:第)?([1-9][0-9]?)(?:個|項)?',question)
             if match and 0<int(match[1])<=len(pending['ids']):chosen=pending['ids'][int(match[1])-1]
         if chosen:
-            if chosen not in pending['ids']:raise ValueError('Choice was not one of the pending candidates')
+            if chosen not in pending['ids']:raise invalid_selection()
             object_id=chosen;question=pending['question'];scene=pending['scene'];restored_plan=pending.get('plan');restored_fields=pending.get('fields');restored_intent=pending.get('intent');state['pending']=None
     explicit_ids=[o['id'] for o in data['objects'] if o['houseId']==house and re.search(r'(?<![A-Za-z0-9-])'+re.escape(o['id'])+r'(?![A-Za-z0-9-])',question)]
     plan=restored_plan;planning_failed=False
@@ -338,7 +339,7 @@ def converse(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=
              mode='showroom',use_llm=True,transport=None,plan_transport=None,use_react=False,agent_transport=None):
     """Resolve the question target independently of the viewer's camera location."""
     if not isinstance(question,str) or not question.strip() or len(question)>2000:
-        raise ValueError('Question must contain 1–2000 characters')
+        raise invalid_request('Question must contain 1–2000 characters')
     data=load_all()
     context(house,scene,object_id,data)
     def clarify_scope(message,target_house=None):

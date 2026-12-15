@@ -10,7 +10,10 @@ import { keyframes } from "@mui/material/styles";
 import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
+import type { KgCandidate } from "@/lib/kg/port";
+import type { TourSlug } from "@/lib/kg/showrooms";
 
+import { messageHasKgResult } from "./kg-result-card";
 import { MessageBubble } from "./message-bubble";
 import { ToolResults } from "./tool-results";
 
@@ -23,7 +26,12 @@ export type MessageListProps = {
   messages: UIMessage[];
   status: ChatStatus;
   locale: AppLocale;
+  chatId: string;
+  tourSlug?: TourSlug;
+  activeSelectionTurnId: string | null;
+  isBusy: boolean;
   onSuggestion: (text: string) => void;
+  onSelectCandidate: (turnId: string, candidate: KgCandidate) => void;
 };
 
 function getMessageText(message: UIMessage) {
@@ -73,7 +81,12 @@ export function MessageList({
   messages,
   status,
   locale,
+  chatId,
+  tourSlug,
+  activeSelectionTurnId,
+  isBusy,
   onSuggestion,
+  onSelectCandidate,
 }: MessageListProps) {
   const t = useTranslations("Chat");
   const scrollRef = useRef<HTMLDivElement>(null);
@@ -179,6 +192,8 @@ export function MessageList({
           {messages.map((message) => {
             const text = getMessageText(message);
             const isUser = message.role === "user";
+            const hasKgResult =
+              !isUser && messageHasKgResult(message);
 
             if (!text && isUser) {
               return null;
@@ -195,12 +210,22 @@ export function MessageList({
                   alignItems: isUser ? "flex-end" : "flex-start",
                 }}
               >
-                {text && (
+                {text && !hasKgResult && (
                   <MessageBubble from={isUser ? "user" : "assistant"}>
                     {text}
                   </MessageBubble>
                 )}
-                {!isUser && <ToolResults message={message} locale={locale} />}
+                {!isUser && (
+                  <ToolResults
+                    message={message}
+                    locale={locale}
+                    chatId={chatId}
+                    tourSlug={tourSlug}
+                    activeSelectionTurnId={activeSelectionTurnId}
+                    isBusy={isBusy}
+                    onSelectCandidate={onSelectCandidate}
+                  />
+                )}
               </Stack>
             );
           })}

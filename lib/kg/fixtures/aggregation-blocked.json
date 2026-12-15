@@ -1,0 +1,8 @@
+{
+  "status": "aggregation_blocked",
+  "conversationId": "aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC03",
+  "publicationMode": "showroom",
+  "message": "尚有未去重標記及整體／部件重疊，且價格、容積含生成示例，不能加總為本屋總價或總容量。"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "insufficient_evidence",
+  "conversationId": "eeeeeeee-eeee-4eee-8eee-eeeeeeeeeeee",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "formal",
+  "message": "目前沒有符合此模式的資料，無法確認這項資訊。",
+  "withheldFields": [
+    { "field": "classification", "reason": "generatedExample", "value": "hidden" }
+  ]
+}
