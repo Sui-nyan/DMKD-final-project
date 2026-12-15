@@ -1,0 +1,35 @@
+1. How many rooms and bedrooms does the property have?
+2. Which rooms are suitable for use as a home office?
+3. Which rooms offer the most peace and quiet?
+4. How childsafe is the property, considering stairs, sharp corners, and blind spots?
+5. Which rooms receive the most natural sunlight?
+6. How cold do the rooms get during winter?
+7. How warm do the rooms get during summer?
+8. How effective is the property's natural ventilation when all windows are open?
+9. Are there any rooms prone to strong or turbulent airflow?
+10. What type of heating system does the property use, and how energyefficient is it?
+11. How well does the property retain heat during winter?
+12. How effectively does the bathroom ventilate humidity and prevent mold growth?
+13. How well does the kitchen ventilate cooking odors and humidity?
+14. How noisy is the surrounding environment during rush hours, at night, and on weekends?
+15. Where are the nearest supermarkets, convenience stores, and hardware stores?
+16. Where are the nearest public transportation options, including bus stops, MRT stations, and bikesharing stations?
+
+(ChatGPT translations)
+
+1. 這間房屋總共有幾間房間及幾間臥室？
+2. 哪些房間適合規劃作為居家辦公室？
+3. 哪些房間的環境最安靜、最不容易受到外界干擾？
+4. 這間房屋的兒童安全性如何？例如樓梯、尖銳邊角，以及是否有容易忽略的視線死角等問題。
+5. 哪些房間的自然採光最好？哪些房間能接收到最多陽光？
+6. 冬天時，各個房間的室內溫度大約會降到多低？
+7. 夏天時，各個房間的室內溫度大約會升到多高？
+8. 當所有窗戶都打開時，整間房屋的自然通風效果如何？
+9. 是否有任何房間容易出現強風、氣流不穩定或風勢過大的情況？
+10. 這間房屋使用哪一種暖氣設備或供暖系統？能源效率及節能表現如何？
+11. 這間房屋在冬天的保溫效果如何？室內是否容易散熱或流失熱能？
+12. 浴室的通風效果如何？能否有效排出濕氣，降低發霉的風險？
+13. 廚房的通風效果如何？能否有效排除烹飪時產生的油煙、異味及濕氣？
+14. 周遭環境的噪音情況如何？尖峰通勤時段、夜間及週末時，噪音程度分別如何？
+15. 附近最近的超市、便利商店及五金行分別在哪裡？
+16. 附近有哪些大眾運輸選擇？包括公車站、捷運站，以及 YouBike 站點，距離各有多遠？

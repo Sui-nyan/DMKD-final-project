@@ -1,0 +1,4 @@
+Questions in this directory are not exhaustive.
+Questions in this directory do not all need to answered. (This would probably explode the scope)
+Questions in this directory ask as a guidelines. If some data or information does not help in answer any of the questions in here, it is probably redundant to include that data/schema/concept.
+While these questions act as a limit of the scope, they may not be thoroughly written, so the scope can be softly widened, when properly argued.
