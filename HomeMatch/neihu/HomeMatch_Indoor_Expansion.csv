@@ -1,0 +1,126 @@
+﻿property_id,space_id,space_name,subject_id,subject_name,record_id,field,value,unit,value_type,observation_conditions,data_origin
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:bed_frame_width_cm,bed_frame_width_cm,158,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:bed_frame_length_cm,bed_frame_length_cm,205,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:bed_left_clearance_cm,bed_left_clearance_cm,61,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:bed_right_clearance_cm,bed_right_clearance_cm,64,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:bed_foot_clearance_cm,bed_foot_clearance_cm,76,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:QUEEN-BED,雙人床與衣櫃,DEMO-01:MAIN-BEDROOM:QUEEN-BED:wardrobe_front_clearance_cm,wardrobe_front_clearance_cm,82,cm,number,模擬配置，床架定位後逐側量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:SOFA-TV,沙發與電視櫃,DEMO-01:LIVING:SOFA-TV:passage_clearance_cm,passage_clearance_cm,88,cm,number,模擬家具擺放完成後量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:SOFA-TV,沙發與電視櫃,DEMO-01:LIVING:SOFA-TV:viewing_distance_cm,viewing_distance_cm,245,cm,number,模擬家具擺放完成後量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:SOFA-TV,沙發與電視櫃,DEMO-01:LIVING:SOFA-TV:target_passage_cm,target_passage_cm,80,cm,number,模擬家具擺放完成後量測,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:entry_clear_width_cm,entry_clear_width_cm,88,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:elevator_door_width_cm,elevator_door_width_cm,90,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:elevator_depth_cm,elevator_depth_cm,145,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:hall_min_width_cm,hall_min_width_cm,100,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:sofa_package_width_cm,sofa_package_width_cm,86,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:MOVE-ROUTE,大型家具搬運路線,DEMO-01:ENTRY:MOVE-ROUTE:sofa_package_length_cm,sofa_package_length_cm,205,cm,number,模擬以搬運時最窄處量測，轉向和斜抬另查,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:VENT-A,主衛浴通風,DEMO-01:BATH-A:VENT-A:has_exterior_window,has_exterior_window,True,,boolean,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:VENT-A,主衛浴通風,DEMO-01:BATH-A:VENT-A:window_opening_type,window_opening_type,上懸式,,text,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:VENT-A,主衛浴通風,DEMO-01:BATH-A:VENT-A:has_exhaust_fan,has_exhaust_fan,True,,boolean,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:VENT-A,主衛浴通風,DEMO-01:BATH-A:VENT-A:exhaust_destination,exhaust_destination,外牆排氣口,,text,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:VENT-B,客用衛浴通風,DEMO-01:BATH-B:VENT-B:has_exterior_window,has_exterior_window,False,,boolean,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:VENT-B,客用衛浴通風,DEMO-01:BATH-B:VENT-B:has_exhaust_fan,has_exhaust_fan,True,,boolean,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:VENT-B,客用衛浴通風,DEMO-01:BATH-B:VENT-B:exhaust_destination,exhaust_destination,共用排風管道,,text,模擬設備與門窗紀錄,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:APPLIANCE-DOORS,家電開門動線,DEMO-01:KITCHEN:APPLIANCE-DOORS:fridge_and_oven_open_clearance_cm,fridge_and_oven_open_clearance_cm,54,cm,number,模擬冰箱與烤箱同時打開，取通道最窄處；通行門檻是案例設定,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:APPLIANCE-DOORS,家電開門動線,DEMO-01:KITCHEN:APPLIANCE-DOORS:single_person_target_cm,single_person_target_cm,65,cm,number,模擬冰箱與烤箱同時打開，取通道最窄處；通行門檻是案例設定,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:BED-OUTLETS,床頭插座,DEMO-01:MAIN-BEDROOM:BED-OUTLETS:outlets_total_count,outlets_total_count,4,個,number,模擬床架定位後盤點,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:BED-OUTLETS,床頭插座,DEMO-01:MAIN-BEDROOM:BED-OUTLETS:outlets_accessible_count,outlets_accessible_count,3,個,number,模擬床架定位後盤點,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:DESK-OUTLETS,書桌插座,DEMO-01:STUDY:DESK-OUTLETS:outlets_total_count,outlets_total_count,3,個,number,模擬布置書桌後盤點,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:DESK-OUTLETS,書桌插座,DEMO-01:STUDY:DESK-OUTLETS:outlets_accessible_count,outlets_accessible_count,2,個,number,模擬布置書桌後盤點,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:LAUNDRY,洗曬配置,DEMO-01:BALCONY:LAUNDRY:has_water_supply,has_water_supply,True,,boolean,模擬洗衣機和乾衣機佈置後的使用空間,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:LAUNDRY,洗曬配置,DEMO-01:BALCONY:LAUNDRY:has_drain,has_drain,True,,boolean,模擬洗衣機和乾衣機佈置後的使用空間,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:LAUNDRY,洗曬配置,DEMO-01:BALCONY:LAUNDRY:laundry_operating_clearance_cm,laundry_operating_clearance_cm,83,cm,number,模擬洗衣機和乾衣機佈置後的使用空間,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:LAUNDRY,洗曬配置,DEMO-01:BALCONY:LAUNDRY:drying_rail_length_cm,drying_rail_length_cm,165,cm,number,模擬洗衣機和乾衣機佈置後的使用空間,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:REPAIR-01,曾發現的漏水與修繕,DEMO-01:BATH-B:REPAIR-01:defect_type,defect_type,洗手盆下方接頭滲水,,text,虛構屋況紀錄，復查結果僅代表該次檢查,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:REPAIR-01,曾發現的漏水與修繕,DEMO-01:BATH-B:REPAIR-01:observed_on,observed_on,2025-04-12,,text,虛構屋況紀錄，復查結果僅代表該次檢查,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:REPAIR-01,曾發現的漏水與修繕,DEMO-01:BATH-B:REPAIR-01:repair_action,repair_action,更換給水接頭,,text,虛構屋況紀錄，復查結果僅代表該次檢查,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:REPAIR-01,曾發現的漏水與修繕,DEMO-01:BATH-B:REPAIR-01:rechecked_on,rechecked_on,2025-04-19,,text,虛構屋況紀錄，復查結果僅代表該次檢查,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:REPAIR-01,曾發現的漏水與修繕,DEMO-01:BATH-B:REPAIR-01:recheck_result,recheck_result,短時通水檢查未見滲水,,text,虛構屋況紀錄，復查結果僅代表該次檢查,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:LAYOUT,主臥配置,DEMO-01:MAIN-BEDROOM:LAYOUT:room_width_cm,room_width_cm,325,cm,number,模擬床架、書桌和衣櫃均已定位,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:LAYOUT,主臥配置,DEMO-01:MAIN-BEDROOM:LAYOUT:room_length_cm,room_length_cm,380,cm,number,模擬床架、書桌和衣櫃均已定位,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:LAYOUT,主臥配置,DEMO-01:MAIN-BEDROOM:LAYOUT:desk_width_cm,desk_width_cm,105,cm,number,模擬床架、書桌和衣櫃均已定位,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:LAYOUT,主臥配置,DEMO-01:MAIN-BEDROOM:LAYOUT:door_swing_clearance_cm,door_swing_clearance_cm,80,cm,number,模擬床架、書桌和衣櫃均已定位,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:LAYOUT,主臥配置,DEMO-01:MAIN-BEDROOM:LAYOUT:wardrobe_door_clearance_cm,wardrobe_door_clearance_cm,82,cm,number,模擬床架、書桌和衣櫃均已定位,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:room_width_cm,room_width_cm,285,cm,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:room_length_cm,room_length_cm,340,cm,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:bed_width_cm,bed_width_cm,105,cm,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:desk_width_cm,desk_width_cm,100,cm,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:wardrobe_depth_cm,wardrobe_depth_cm,58,cm,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:LAYOUT,次臥配置,DEMO-01:SECOND-BEDROOM:LAYOUT:free_activity_area_m2,free_activity_area_m2,4.1,m²,number,模擬作為兒童房，活動面積扣除家具足跡,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:STORAGE,玄關收納,DEMO-01:ENTRY:STORAGE:shoe_cabinet_width_cm,shoe_cabinet_width_cm,92,cm,number,模擬配置，櫃體與掛架均已安裝,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:STORAGE,玄關收納,DEMO-01:ENTRY:STORAGE:shoe_cabinet_depth_cm,shoe_cabinet_depth_cm,36,cm,number,模擬配置，櫃體與掛架均已安裝,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:STORAGE,玄關收納,DEMO-01:ENTRY:STORAGE:coat_hooks_count,coat_hooks_count,4,個,number,模擬配置，櫃體與掛架均已安裝,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:STORAGE,玄關收納,DEMO-01:ENTRY:STORAGE:bag_shelf_count,bag_shelf_count,2,個,number,模擬配置，櫃體與掛架均已安裝,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:STORAGE,玄關收納,DEMO-01:ENTRY:STORAGE:passage_clearance_cm,passage_clearance_cm,96,cm,number,模擬配置，櫃體與掛架均已安裝,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:SIGHTLINE,玄關視線,DEMO-01:ENTRY:SIGHTLINE:bedroom_direct_view,bedroom_direct_view,False,,boolean,模擬從玄關站立、房門關閉的情境,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:SIGHTLINE,玄關視線,DEMO-01:ENTRY:SIGHTLINE:bathroom_direct_view,bathroom_direct_view,False,,boolean,模擬從玄關站立、房門關閉的情境,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:SIGHTLINE,玄關視線,DEMO-01:ENTRY:SIGHTLINE:standing_height_cm,standing_height_cm,160,cm,number,模擬從玄關站立、房門關閉的情境,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:COLUMN,客廳樑柱,DEMO-01:LIVING:COLUMN:column_projection_cm,column_projection_cm,20,cm,number,模擬平面圖及完工高度,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:COLUMN,客廳樑柱,DEMO-01:LIVING:COLUMN:column_width_cm,column_width_cm,36,cm,number,模擬平面圖及完工高度,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:COLUMN,客廳樑柱,DEMO-01:LIVING:COLUMN:beam_clear_height_cm,beam_clear_height_cm,223,cm,number,模擬平面圖及完工高度,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:COLUMN,客廳樑柱,DEMO-01:LIVING:COLUMN:ceiling_clear_height_cm,ceiling_clear_height_cm,253,cm,number,模擬平面圖及完工高度,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:COLUMN,客廳樑柱,DEMO-01:LIVING:COLUMN:sofa_under_beam,sofa_under_beam,False,,boolean,模擬平面圖及完工高度,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:WINDOW,主臥窗,DEMO-01:MAIN-BEDROOM:WINDOW:window_orientation,window_orientation,東南,,text,模擬窗戶開口與家具位置,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:WINDOW,主臥窗,DEMO-01:MAIN-BEDROOM:WINDOW:window_width_cm,window_width_cm,145,cm,number,模擬窗戶開口與家具位置,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:WINDOW,主臥窗,DEMO-01:MAIN-BEDROOM:WINDOW:window_height_cm,window_height_cm,118,cm,number,模擬窗戶開口與家具位置,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:WINDOW,主臥窗,DEMO-01:MAIN-BEDROOM:WINDOW:window_opening_type,window_opening_type,橫拉式,,text,模擬窗戶開口與家具位置,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:WINDOW,主臥窗,DEMO-01:MAIN-BEDROOM:WINDOW:desk_to_window_cm,desk_to_window_cm,62,cm,number,模擬窗戶開口與家具位置,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:CLIMATE,主臥室內環境,DEMO-01:MAIN-BEDROOM:CLIMATE:winter_room_temp_c,winter_room_temp_c,16.8,°C,number,模擬冬夏各一次，關窗且冷暖氣停用；濕度為另一日關窗觀測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:CLIMATE,主臥室內環境,DEMO-01:MAIN-BEDROOM:CLIMATE:winter_outdoor_temp_c,winter_outdoor_temp_c,12.3,°C,number,模擬冬夏各一次，關窗且冷暖氣停用；濕度為另一日關窗觀測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:CLIMATE,主臥室內環境,DEMO-01:MAIN-BEDROOM:CLIMATE:summer_room_temp_c,summer_room_temp_c,30.6,°C,number,模擬冬夏各一次，關窗且冷暖氣停用；濕度為另一日關窗觀測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:CLIMATE,主臥室內環境,DEMO-01:MAIN-BEDROOM:CLIMATE:summer_outdoor_temp_c,summer_outdoor_temp_c,34.8,°C,number,模擬冬夏各一次，關窗且冷暖氣停用；濕度為另一日關窗觀測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:CLIMATE,主臥室內環境,DEMO-01:MAIN-BEDROOM:CLIMATE:relative_humidity_pct,relative_humidity_pct,65,%,number,模擬冬夏各一次，關窗且冷暖氣停用；濕度為另一日關窗觀測,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:CLIMATE,次臥室內環境,DEMO-01:SECOND-BEDROOM:CLIMATE:winter_room_temp_c,winter_room_temp_c,16.1,°C,number,與主臥同日同時段、關窗且冷暖氣停用的合成情境,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:CLIMATE,次臥室內環境,DEMO-01:SECOND-BEDROOM:CLIMATE:summer_room_temp_c,summer_room_temp_c,31.2,°C,number,與主臥同日同時段、關窗且冷暖氣停用的合成情境,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:CLIMATE,次臥室內環境,DEMO-01:SECOND-BEDROOM:CLIMATE:relative_humidity_pct,relative_humidity_pct,69,%,number,與主臥同日同時段、關窗且冷暖氣停用的合成情境,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:AIRFLOW,客廳氣流,DEMO-01:LIVING:AIRFLOW:windows_open_count,windows_open_count,2,個,number,模擬東側窗與陽臺門同時開啟，在沙發旁量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:AIRFLOW,客廳氣流,DEMO-01:LIVING:AIRFLOW:air_speed_m_s,air_speed_m_s,0.48,m/s,number,模擬東側窗與陽臺門同時開啟，在沙發旁量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:AIRFLOW,客廳氣流,DEMO-01:LIVING:AIRFLOW:airflow_direction,airflow_direction,窗側往陽臺,,text,模擬東側窗與陽臺門同時開啟，在沙發旁量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:AIRFLOW,客廳氣流,DEMO-01:LIVING:AIRFLOW:draft_observed,draft_observed,True,,boolean,模擬東側窗與陽臺門同時開啟，在沙發旁量測,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:NOISE,主臥噪音,DEMO-01:MAIN-BEDROOM:NOISE:sound_level_dba,sound_level_dba,34,dBA,number,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:NOISE,主臥噪音,DEMO-01:MAIN-BEDROOM:NOISE:door_closed,door_closed,True,,boolean,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-MAIN-BEDROOM,主臥,DEMO-01:MAIN-BEDROOM:NOISE,主臥噪音,DEMO-01:MAIN-BEDROOM:NOISE:window_closed,window_closed,True,,boolean,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:NOISE,次臥噪音,DEMO-01:SECOND-BEDROOM:NOISE:sound_level_dba,sound_level_dba,39,dBA,number,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:NOISE,次臥噪音,DEMO-01:SECOND-BEDROOM:NOISE:door_closed,door_closed,True,,boolean,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:NOISE,次臥噪音,DEMO-01:SECOND-BEDROOM:NOISE:window_closed,window_closed,True,,boolean,模擬 21:00，聲源為客廳交談，門窗關閉,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:WORKPOINT,客廳工作位置,DEMO-01:LIVING:WORKPOINT:wifi_signal_dbm,wifi_signal_dbm,-57,dBm,number,模擬視訊會議及 Wi-Fi 量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:WORKPOINT,客廳工作位置,DEMO-01:LIVING:WORKPOINT:download_mbps,download_mbps,185,Mbps,number,模擬視訊會議及 Wi-Fi 量測,synthetic
+DEMO-01,DEMO-01-LIVING,客廳,DEMO-01:LIVING:WORKPOINT,客廳工作位置,DEMO-01:LIVING:WORKPOINT:has_wired_ethernet,has_wired_ethernet,False,,boolean,模擬視訊會議及 Wi-Fi 量測,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:NETWORK,書房網路設備,DEMO-01:STUDY:NETWORK:router_location,router_location,書房書桌旁,,text,模擬 20:30 在工作桌量測，使用 5 GHz,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:NETWORK,書房網路設備,DEMO-01:STUDY:NETWORK:wifi_signal_dbm,wifi_signal_dbm,-43,dBm,number,模擬 20:30 在工作桌量測，使用 5 GHz,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:NETWORK,書房網路設備,DEMO-01:STUDY:NETWORK:download_mbps,download_mbps,320,Mbps,number,模擬 20:30 在工作桌量測，使用 5 GHz,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:NETWORK,書房網路設備,DEMO-01:STUDY:NETWORK:has_wired_ethernet,has_wired_ethernet,True,,boolean,模擬 20:30 在工作桌量測，使用 5 GHz,synthetic
+DEMO-01,DEMO-01-STUDY,書房,DEMO-01:STUDY:NETWORK,書房網路設備,DEMO-01:STUDY:NETWORK:door_between_workpoints,door_between_workpoints,True,,boolean,模擬 20:30 在工作桌量測，使用 5 GHz,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:ACCESS,陽臺出入與使用,DEMO-01:BALCONY:ACCESS:access_from,access_from,客廳,,text,模擬圖面與出入口紀錄，門檻由室內地坪起量,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:ACCESS,陽臺出入與使用,DEMO-01:BALCONY:ACCESS:door_clear_width_cm,door_clear_width_cm,78,cm,number,模擬圖面與出入口紀錄，門檻由室內地坪起量,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:ACCESS,陽臺出入與使用,DEMO-01:BALCONY:ACCESS:threshold_height_cm,threshold_height_cm,9,cm,number,模擬圖面與出入口紀錄，門檻由室內地坪起量,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:ACCESS,陽臺出入與使用,DEMO-01:BALCONY:ACCESS:usable_area_m2,usable_area_m2,2.8,m²,number,模擬圖面與出入口紀錄，門檻由室內地坪起量,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:ACCESS,陽臺出入與使用,DEMO-01:BALCONY:ACCESS:use_scope,use_scope,專用陽臺，依示例契約,,text,模擬圖面與出入口紀錄，門檻由室內地坪起量,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:AC-OUTDOOR,冷氣室外機位置,DEMO-01:BALCONY:AC-OUTDOOR:location,location,陽臺靠外牆側,,text,模擬平面配置，檢修淨距取機前量測值,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:AC-OUTDOOR,冷氣室外機位置,DEMO-01:BALCONY:AC-OUTDOOR:service_clearance_cm,service_clearance_cm,65,cm,number,模擬平面配置，檢修淨距取機前量測值,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:AC-OUTDOOR,冷氣室外機位置,DEMO-01:BALCONY:AC-OUTDOOR:pipe_route,pipe_route,沿廚房上方管槽,,text,模擬平面配置，檢修淨距取機前量測值,synthetic
+DEMO-01,DEMO-01-BALCONY,陽臺,DEMO-01:BALCONY:AC-OUTDOOR,冷氣室外機位置,DEMO-01:BALCONY:AC-OUTDOOR:drain_destination,drain_destination,陽臺排水口,,text,模擬平面配置，檢修淨距取機前量測值,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:MOISTURE,衛浴濕氣與地面,DEMO-01:BATH-A:MOISTURE:pre_shower_humidity_pct,pre_shower_humidity_pct,64,%,number,模擬淋浴前後觀察，淋浴後排風扇運轉 20 分鐘,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:MOISTURE,衛浴濕氣與地面,DEMO-01:BATH-A:MOISTURE:post_shower_humidity_pct,post_shower_humidity_pct,91,%,number,模擬淋浴前後觀察，淋浴後排風扇運轉 20 分鐘,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:MOISTURE,衛浴濕氣與地面,DEMO-01:BATH-A:MOISTURE:after_ventilation_humidity_pct,after_ventilation_humidity_pct,73,%,number,模擬淋浴前後觀察，淋浴後排風扇運轉 20 分鐘,synthetic
+DEMO-01,DEMO-01-BATH-A,主衛浴,DEMO-01:BATH-A:MOISTURE,衛浴濕氣與地面,DEMO-01:BATH-A:MOISTURE:non_slip_floor_present,non_slip_floor_present,True,,boolean,模擬淋浴前後觀察，淋浴後排風扇運轉 20 分鐘,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:PARTITION,客廳與廚房隔牆,DEMO-01:KITCHEN:PARTITION:wall_location,wall_location,廚房與客廳交界,,text,僅記模擬圖面辨識結果，未完成拆改會勘,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:PARTITION,客廳與廚房隔牆,DEMO-01:KITCHEN:PARTITION:has_electrical_conduit,has_electrical_conduit,True,,boolean,僅記模擬圖面辨識結果，未完成拆改會勘,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:PARTITION,客廳與廚房隔牆,DEMO-01:KITCHEN:PARTITION:load_bearing_status,load_bearing_status,待確認,,text,僅記模擬圖面辨識結果，未完成拆改會勘,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:PARTITION,客廳與廚房隔牆,DEMO-01:KITCHEN:PARTITION:alteration_status,alteration_status,尚待結構與管線確認,,text,僅記模擬圖面辨識結果，未完成拆改會勘,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:CIRCUITS,廚房迴路,DEMO-01:KITCHEN:CIRCUITS:oven_has_dedicated_circuit,oven_has_dedicated_circuit,True,,boolean,模擬配電圖，欄位表達迴路配置，供問答查詢,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:CIRCUITS,廚房迴路,DEMO-01:KITCHEN:CIRCUITS:counter_outlet_circuit_count,counter_outlet_circuit_count,2,個,number,模擬配電圖，欄位表達迴路配置，供問答查詢,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:CIRCUITS,廚房迴路,DEMO-01:KITCHEN:CIRCUITS:outlets_above_counter_count,outlets_above_counter_count,4,個,number,模擬配電圖，欄位表達迴路配置，供問答查詢,synthetic
+DEMO-01,DEMO-01-KITCHEN,廚房,DEMO-01:KITCHEN:CIRCUITS,廚房迴路,DEMO-01:KITCHEN:CIRCUITS:grounded_outlets_count,grounded_outlets_count,4,個,number,模擬配電圖，欄位表達迴路配置，供問答查詢,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY,次臥窗戶防護,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY:sill_height_cm,sill_height_cm,88,cm,number,模擬室內地坪至窗臺高度與五金盤點,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY,次臥窗戶防護,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY:has_opening_restrictor,has_opening_restrictor,True,,boolean,模擬室內地坪至窗臺高度與五金盤點,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY,次臥窗戶防護,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY:restricted_gap_cm,restricted_gap_cm,9,cm,number,模擬室內地坪至窗臺高度與五金盤點,synthetic
+DEMO-01,DEMO-01-SECOND-BEDROOM,次臥,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY,次臥窗戶防護,DEMO-01:SECOND-BEDROOM:WINDOW-SAFETY:guard_inspected,guard_inspected,False,,boolean,模擬室內地坪至窗臺高度與五金盤點,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:DRAIN-FOLLOWUP,排水複查,DEMO-01:BATH-B:DRAIN-FOLLOWUP:test_water_l,test_water_l,5,L,number,模擬單次複查與尚待處理的清潔項目,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:DRAIN-FOLLOWUP,排水複查,DEMO-01:BATH-B:DRAIN-FOLLOWUP:drain_duration_s,drain_duration_s,29,s,number,模擬單次複查與尚待處理的清潔項目,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:DRAIN-FOLLOWUP,排水複查,DEMO-01:BATH-B:DRAIN-FOLLOWUP:pooling_observed,pooling_observed,False,,boolean,模擬單次複查與尚待處理的清潔項目,synthetic
+DEMO-01,DEMO-01-BATH-B,客用衛浴,DEMO-01:BATH-B:DRAIN-FOLLOWUP,排水複查,DEMO-01:BATH-B:DRAIN-FOLLOWUP:pending_item,pending_item,補做排水口濾網清潔,,text,模擬單次複查與尚待處理的清潔項目,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:PEST-01,玄關蟲害追蹤,DEMO-01:ENTRY:PEST-01:inspection_date,inspection_date,2025-05-03,,text,虛構屋況紀錄；單次觀察結果,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:PEST-01,玄關蟲害追蹤,DEMO-01:ENTRY:PEST-01:pest_sign_observed,pest_sign_observed,False,,boolean,虛構屋況紀錄；單次觀察結果,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:PEST-01,玄關蟲害追蹤,DEMO-01:ENTRY:PEST-01:inspection_scope,inspection_scope,門縫、鞋櫃底部,,text,虛構屋況紀錄；單次觀察結果,synthetic
+DEMO-01,DEMO-01-ENTRY,玄關,DEMO-01:ENTRY:PEST-01,玄關蟲害追蹤,DEMO-01:ENTRY:PEST-01:followup_needed,followup_needed,False,,boolean,虛構屋況紀錄；單次觀察結果,synthetic

@@ -1,0 +1,9 @@
+.env*
+*.log
+*.dump
+*.zip
+*.key
+*.pem
+data/
+logs/
+.vscode/

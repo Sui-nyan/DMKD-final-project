@@ -1,0 +1,201 @@
+﻿space_id,space_name,subject_id,subject_name,record_id,field,value,unit,value_type,conditions
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COUNTER,備料檯面,DY-DEMO-01:KITCHEN:COUNTER:counter_clear_span_cm,counter_clear_span_cm,210,cm,number,小家電集中在一側，210 公分為扣除固定設備後可用長度
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COUNTER,備料檯面,DY-DEMO-01:KITCHEN:COUNTER:appliance_occupied_cm,appliance_occupied_cm,65,cm,number,小家電集中在一側，210 公分為扣除固定設備後可用長度
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COUNTER,備料檯面,DY-DEMO-01:KITCHEN:COUNTER:counter_depth_cm,counter_depth_cm,62,cm,number,小家電集中在一側，210 公分為扣除固定設備後可用長度
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COUNTER,備料檯面,DY-DEMO-01:KITCHEN:COUNTER:prep_target_cm,prep_target_cm,90,cm,number,小家電集中在一側，210 公分為扣除固定設備後可用長度
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:AISLE,廚房通道,DY-DEMO-01:KITCHEN:AISLE:aisle_closed_cm,aisle_closed_cm,120,cm,number,各情境取同一段通道的最窄處；門檻為示範設定
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:AISLE,廚房通道,DY-DEMO-01:KITCHEN:AISLE:fridge_open_clearance_cm,fridge_open_clearance_cm,77,cm,number,各情境取同一段通道的最窄處；門檻為示範設定
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:AISLE,廚房通道,DY-DEMO-01:KITCHEN:AISLE:oven_open_clearance_cm,oven_open_clearance_cm,68,cm,number,各情境取同一段通道的最窄處；門檻為示範設定
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:AISLE,廚房通道,DY-DEMO-01:KITCHEN:AISLE:fridge_and_oven_open_clearance_cm,fridge_and_oven_open_clearance_cm,59,cm,number,各情境取同一段通道的最窄處；門檻為示範設定
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:AISLE,廚房通道,DY-DEMO-01:KITCHEN:AISLE:single_person_target_cm,single_person_target_cm,65,cm,number,各情境取同一段通道的最窄處；門檻為示範設定
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:VENT,爐具上方排風,DY-DEMO-01:KITCHEN:VENT:exhaust_mode,exhaust_mode,外排式,,text,示範單次試煮；九分鐘為模擬觀察
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:VENT,爐具上方排風,DY-DEMO-01:KITCHEN:VENT:exhaust_destination,exhaust_destination,外牆通風口,,text,示範單次試煮；九分鐘為模擬觀察
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:VENT,爐具上方排風,DY-DEMO-01:KITCHEN:VENT:odor_clear_time_min,odor_clear_time_min,9,min,number,示範單次試煮；九分鐘為模擬觀察
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:SINK,廚房水槽,DY-DEMO-01:KITCHEN:SINK:flow_test_volume_l,flow_test_volume_l,5,L,number,示範用水，量測點為廚房水龍頭
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:SINK,廚房水槽,DY-DEMO-01:KITCHEN:SINK:flow_test_duration_s,flow_test_duration_s,36,s,number,示範用水，量測點為廚房水龍頭
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:SINK,廚房水槽,DY-DEMO-01:KITCHEN:SINK:dynamic_pressure_kpa,dynamic_pressure_kpa,215,kPa,number,示範用水，量測點為廚房水龍頭
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:SINK,廚房水槽,DY-DEMO-01:KITCHEN:SINK:drain_observation,drain_observation,短時測試未見積水,,text,示範用水，量測點為廚房水龍頭
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:OUTLET,廚房檯面插座,DY-DEMO-01:KITCHEN:OUTLET:outlets_total_count,outlets_total_count,5,個,number,小家電放置完成後盤點
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:OUTLET,廚房檯面插座,DY-DEMO-01:KITCHEN:OUTLET:outlets_accessible_count,outlets_accessible_count,3,個,number,小家電放置完成後盤點
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:OUTLET,廚房檯面插座,DY-DEMO-01:KITCHEN:OUTLET:counter_outlet_circuit_count,counter_outlet_circuit_count,2,個,number,小家電放置完成後盤點
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:DAYLIGHT,大客廳採光,DY-DEMO-01:LIVING:DAYLIGHT:daylight_lux,daylight_lux,420,lx,number,模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:DAYLIGHT,大客廳採光,DY-DEMO-01:LIVING:DAYLIGHT:window_orientation,window_orientation,東南,,text,模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:DAYLIGHT,大客廳採光,DY-DEMO-01:LIVING:DAYLIGHT:lights_on,lights_on,False,,boolean,模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DAYLIGHT,會客廳採光,DY-DEMO-01:RECEPTION:DAYLIGHT:daylight_lux,daylight_lux,295,lx,number,同一模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DAYLIGHT,會客廳採光,DY-DEMO-01:RECEPTION:DAYLIGHT:window_orientation,window_orientation,東南,,text,同一模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DAYLIGHT,會客廳採光,DY-DEMO-01:RECEPTION:DAYLIGHT:lights_on,lights_on,False,,boolean,同一模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DAYLIGHT,廚房採光,DY-DEMO-01:KITCHEN:DAYLIGHT:daylight_lux,daylight_lux,250,lx,number,同一模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DAYLIGHT,廚房採光,DY-DEMO-01:KITCHEN:DAYLIGHT:lights_on,lights_on,False,,boolean,同一模擬陰天 14:00，在空間中央桌面高度取樣
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:cabinet_inner_width_cm,cabinet_inner_width_cm,72,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:cabinet_inner_depth_cm,cabinet_inner_depth_cm,56,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:cabinet_inner_height_cm,cabinet_inner_height_cm,105,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:suitcase_width_cm,suitcase_width_cm,49,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:suitcase_depth_cm,suitcase_depth_cm,31,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:suitcase_height_cm,suitcase_height_cm,75,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:STORAGE,更衣間收納,DY-DEMO-01:DRESS:STORAGE:access_opening_width_cm,access_opening_width_cm,62,cm,number,單件行李箱直立放入，開口與櫃內尺寸分開記錄
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:LAYOUT,大客廳配置,DY-DEMO-01:LIVING:LAYOUT:passage_clearance_cm,passage_clearance_cm,93,cm,number,示範家具擺放完成後，保留的最窄走道及觀看距離
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:LAYOUT,大客廳配置,DY-DEMO-01:LIVING:LAYOUT:viewing_distance_cm,viewing_distance_cm,260,cm,number,示範家具擺放完成後，保留的最窄走道及觀看距離
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:LAYOUT,大客廳配置,DY-DEMO-01:LIVING:LAYOUT:target_passage_cm,target_passage_cm,80,cm,number,示範家具擺放完成後，保留的最窄走道及觀看距離
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:LAYOUT,大客廳配置,DY-DEMO-01:LIVING:LAYOUT:ceiling_clear_height_cm,ceiling_clear_height_cm,252,cm,number,示範家具擺放完成後，保留的最窄走道及觀看距離
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:SEATING,會客桌椅,DY-DEMO-01:RECEPTION:SEATING:table_width_cm,table_width_cm,85,cm,number,示範桌椅配置，椅後可用距離為模擬值
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:SEATING,會客桌椅,DY-DEMO-01:RECEPTION:SEATING:table_length_cm,table_length_cm,150,cm,number,示範桌椅配置，椅後可用距離為模擬值
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:SEATING,會客桌椅,DY-DEMO-01:RECEPTION:SEATING:seat_count,seat_count,4,個,number,示範桌椅配置，椅後可用距離為模擬值
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:SEATING,會客桌椅,DY-DEMO-01:RECEPTION:SEATING:chair_pullout_clearance_cm,chair_pullout_clearance_cm,80,cm,number,示範桌椅配置，椅後可用距離為模擬值
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:KITCHEN:ENV-C09:ambient_illuminance_lux,ambient_illuminance_lux,180,lx,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:KITCHEN:ENV-C09:ambient_noise_dba,ambient_noise_dba,43,dBA,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:KITCHEN:ENV-C09:room_temp_c,room_temp_c,25,°C,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:KITCHEN:ENV-C09:room_relative_humidity_pct,room_relative_humidity_pct,64,%,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:KITCHEN:ENV-C12:ambient_illuminance_lux,ambient_illuminance_lux,288,lx,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:KITCHEN:ENV-C12:ambient_noise_dba,ambient_noise_dba,46,dBA,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:KITCHEN:ENV-C12:room_temp_c,room_temp_c,27,°C,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:KITCHEN:ENV-C12:room_relative_humidity_pct,room_relative_humidity_pct,61,%,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:KITCHEN:ENV-S14:ambient_illuminance_lux,ambient_illuminance_lux,396,lx,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:KITCHEN:ENV-S14:ambient_noise_dba,ambient_noise_dba,49,dBA,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:KITCHEN:ENV-S14:room_temp_c,room_temp_c,29,°C,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:KITCHEN:ENV-S14:room_relative_humidity_pct,room_relative_humidity_pct,56,%,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:KITCHEN:ENV-S17:ambient_illuminance_lux,ambient_illuminance_lux,117,lx,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:KITCHEN:ENV-S17:ambient_noise_dba,ambient_noise_dba,45,dBA,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:KITCHEN:ENV-S17:room_temp_c,room_temp_c,28,°C,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:KITCHEN:ENV-S17:room_relative_humidity_pct,room_relative_humidity_pct,60,%,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:KITCHEN:ENV-S20:ambient_illuminance_lux,ambient_illuminance_lux,16,lx,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:KITCHEN:ENV-S20:ambient_noise_dba,ambient_noise_dba,41,dBA,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:KITCHEN:ENV-S20:room_temp_c,room_temp_c,26,°C,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:KITCHEN:ENV-S20:room_relative_humidity_pct,room_relative_humidity_pct,65,%,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:LIVING:ENV-C09:ambient_illuminance_lux,ambient_illuminance_lux,295,lx,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:LIVING:ENV-C09:ambient_noise_dba,ambient_noise_dba,36,dBA,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:LIVING:ENV-C09:room_temp_c,room_temp_c,24,°C,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:LIVING:ENV-C09:room_relative_humidity_pct,room_relative_humidity_pct,63,%,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:LIVING:ENV-C12:ambient_illuminance_lux,ambient_illuminance_lux,472,lx,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:LIVING:ENV-C12:ambient_noise_dba,ambient_noise_dba,39,dBA,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:LIVING:ENV-C12:room_temp_c,room_temp_c,26,°C,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:LIVING:ENV-C12:room_relative_humidity_pct,room_relative_humidity_pct,60,%,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:LIVING:ENV-S14:ambient_illuminance_lux,ambient_illuminance_lux,649,lx,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:LIVING:ENV-S14:ambient_noise_dba,ambient_noise_dba,42,dBA,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:LIVING:ENV-S14:room_temp_c,room_temp_c,28,°C,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:LIVING:ENV-S14:room_relative_humidity_pct,room_relative_humidity_pct,55,%,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:LIVING:ENV-S17:ambient_illuminance_lux,ambient_illuminance_lux,192,lx,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:LIVING:ENV-S17:ambient_noise_dba,ambient_noise_dba,38,dBA,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:LIVING:ENV-S17:room_temp_c,room_temp_c,27,°C,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:LIVING:ENV-S17:room_relative_humidity_pct,room_relative_humidity_pct,59,%,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:LIVING:ENV-S20:ambient_illuminance_lux,ambient_illuminance_lux,27,lx,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:LIVING:ENV-S20:ambient_noise_dba,ambient_noise_dba,34,dBA,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:LIVING:ENV-S20:room_temp_c,room_temp_c,25,°C,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:LIVING:ENV-S20:room_relative_humidity_pct,room_relative_humidity_pct,64,%,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:RECEPTION:ENV-C09:ambient_illuminance_lux,ambient_illuminance_lux,210,lx,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:RECEPTION:ENV-C09:ambient_noise_dba,ambient_noise_dba,39,dBA,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:RECEPTION:ENV-C09:room_temp_c,room_temp_c,24,°C,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:RECEPTION:ENV-C09:room_relative_humidity_pct,room_relative_humidity_pct,63,%,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:RECEPTION:ENV-C12:ambient_illuminance_lux,ambient_illuminance_lux,336,lx,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:RECEPTION:ENV-C12:ambient_noise_dba,ambient_noise_dba,42,dBA,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:RECEPTION:ENV-C12:room_temp_c,room_temp_c,26,°C,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:RECEPTION:ENV-C12:room_relative_humidity_pct,room_relative_humidity_pct,60,%,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:RECEPTION:ENV-S14:ambient_illuminance_lux,ambient_illuminance_lux,462,lx,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:RECEPTION:ENV-S14:ambient_noise_dba,ambient_noise_dba,45,dBA,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:RECEPTION:ENV-S14:room_temp_c,room_temp_c,28,°C,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:RECEPTION:ENV-S14:room_relative_humidity_pct,room_relative_humidity_pct,55,%,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:RECEPTION:ENV-S17:ambient_illuminance_lux,ambient_illuminance_lux,136,lx,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:RECEPTION:ENV-S17:ambient_noise_dba,ambient_noise_dba,41,dBA,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:RECEPTION:ENV-S17:room_temp_c,room_temp_c,27,°C,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:RECEPTION:ENV-S17:room_relative_humidity_pct,room_relative_humidity_pct,59,%,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:RECEPTION:ENV-S20:ambient_illuminance_lux,ambient_illuminance_lux,19,lx,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:RECEPTION:ENV-S20:ambient_noise_dba,ambient_noise_dba,37,dBA,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:RECEPTION:ENV-S20:room_temp_c,room_temp_c,25,°C,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:RECEPTION:ENV-S20:room_relative_humidity_pct,room_relative_humidity_pct,64,%,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:DRESS:ENV-C09:ambient_illuminance_lux,ambient_illuminance_lux,72,lx,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:DRESS:ENV-C09:ambient_noise_dba,ambient_noise_dba,32,dBA,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:DRESS:ENV-C09:room_temp_c,room_temp_c,23,°C,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C09,環境觀測｜陰天 09:00,DY-DEMO-01:DRESS:ENV-C09:room_relative_humidity_pct,room_relative_humidity_pct,62,%,number,模擬陰天 09:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:DRESS:ENV-C12:ambient_illuminance_lux,ambient_illuminance_lux,115,lx,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:DRESS:ENV-C12:ambient_noise_dba,ambient_noise_dba,35,dBA,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:DRESS:ENV-C12:room_temp_c,room_temp_c,25,°C,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-C12,環境觀測｜陰天 12:00,DY-DEMO-01:DRESS:ENV-C12:room_relative_humidity_pct,room_relative_humidity_pct,59,%,number,模擬陰天 12:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:DRESS:ENV-S14:ambient_illuminance_lux,ambient_illuminance_lux,158,lx,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:DRESS:ENV-S14:ambient_noise_dba,ambient_noise_dba,38,dBA,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:DRESS:ENV-S14:room_temp_c,room_temp_c,27,°C,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S14,環境觀測｜晴天 14:00,DY-DEMO-01:DRESS:ENV-S14:room_relative_humidity_pct,room_relative_humidity_pct,54,%,number,模擬晴天 14:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:DRESS:ENV-S17:ambient_illuminance_lux,ambient_illuminance_lux,47,lx,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:DRESS:ENV-S17:ambient_noise_dba,ambient_noise_dba,34,dBA,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:DRESS:ENV-S17:room_temp_c,room_temp_c,26,°C,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S17,環境觀測｜晴天 17:00,DY-DEMO-01:DRESS:ENV-S17:room_relative_humidity_pct,room_relative_humidity_pct,58,%,number,模擬晴天 17:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:DRESS:ENV-S20:ambient_illuminance_lux,ambient_illuminance_lux,6,lx,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:DRESS:ENV-S20:ambient_noise_dba,ambient_noise_dba,30,dBA,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:DRESS:ENV-S20:room_temp_c,room_temp_c,24,°C,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:ENV-S20,環境觀測｜晴天 20:00,DY-DEMO-01:DRESS:ENV-S20:room_relative_humidity_pct,room_relative_humidity_pct,63,%,number,模擬晴天 20:00，關窗，室內燈與空調關閉。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DRAWER,抽屜收納,DY-DEMO-01:KITCHEN:DRAWER:inner_width_cm,inner_width_cm,68,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DRAWER,抽屜收納,DY-DEMO-01:KITCHEN:DRAWER:inner_depth_cm,inner_depth_cm,46,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DRAWER,抽屜收納,DY-DEMO-01:KITCHEN:DRAWER:inner_height_cm,inner_height_cm,12,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:DRAWER,抽屜收納,DY-DEMO-01:KITCHEN:DRAWER:divider_count,divider_count,3,個,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COOKTOP,爐具周邊,DY-DEMO-01:KITCHEN:COOKTOP:cooktop_width_cm,cooktop_width_cm,75,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COOKTOP,爐具周邊,DY-DEMO-01:KITCHEN:COOKTOP:left_clearance_cm,left_clearance_cm,45,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COOKTOP,爐具周邊,DY-DEMO-01:KITCHEN:COOKTOP:right_clearance_cm,right_clearance_cm,38,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:COOKTOP,爐具周邊,DY-DEMO-01:KITCHEN:COOKTOP:grease_filter_present,grease_filter_present,True,,boolean,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:MOVE,沙發搬運,DY-DEMO-01:LIVING:MOVE:package_narrow_side_cm,package_narrow_side_cm,82,cm,number,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:MOVE,沙發搬運,DY-DEMO-01:LIVING:MOVE:entry_min_clearance_cm,entry_min_clearance_cm,91,cm,number,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:MOVE,沙發搬運,DY-DEMO-01:LIVING:MOVE:corner_available_width_cm,corner_available_width_cm,125,cm,number,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:MOVE,沙發搬運,DY-DEMO-01:LIVING:MOVE:corner_test_completed,corner_test_completed,False,,boolean,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:TV,電視牆接口,DY-DEMO-01:LIVING:TV:outlets_total_count,outlets_total_count,5,個,number,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:TV,電視牆接口,DY-DEMO-01:LIVING:TV:outlets_accessible_count,outlets_accessible_count,3,個,number,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:TV,電視牆接口,DY-DEMO-01:LIVING:TV:has_ethernet_port,has_ethernet_port,True,,boolean,室內配置示範值。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:TV,電視牆接口,DY-DEMO-01:LIVING:TV:has_cable_pass_through,has_cable_pass_through,True,,boolean,室內配置示範值。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:TABLE,會客桌與動線,DY-DEMO-01:RECEPTION:TABLE:seated_clearance_cm,seated_clearance_cm,89,cm,number,室內配置示範值。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:TABLE,會客桌與動線,DY-DEMO-01:RECEPTION:TABLE:chair_pulled_out_clearance_cm,chair_pulled_out_clearance_cm,68,cm,number,室內配置示範值。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:TABLE,會客桌與動線,DY-DEMO-01:RECEPTION:TABLE:single_person_target_cm,single_person_target_cm,65,cm,number,室內配置示範值。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:TABLE,會客桌與動線,DY-DEMO-01:RECEPTION:TABLE:door_swing_conflict,door_swing_conflict,False,,boolean,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:WARDROBE,衣櫃掛衣區,DY-DEMO-01:DRESS:WARDROBE:rail_length_cm,rail_length_cm,115,cm,number,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:WARDROBE,衣櫃掛衣區,DY-DEMO-01:DRESS:WARDROBE:short_garment_clear_height_cm,short_garment_clear_height_cm,96,cm,number,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:WARDROBE,衣櫃掛衣區,DY-DEMO-01:DRESS:WARDROBE:long_garment_clear_height_cm,long_garment_clear_height_cm,147,cm,number,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:WARDROBE,衣櫃掛衣區,DY-DEMO-01:DRESS:WARDROBE:door_clearance_cm,door_clearance_cm,86,cm,number,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:LIGHT,更衣間補光,DY-DEMO-01:DRESS:LIGHT:task_lighting_present,task_lighting_present,True,,boolean,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:LIGHT,更衣間補光,DY-DEMO-01:DRESS:LIGHT:task_illuminance_lux,task_illuminance_lux,385,lx,number,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:LIGHT,更衣間補光,DY-DEMO-01:DRESS:LIGHT:mirror_present,mirror_present,True,,boolean,室內配置示範值。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:LIGHT,更衣間補光,DY-DEMO-01:DRESS:LIGHT:switch_height_cm,switch_height_cm,110,cm,number,室內配置示範值。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:PREP-SHOULDER,備料區設備位置,DY-DEMO-01:KITCHEN:PREP-SHOULDER:socket_height_cm,socket_height_cm,112,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:PREP-SHOULDER,備料區設備位置,DY-DEMO-01:KITCHEN:PREP-SHOULDER:sink_to_cooktop_cm,sink_to_cooktop_cm,165,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:PREP-SHOULDER,備料區設備位置,DY-DEMO-01:KITCHEN:PREP-SHOULDER:outlet_to_sink_cm,outlet_to_sink_cm,72,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:PREP-SHOULDER,備料區設備位置,DY-DEMO-01:KITCHEN:PREP-SHOULDER:task_light_present,task_light_present,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:PREP-SHOULDER,備料區設備位置,DY-DEMO-01:KITCHEN:PREP-SHOULDER:counter_height_cm,counter_height_cm,88,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:UNDER-SINK,水槽下櫃與維護,DY-DEMO-01:KITCHEN:UNDER-SINK:cabinet_inner_width_cm,cabinet_inner_width_cm,65,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:UNDER-SINK,水槽下櫃與維護,DY-DEMO-01:KITCHEN:UNDER-SINK:cabinet_inner_depth_cm,cabinet_inner_depth_cm,48,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:UNDER-SINK,水槽下櫃與維護,DY-DEMO-01:KITCHEN:UNDER-SINK:shutoff_accessible,shutoff_accessible,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:UNDER-SINK,水槽下櫃與維護,DY-DEMO-01:KITCHEN:UNDER-SINK:drain_trap_accessible,drain_trap_accessible,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:UNDER-SINK,水槽下櫃與維護,DY-DEMO-01:KITCHEN:UNDER-SINK:leak_sensor_present,leak_sensor_present,False,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:WASTE,廚房分類收納,DY-DEMO-01:KITCHEN:WASTE:bin_count,bin_count,3,個,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:WASTE,廚房分類收納,DY-DEMO-01:KITCHEN:WASTE:recycling_bin_capacity_l,recycling_bin_capacity_l,24,L,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:WASTE,廚房分類收納,DY-DEMO-01:KITCHEN:WASTE:general_bin_capacity_l,general_bin_capacity_l,18,L,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:WASTE,廚房分類收納,DY-DEMO-01:KITCHEN:WASTE:pullout_clearance_cm,pullout_clearance_cm,76,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-KITCHEN,廚房,DY-DEMO-01:KITCHEN:WASTE,廚房分類收納,DY-DEMO-01:KITCHEN:WASTE:bin_cabinet_ventilated,bin_cabinet_ventilated,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:WINDOW,大客廳窗與遮陽,DY-DEMO-01:LIVING:WINDOW:window_width_cm,window_width_cm,220,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:WINDOW,大客廳窗與遮陽,DY-DEMO-01:LIVING:WINDOW:window_height_cm,window_height_cm,145,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:WINDOW,大客廳窗與遮陽,DY-DEMO-01:LIVING:WINDOW:sill_height_cm,sill_height_cm,55,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:WINDOW,大客廳窗與遮陽,DY-DEMO-01:LIVING:WINDOW:opens_to_exterior,opens_to_exterior,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:WINDOW,大客廳窗與遮陽,DY-DEMO-01:LIVING:WINDOW:blackout_curtain_present,blackout_curtain_present,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:AC,室內冷氣與檢修,DY-DEMO-01:LIVING:AC:indoor_unit_height_cm,indoor_unit_height_cm,215,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:AC,室內冷氣與檢修,DY-DEMO-01:LIVING:AC:front_service_clearance_cm,front_service_clearance_cm,83,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:AC,室內冷氣與檢修,DY-DEMO-01:LIVING:AC:remote_present,remote_present,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:AC,室內冷氣與檢修,DY-DEMO-01:LIVING:AC:filter_cleaned_on,filter_cleaned_on,2025-07-04,,text,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:AC,室內冷氣與檢修,DY-DEMO-01:LIVING:AC:drain_destination,drain_destination,陽臺排水口,,text,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:PASSAGE-LIGHT,客廳通道照明,DY-DEMO-01:LIVING:PASSAGE-LIGHT:night_lighting_present,night_lighting_present,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:PASSAGE-LIGHT,客廳通道照明,DY-DEMO-01:LIVING:PASSAGE-LIGHT:switch_height_cm,switch_height_cm,110,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:PASSAGE-LIGHT,客廳通道照明,DY-DEMO-01:LIVING:PASSAGE-LIGHT:switch_distance_from_entry_cm,switch_distance_from_entry_cm,62,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:PASSAGE-LIGHT,客廳通道照明,DY-DEMO-01:LIVING:PASSAGE-LIGHT:step_height_cm,step_height_cm,0,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-LIVING,大客廳,DY-DEMO-01:LIVING:PASSAGE-LIGHT,客廳通道照明,DY-DEMO-01:LIVING:PASSAGE-LIGHT:passage_light_level_lux,passage_light_level_lux,110,lx,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:WORK-AREA,會客廳臨時工作點,DY-DEMO-01:RECEPTION:WORK-AREA:table_height_cm,table_height_cm,74,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:WORK-AREA,會客廳臨時工作點,DY-DEMO-01:RECEPTION:WORK-AREA:table_usable_depth_cm,table_usable_depth_cm,60,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:WORK-AREA,會客廳臨時工作點,DY-DEMO-01:RECEPTION:WORK-AREA:outlets_accessible_count,outlets_accessible_count,2,個,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:WORK-AREA,會客廳臨時工作點,DY-DEMO-01:RECEPTION:WORK-AREA:wifi_signal_dbm,wifi_signal_dbm,-61,dBm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:WORK-AREA,會客廳臨時工作點,DY-DEMO-01:RECEPTION:WORK-AREA:daylight_glare_observed,daylight_glare_observed,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DISPLAY-CABINET,會客廳展示櫃,DY-DEMO-01:RECEPTION:DISPLAY-CABINET:cabinet_inner_width_cm,cabinet_inner_width_cm,80,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DISPLAY-CABINET,會客廳展示櫃,DY-DEMO-01:RECEPTION:DISPLAY-CABINET:cabinet_inner_depth_cm,cabinet_inner_depth_cm,39,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DISPLAY-CABINET,會客廳展示櫃,DY-DEMO-01:RECEPTION:DISPLAY-CABINET:cabinet_inner_height_cm,cabinet_inner_height_cm,92,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DISPLAY-CABINET,會客廳展示櫃,DY-DEMO-01:RECEPTION:DISPLAY-CABINET:adjustable_shelf_count,adjustable_shelf_count,3,個,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-RECEPTION,會客廳,DY-DEMO-01:RECEPTION:DISPLAY-CABINET,會客廳展示櫃,DY-DEMO-01:RECEPTION:DISPLAY-CABINET:wall_anchored,wall_anchored,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:DRAWER-CLEARANCE,更衣間抽屜與走道,DY-DEMO-01:DRESS:DRAWER-CLEARANCE:drawer_pullout_depth_cm,drawer_pullout_depth_cm,42,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:DRAWER-CLEARANCE,更衣間抽屜與走道,DY-DEMO-01:DRESS:DRAWER-CLEARANCE:passage_closed_cm,passage_closed_cm,101,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:DRAWER-CLEARANCE,更衣間抽屜與走道,DY-DEMO-01:DRESS:DRAWER-CLEARANCE:passage_drawer_open_cm,passage_drawer_open_cm,59,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:DRAWER-CLEARANCE,更衣間抽屜與走道,DY-DEMO-01:DRESS:DRAWER-CLEARANCE:single_person_target_cm,single_person_target_cm,65,cm,number,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:DRAWER-CLEARANCE,更衣間抽屜與走道,DY-DEMO-01:DRESS:DRAWER-CLEARANCE:drawer_has_soft_close,drawer_has_soft_close,True,,boolean,室內配置、設備盤點或維護的示範紀錄。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:HUMIDITY-CARE,更衣間收納與防潮,DY-DEMO-01:DRESS:HUMIDITY-CARE:before_ventilation_humidity_pct,before_ventilation_humidity_pct,73,%,number,模擬單次通風前後觀測，設備運轉 20 分鐘。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:HUMIDITY-CARE,更衣間收納與防潮,DY-DEMO-01:DRESS:HUMIDITY-CARE:after_ventilation_humidity_pct,after_ventilation_humidity_pct,64,%,number,模擬單次通風前後觀測，設備運轉 20 分鐘。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:HUMIDITY-CARE,更衣間收納與防潮,DY-DEMO-01:DRESS:HUMIDITY-CARE:ventilation_duration_min,ventilation_duration_min,20,min,number,模擬單次通風前後觀測，設備運轉 20 分鐘。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:HUMIDITY-CARE,更衣間收納與防潮,DY-DEMO-01:DRESS:HUMIDITY-CARE:cabinet_has_vent_grille,cabinet_has_vent_grille,True,,boolean,模擬單次通風前後觀測，設備運轉 20 分鐘。
+DY-DEMO-01-DRESS,更衣間,DY-DEMO-01:DRESS:HUMIDITY-CARE,更衣間收納與防潮,DY-DEMO-01:DRESS:HUMIDITY-CARE:desiccant_tray_present,desiccant_tray_present,True,,boolean,模擬單次通風前後觀測，設備運轉 20 分鐘。
