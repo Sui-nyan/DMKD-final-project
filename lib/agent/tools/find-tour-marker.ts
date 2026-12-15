@@ -25,17 +25,17 @@ export function createFindTourMarkerTool(tourScenes: TourSceneProvider) {
     inputSchema: findTourMarkerInput,
     execute: async ({ tourId, query }) => {
       try {
-        const term = query.trim().toLowerCase();
-        const scene = term ? await tourScenes.getScene(tourId) : null;
+        const term = query.toLowerCase();
+        const scene = await tourScenes.getScene(tourId);
         if (!scene) {
           return { matches: [] };
         }
 
         const matches = [];
-        for (const panorama of scene.panoramas) {
+        panoramaLoop: for (const panorama of scene.panoramas) {
           for (const marker of panorama.markers) {
             if (matches.length >= MAX_MATCHES) {
-              break;
+              break panoramaLoop;
             }
 
             const hit =

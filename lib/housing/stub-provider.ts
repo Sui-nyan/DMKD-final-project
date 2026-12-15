@@ -45,7 +45,7 @@ function loadFixture() {
     options: rows.map<HousingOption>((row) => ({
       id: String(row.id),
       title: row.address,
-      price: { amount: row.price, currency: "USD", period: "total" },
+      price: { amount: row.price, currency: "TWD", period: "total" },
       location: `${row.city}, ${row.state} ${row.zip}`,
       tourUrl: embedUrl(row.tour_id),
       attributes: {

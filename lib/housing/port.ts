@@ -70,7 +70,6 @@ export type TourPanorama = {
 export type TourScene = {
   tourId: string;
   panoramas: TourPanorama[];
-  embedUrl?: string;
 };
 
 /**

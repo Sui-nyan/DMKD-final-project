@@ -1,5 +1,3 @@
-import { env } from "@/lib/env";
-
 import type { TourPanorama, TourScene, TourSceneProvider } from "./port";
 
 /**
@@ -168,7 +166,6 @@ export class StubTourSceneProvider implements TourSceneProvider {
     return {
       tourId,
       panoramas,
-      embedUrl: env.ISTAGING_EMBED_URL_TEMPLATE.replace("{id}", tourId),
     };
   }
 }

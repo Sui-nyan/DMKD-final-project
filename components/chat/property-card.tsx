@@ -22,14 +22,16 @@ function formatPrice(
     return null;
   }
 
-  const formatted = new Intl.NumberFormat(
-    locale === "zh-TW" ? "zh-TW" : "en-US",
-    {
-      style: "currency",
-      currency: price.currency || "TWD",
-      maximumFractionDigits: 0,
-    },
-  ).format(price.amount);
+  const currency = price.currency || "TWD";
+  // zh-TW formats TWD as a bare "$", which reads as USD; en-US gives NT$.
+  const formatLocale =
+    locale === "zh-TW" && currency !== "TWD" ? "zh-TW" : "en-US";
+
+  const formatted = new Intl.NumberFormat(formatLocale, {
+    style: "currency",
+    currency,
+    maximumFractionDigits: 0,
+  }).format(price.amount);
 
   return price.period === "month" ? `${formatted} ${perMonthLabel}` : formatted;
 }

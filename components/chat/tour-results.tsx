@@ -22,17 +22,93 @@ import {
 
 import { pickLocalizedText } from "./localized-text";
 
-export const tourToolNames = new Set([
+const tourToolNames = new Set([
   "get_property_tour",
   "list_tour_markers",
   "find_tour_marker",
   "get_tour_marker",
 ]);
 
+/** A validated payload from one tour tool call, ready to render. */
+export type TourBlock =
+  | {
+      kind: "tour";
+      key: string;
+      url: string;
+      panoramas: ToolTourPanoramaSummary[];
+    }
+  | { kind: "markers"; key: string; markers: ToolTourMarker[] }
+  | { kind: "matches"; key: string; matches: ToolTourMarker[] }
+  | { kind: "marker"; key: string; marker: ToolTourMarker };
+
 export type TourResultsProps = {
   message: UIMessage;
   locale: AppLocale;
+  blocks?: TourBlock[];
 };
+
+/**
+ * Validate every tour payload before rendering: a scene backend change must not
+ * be able to crash the chat UI. `tool-results.tsx` reuses the list to decide
+ * whether the message has anything to show at all.
+ */
+export function getTourBlocks(message: UIMessage): TourBlock[] {
+  return message.parts.flatMap((part): TourBlock[] => {
+    if (!isToolUIPart(part) || part.state !== "output-available") {
+      return [];
+    }
+
+    const toolName = getToolName(part);
+    if (!tourToolNames.has(toolName)) {
+      return [];
+    }
+
+    if (toolName === "get_property_tour") {
+      const parsed = getPropertyTourOutputSchema.safeParse(part.output);
+      if (!parsed.success || !parsed.data.tour) {
+        return [];
+      }
+
+      return [
+        {
+          kind: "tour",
+          key: part.toolCallId,
+          url: parsed.data.tour.url,
+          panoramas: parsed.data.panoramas,
+        },
+      ];
+    }
+
+    if (toolName === "list_tour_markers") {
+      const parsed = tourMarkersOutputSchema.safeParse(part.output);
+      if (!parsed.success || parsed.data.markers.length === 0) {
+        return [];
+      }
+
+      return [
+        { kind: "markers", key: part.toolCallId, markers: parsed.data.markers },
+      ];
+    }
+
+    if (toolName === "find_tour_marker") {
+      const parsed = findTourMarkerOutputSchema.safeParse(part.output);
+      if (!parsed.success || parsed.data.matches.length === 0) {
+        return [];
+      }
+
+      return [
+        { kind: "matches", key: part.toolCallId, matches: parsed.data.matches },
+      ];
+    }
+
+    const parsed = getTourMarkerOutputSchema.safeParse(part.output);
+    if (!parsed.success || !parsed.data.marker) {
+      return [];
+    }
+
+    return [{ kind: "marker", key: part.toolCallId, marker: parsed.data.marker }];
+  });
+}
 
 function TourCard({ children }: { children: ReactNode }) {
   return (
@@ -113,6 +189,30 @@ function MarkerCard({
   marker: ToolTourMarker;
   locale: AppLocale;
 }) {
+  const t = useTranslations("Chat.tools");
+
+  /** Category codes are language-neutral; unknown codes stay as they are. */
+  const categoryLabel = (code: string) => {
+    switch (code) {
+      case "Living room":
+        return t("categories.livingRoom");
+      case "Kitchen":
+        return t("categories.kitchen");
+      case "Bedroom":
+        return t("categories.bedroom");
+      case "Bathroom":
+        return t("categories.bathroom");
+      case "Window":
+        return t("categories.window");
+      case "Storage":
+        return t("categories.storage");
+      case "Appliance":
+        return t("categories.appliance");
+      default:
+        return code;
+    }
+  };
+
   return (
     <Box
       sx={{
@@ -158,7 +258,7 @@ function MarkerCard({
             {marker.category.map((category) => (
               <Chip
                 key={category}
-                label={category}
+                label={categoryLabel(category)}
                 size="small"
                 variant="outlined"
               />
@@ -170,98 +270,79 @@ function MarkerCard({
   );
 }
 
-/**
- * Renders tour tool outputs. Every payload is validated at runtime so a scene
- * backend change cannot crash the chat UI.
- */
-export function TourResults({ message, locale }: TourResultsProps) {
+/** Renders the validated tour tool outputs of one assistant message. */
+export function TourResults({
+  message,
+  locale,
+  blocks = getTourBlocks(message),
+}: TourResultsProps) {
   const t = useTranslations("Chat.tools");
-
-  const blocks = message.parts.flatMap((part) => {
-    if (
-      !isToolUIPart(part) ||
-      part.state !== "output-available" ||
-      !tourToolNames.has(getToolName(part))
-    ) {
-      return [];
-    }
-
-    const toolName = getToolName(part);
-
-    if (toolName === "get_property_tour") {
-      const parsed = getPropertyTourOutputSchema.safeParse(part.output);
-      if (!parsed.success || !parsed.data.tour) {
-        return [];
-      }
-
-      return [
-        <Stack key={part.toolCallId} spacing={1}>
-          <Typography variant="caption" color="text.secondary">
-            {t("tourLabel")}
-          </Typography>
-          <TourLinkCard
-            url={parsed.data.tour.url}
-            panoramas={parsed.data.panoramas}
-            locale={locale}
-          />
-        </Stack>,
-      ];
-    }
-
-    if (toolName === "list_tour_markers") {
-      const parsed = tourMarkersOutputSchema.safeParse(part.output);
-      if (!parsed.success || parsed.data.markers.length === 0) {
-        return [];
-      }
-
-      return [
-        <Stack key={part.toolCallId} spacing={1}>
-          <Typography variant="caption" color="text.secondary">
-            {t("markersLabel")}
-          </Typography>
-          {parsed.data.markers.map((marker) => (
-            <MarkerCard key={marker.id} marker={marker} locale={locale} />
-          ))}
-        </Stack>,
-      ];
-    }
-
-    if (toolName === "find_tour_marker") {
-      const parsed = findTourMarkerOutputSchema.safeParse(part.output);
-      if (!parsed.success || parsed.data.matches.length === 0) {
-        return [];
-      }
-
-      return [
-        <Stack key={part.toolCallId} spacing={1}>
-          <Typography variant="caption" color="text.secondary">
-            {t("matchesLabel")}
-          </Typography>
-          {parsed.data.matches.map((marker) => (
-            <MarkerCard key={marker.id} marker={marker} locale={locale} />
-          ))}
-        </Stack>,
-      ];
-    }
-
-    const parsed = getTourMarkerOutputSchema.safeParse(part.output);
-    if (!parsed.success || !parsed.data.marker) {
-      return [];
-    }
-
-    return [
-      <Stack key={part.toolCallId} spacing={1}>
-        <Typography variant="caption" color="text.secondary">
-          {t("markerLabel")}
-        </Typography>
-        <MarkerCard marker={parsed.data.marker} locale={locale} />
-      </Stack>,
-    ];
-  });
 
   if (blocks.length === 0) {
     return null;
   }
 
-  return <>{blocks}</>;
+  return (
+    <>
+      {blocks.map((block) => {
+        if (block.kind === "tour") {
+          return (
+            <Stack key={block.key} spacing={1}>
+              <Typography variant="caption" color="text.secondary">
+                {t("tourLabel")}
+              </Typography>
+              <TourLinkCard
+                url={block.url}
+                panoramas={block.panoramas}
+                locale={locale}
+              />
+            </Stack>
+          );
+        }
+
+        if (block.kind === "markers") {
+          return (
+            <Stack key={block.key} spacing={1}>
+              <Typography variant="caption" color="text.secondary">
+                {t("markersLabel")}
+              </Typography>
+              {block.markers.map((marker) => (
+                <MarkerCard
+                  key={`${marker.panoramaId}:${marker.id}`}
+                  marker={marker}
+                  locale={locale}
+                />
+              ))}
+            </Stack>
+          );
+        }
+
+        if (block.kind === "matches") {
+          return (
+            <Stack key={block.key} spacing={1}>
+              <Typography variant="caption" color="text.secondary">
+                {t("matchesLabel")}
+              </Typography>
+              {block.matches.map((marker) => (
+                <MarkerCard
+                  key={`${marker.panoramaId}:${marker.id}`}
+                  marker={marker}
+                  locale={locale}
+                />
+              ))}
+            </Stack>
+          );
+        }
+
+        return (
+          <Stack key={block.key} spacing={1}>
+            <Typography variant="caption" color="text.secondary">
+              {t("markerLabel")}
+            </Typography>
+            <MarkerCard marker={block.marker} locale={locale} />
+          </Stack>
+        );
+      })}
+    </>
+  );
 }

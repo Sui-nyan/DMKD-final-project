@@ -11,13 +11,18 @@ Implemented. `npx next typegen`, `npm run typecheck`, `npm run lint` and
 
 Remaining before it is visible in the app:
 
-1. `HOUSING_PROVIDER=stub` in `.env` — the default is `none`, which disables
-   every tool.
+1. `HOUSING_PROVIDER=stub` in `.env` — gitignored, so it stays local;
+   `.env.example` and the README already document it. The default `none`
+   disables every tool.
 2. `GOOGLE_GENERATIVE_AI_API_KEY` for `/api/chat`.
-3. A manual chat check: search → tour → marker, in both locales.
+3. A manual chat check: search → tour → marker, in both locales. A follow-up
+   turn such as "what is in the kitchen?" is the only path that needs the full
+   five-step budget.
 
 Not built, on purpose: camera control, the `/[locale]/tour/[slug]` viewer, RAG
-and species photos. See *Scope* and *Shortcuts*.
+and species photos. See *Scope* and *Shortcuts*. The placeholder page at
+`/[locale]/tour/[slug]` still exists, but property cards and tour cards link
+straight to the iStaging embed.
 
 ## Scope
 
@@ -26,7 +31,7 @@ and species photos. See *Scope* and *Shortcuts*.
 | `TourSceneProvider` seam + fixture backend | Camera control (`navigate` / `rotate`) |
 | `get_property_tour` returns panorama ids | `retrieve_rag_knowledge` (Neo4j GraphRAG) |
 | `list_tour_markers`, `find_tour_marker`, `get_tour_marker` | `get_species_photo` (iNaturalist) |
-| Tour rendering in `components/chat/tool-results.tsx` | An iframe viewer on `/[locale]/tour/[slug]` |
+| Tour rendering in `components/chat/tour-results.tsx` | An iframe viewer on `/[locale]/tour/[slug]` |
 | Bilingual tool policy in `lib/agent/prompts/tools.ts` | Persistence / SQLite / Neo4j |
 
 ## Decisions
@@ -49,6 +54,11 @@ and species photos. See *Scope* and *Shortcuts*.
 4. **The model-facing output is narrow.** Tool results expose ids, localized
    names, categories and a short description — never raw scene JSON or
    coordinates.
+5. **The fixture is TWD and Taipei-scoped.** `data/housing.json` holds NT$
+   prices and Taipei-area addresses, because the prompts and the home copy
+   already promise NT$ budgets in the Taipei market. Search filters compare raw
+   amounts in the listing currency, and prices render with the `NT$` symbol in
+   both locales (`zh-TW` would otherwise show a bare `$`).
 
 ## Data
 
@@ -58,14 +68,15 @@ and species photos. See *Scope* and *Shortcuts*.
 | --- | --- |
 | `id` | `id` (stringified) |
 | `address` | `title` |
-| `city` / `state` / `zip` | `location` (`"Anytown, CA 12345"`) |
-| `price` | `price.amount`, `currency: "USD"`, `period: "total"` |
+| `city` / `state` / `zip` | `location` (`"Da'an District, Taipei City 106"`) |
+| `price` | `price.amount`, `currency: "TWD"`, `period: "total"` |
 | `bedrooms` / `bathrooms` / `square_feet` | `attributes` |
 | `tour_id` | `TourRef.tourId` + `HousingOption.tourUrl` via `ISTAGING_EMBED_URL_TEMPLATE` |
 
 Scene fixtures (`lib/housing/stub-tour-scenes.ts`) keyed by `tour_id`, three
 panoramas each (living room, kitchen, bedroom) with 2–3 bilingual markers.
-Marker `category` stays a language-neutral English code.
+Marker `category` stays a language-neutral English code and is translated at
+render time.
 
 ## Contract
 
@@ -78,7 +89,7 @@ export type TourMarker = {
   description?: LocalizedText;
 };
 export type TourPanorama = { id: string; name: LocalizedText; markers: TourMarker[] };
-export type TourScene = { tourId: string; panoramas: TourPanorama[]; embedUrl?: string };
+export type TourScene = { tourId: string; panoramas: TourPanorama[] };
 export interface TourSceneProvider {
   getScene(tourId: string): Promise<TourScene | null>;
 }
@@ -105,12 +116,15 @@ around the provider call, degrade to `[]`/`null` with a `console.error`.
   `property-card.tsx` so tour cards and property cards share it.
 - `components/chat/tour-results.tsx` — renders `output-available` parts of the
   four tour tools: a tour link with panorama chips, marker cards for a room, a
-  match list, and one marker card. Every payload is re-validated with the
-  exported zod output schema, like `search_housing` already is.
+  match list, and one marker card. `getTourBlocks` owns validation (exported zod
+  output schemas, like `search_housing` already uses) and the empty-state
+  decision, so the wrapper in `tool-results.tsx` can never render an empty stack.
 - `components/chat/tool-results.tsx` — renders property groups and tour results
   in one stack; returns `null` only when neither has anything.
 - New `Chat.tools` keys in both message catalogs: `tourLabel`, `scenesLabel`,
-  `markersLabel`.
+  `markersLabel`, `matchesLabel`, `markerLabel`, and a `categories.*` map that
+  translates the language-neutral marker category codes (unknown codes fall back
+  to the raw value).
 
 ## Prompt
 
@@ -124,17 +138,22 @@ around the provider call, degrade to `[]`/`null` with a `console.error`.
 
 ## Step budget
 
-`stepCountIs(4)` is enough: `search_housing` → `get_property_tour` (which now
-already carries panorama ids) → marker tool → answer. No change needed.
+`stepCountIs(5)`. Tool results are not replayed: `app/api/chat/route.ts` forwards
+only text parts, so a follow-up turn cannot reuse a `tourId` or `markerId` from
+the previous one and has to resolve it again. The deepest turn is
+`search_housing` → `get_property_tour` → `list_tour_markers` →
+`get_tour_marker` → answer, which is five model steps; at four the last tool ran
+but the model never wrote a reply, leaving cards without a message.
 
 ## Files touched
 
 - `docs/istaging-tools-plan.md` (this file)
+- `data/housing.json` (*new*)
 - `lib/housing/port.ts`, `index.ts`, `stub-provider.ts`, `stub-tour-scenes.ts` (*new*)
 - `lib/agent/tools/{schemas,mappers,index,get-property-tour}.ts`
 - `lib/agent/tools/{list-tour-markers,find-tour-marker,get-tour-marker}.ts` (*new*)
 - `lib/agent/prompts/tools.ts`
-- `app/api/chat/route.ts`
+- `app/api/chat/route.ts` (step budget)
 - `components/chat/{tool-results,property-card}.tsx`, `components/chat/localized-text.ts` (*new*), `components/chat/tour-results.tsx` (*new*)
 - `messages/en.json`, `messages/zh-TW.json`
 
@@ -145,10 +164,10 @@ already carries panorama ids) → marker tool → answer. No change needed.
 
 ## Shortcuts
 
-- `shortcut: fixture currency is USD straight from data/housing.json and the
-  search filters compare raw amounts, replace both with the real listing feed's
-  currency` — the UI, prompt and schema descriptions still say NT$.
 - `shortcut: scene fixtures are hand-written in lib/housing/stub-tour-scenes.ts,
   replace with an iStaging API or Neo4j scene backend behind TourSceneProvider`.
 - `shortcut: tour ids are only reachable through get_property_tour, add a tourId
   field to the housing fixture if the real provider can list tours directly`.
+- `shortcut: data/housing.json is read with readFileSync from the process cwd,
+  include it via outputFileTracingIncludes (or import it) before a standalone
+  deployment`.

@@ -67,6 +67,7 @@ export const findTourMarkerInput = z.object({
     .describe("Tour id from a previous get_property_tour result."),
   query: z
     .string()
+    .trim()
     .min(1)
     .max(80)
     .describe(

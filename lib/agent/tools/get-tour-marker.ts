@@ -18,7 +18,14 @@ export function createGetTourMarkerTool(tourScenes: TourSceneProvider) {
         }
 
         const panoramas = panoramaId
-          ? scene.panoramas.filter((candidate) => candidate.id === panoramaId)
+          ? [
+              ...scene.panoramas.filter(
+                (candidate) => candidate.id === panoramaId,
+              ),
+              ...scene.panoramas.filter(
+                (candidate) => candidate.id !== panoramaId,
+              ),
+            ]
           : scene.panoramas;
 
         for (const panorama of panoramas) {

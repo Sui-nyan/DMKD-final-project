@@ -9,7 +9,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { searchHousingOutputSchema } from "@/lib/agent/tools/schemas";
 
 import { PropertyCard } from "./property-card";
-import { TourResults, tourToolNames } from "./tour-results";
+import { getTourBlocks, TourResults } from "./tour-results";
 
 export type ToolResultsProps = {
   message: UIMessage;
@@ -41,14 +41,9 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
     return [{ key: part.toolCallId, items: parsed.data.items }];
   });
 
-  const hasTourOutput = message.parts.some(
-    (part) =>
-      isToolUIPart(part) &&
-      part.state === "output-available" &&
-      tourToolNames.has(getToolName(part)),
-  );
+  const tourBlocks = getTourBlocks(message);
 
-  if (groups.length === 0 && !hasTourOutput) {
+  if (groups.length === 0 && tourBlocks.length === 0) {
     return null;
   }
 
@@ -64,7 +59,7 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
           ))}
         </Stack>
       ))}
-      <TourResults message={message} locale={locale} />
+      <TourResults message={message} locale={locale} blocks={tourBlocks} />
     </Stack>
   );
 }

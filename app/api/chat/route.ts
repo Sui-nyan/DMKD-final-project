@@ -104,7 +104,7 @@ export async function POST(request: Request) {
         toolsEnabled: Boolean(tools),
       }),
       messages: modelMessages,
-      ...(tools ? { tools, stopWhen: stepCountIs(4) } : {}),
+      ...(tools ? { tools, stopWhen: stepCountIs(5) } : {}),
       temperature: 0.2,
       maxOutputTokens: 800,
       onStepEnd: (step) => {
