@@ -68,7 +68,12 @@
     "tools": {
       "resultsLabel": "Matching homes",
       "viewTour": "View 360° tour",
-      "perMonth": "per month"
+      "perMonth": "per month",
+      "tourLabel": "360° tour",
+      "scenesLabel": "Rooms in this tour",
+      "markersLabel": "Marked features",
+      "matchesLabel": "Matching features",
+      "markerLabel": "Feature"
     },
     "newConversation": "New conversation",
     "errors": {

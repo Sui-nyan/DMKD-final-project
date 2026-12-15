@@ -1,3 +1,8 @@
+import { readFileSync } from "node:fs";
+import path from "node:path";
+
+import { env } from "@/lib/env";
+
 import type {
   HousingOption,
   HousingProvider,
@@ -6,64 +11,52 @@ import type {
   TourRef,
 } from "./port";
 
-const STUB_OPTIONS: HousingOption[] = [
-  {
-    id: "stub-daan-3br",
-    title: {
-      en: "Sunlit three-bedroom near Daan Park",
-      "zh-TW": "大安森林公園旁採光三房",
-    },
-    price: { amount: 24_800_000, currency: "TWD", period: "total" },
-    location: "Daan, Taipei",
-    summary:
-      "Quiet lane, two minutes to the MRT, with a parking space included.",
-    tourUrl: "https://tour.istaging.com/stub-daan-3br",
-    attributes: {
-      bedrooms: 3,
-      bathrooms: 2,
-      sizePing: 32.5,
-      hasParking: true,
-      hasElevator: true,
-    },
-  },
-  {
-    id: "stub-xinyi-2br",
-    title: {
-      en: "Two-bedroom rental in Xinyi",
-      "zh-TW": "信義區兩房出租",
-    },
-    price: { amount: 38_000, currency: "TWD", period: "month" },
-    location: "Xinyi, Taipei",
-    summary:
-      "Walk-up apartment close to Taipei 101, unfurnished and available now.",
-    tourUrl: "https://tour.istaging.com/stub-xinyi-2br",
-    attributes: {
-      bedrooms: 2,
-      bathrooms: 1,
-      sizePing: 21,
-      hasParking: false,
-      hasElevator: false,
-    },
-  },
-  {
-    id: "stub-zhongshan-1br",
-    title: {
-      en: "One-bedroom near Zhongshan station",
-      "zh-TW": "中山站旁一房",
-    },
-    price: { amount: 26_000, currency: "TWD", period: "month" },
-    location: "Zhongshan, Taipei",
-    summary: "Compact renovated unit with a balcony and an elevator.",
-    tourUrl: "https://tour.istaging.com/stub-zhongshan-1br",
-    attributes: {
-      bedrooms: 1,
-      bathrooms: 1,
-      sizePing: 14,
-      hasBalcony: true,
-      hasElevator: true,
-    },
-  },
-];
+/** Shape of data/housing.json, the fixture stand-in for the listing feed. */
+type HousingFixtureRow = {
+  id: number;
+  address: string;
+  city: string;
+  state: string;
+  zip: string;
+  price: number;
+  bedrooms: number;
+  bathrooms: number;
+  square_feet: number;
+  tour_id: string;
+};
+
+const FIXTURE_PATH = path.join(process.cwd(), "data", "housing.json");
+
+function embedUrl(tourId: string) {
+  return env.ISTAGING_EMBED_URL_TEMPLATE.replace("{id}", tourId);
+}
+
+/**
+ * Read on every call rather than caching: the fixture is a few hundred bytes
+ * and editing it during a session should take effect immediately.
+ */
+function loadFixture() {
+  const parsed = JSON.parse(readFileSync(FIXTURE_PATH, "utf8")) as {
+    housing?: HousingFixtureRow[];
+  };
+  const rows = Array.isArray(parsed.housing) ? parsed.housing : [];
+
+  return {
+    options: rows.map<HousingOption>((row) => ({
+      id: String(row.id),
+      title: row.address,
+      price: { amount: row.price, currency: "USD", period: "total" },
+      location: `${row.city}, ${row.state} ${row.zip}`,
+      tourUrl: embedUrl(row.tour_id),
+      attributes: {
+        bedrooms: row.bedrooms,
+        bathrooms: row.bathrooms,
+        squareFeet: row.square_feet,
+      },
+    })),
+    tourIds: new Map(rows.map((row) => [String(row.id), row.tour_id])),
+  };
+}
 
 function matchesLocation(option: HousingOption, locations: string[]) {
   if (locations.length === 0) {
@@ -84,44 +77,43 @@ export class StubHousingProvider implements HousingProvider {
   async search(query: HousingQuery): Promise<HousingSearchResult> {
     const locations = query.locations ?? [];
 
-    const items = STUB_OPTIONS.filter((option) => {
-      if (!matchesLocation(option, locations)) {
-        return false;
-      }
+    const items = loadFixture()
+      .options.filter((option) => {
+        if (!matchesLocation(option, locations)) {
+          return false;
+        }
 
-      const amount = option.price?.amount;
-      if (amount === undefined) {
+        const amount = option.price?.amount;
+        if (amount === undefined) {
+          return true;
+        }
+
+        if (query.budgetMin !== undefined && amount < query.budgetMin) {
+          return false;
+        }
+
+        if (query.budgetMax !== undefined && amount > query.budgetMax) {
+          return false;
+        }
+
         return true;
-      }
-
-      if (query.budgetMin !== undefined && amount < query.budgetMin) {
-        return false;
-      }
-
-      if (query.budgetMax !== undefined && amount > query.budgetMax) {
-        return false;
-      }
-
-      return true;
-    }).slice(0, query.limit);
+      })
+      .slice(0, query.limit);
 
     return { items, total: items.length };
   }
 
   async getDetails(id: string): Promise<HousingOption | null> {
-    return STUB_OPTIONS.find((option) => option.id === id) ?? null;
+    return loadFixture().options.find((option) => option.id === id) ?? null;
   }
 
   async getTour(id: string): Promise<TourRef | null> {
-    const option = STUB_OPTIONS.find((candidate) => candidate.id === id);
-    if (!option?.tourUrl) {
+    const tourId = loadFixture().tourIds.get(id);
+    if (!tourId) {
       return null;
     }
 
-    return {
-      url: option.tourUrl,
-      embedUrl: option.tourUrl,
-      provider: "istaging",
-    };
+    const url = embedUrl(tourId);
+    return { url, embedUrl: url, provider: "istaging", tourId };
   }
 }

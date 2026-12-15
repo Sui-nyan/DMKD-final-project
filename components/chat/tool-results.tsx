@@ -9,6 +9,7 @@ import type { AppLocale } from "@/i18n/routing";
 import { searchHousingOutputSchema } from "@/lib/agent/tools/schemas";
 
 import { PropertyCard } from "./property-card";
+import { TourResults, tourToolNames } from "./tour-results";
 
 export type ToolResultsProps = {
   message: UIMessage;
@@ -16,8 +17,9 @@ export type ToolResultsProps = {
 };
 
 /**
- * Renders successful search_housing outputs as property cards. Every payload
- * is validated at runtime so a provider change cannot crash the chat UI.
+ * Renders successful search_housing outputs as property cards, then any tour
+ * output from the same message. Every payload is validated at runtime so a
+ * provider change cannot crash the chat UI.
  */
 export function ToolResults({ message, locale }: ToolResultsProps) {
   const t = useTranslations("Chat.tools");
@@ -39,7 +41,14 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
     return [{ key: part.toolCallId, items: parsed.data.items }];
   });
 
-  if (groups.length === 0) {
+  const hasTourOutput = message.parts.some(
+    (part) =>
+      isToolUIPart(part) &&
+      part.state === "output-available" &&
+      tourToolNames.has(getToolName(part)),
+  );
+
+  if (groups.length === 0 && !hasTourOutput) {
     return null;
   }
 
@@ -55,6 +64,7 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
           ))}
         </Stack>
       ))}
+      <TourResults message={message} locale={locale} />
     </Stack>
   );
 }

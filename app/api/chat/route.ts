@@ -14,7 +14,7 @@ import { z } from "zod";
 import { routing } from "@/i18n/routing";
 import { composeSystemPrompt } from "@/lib/agent/prompts";
 import { createChatTools } from "@/lib/agent/tools";
-import { getHousingProvider } from "@/lib/housing";
+import { getHousingProvider, getTourSceneProvider } from "@/lib/housing";
 import { env } from "@/lib/env";
 
 const MAX_MESSAGES = 40;
@@ -89,8 +89,12 @@ export async function POST(request: Request) {
   }
 
   const housingProvider = getHousingProvider();
+  const tourSceneProvider = getTourSceneProvider();
   const tools = housingProvider
-    ? createChatTools({ housing: housingProvider })
+    ? createChatTools({
+        housing: housingProvider,
+        tourScenes: tourSceneProvider ?? undefined,
+      })
     : undefined;
 
   try {

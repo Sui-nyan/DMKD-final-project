@@ -43,6 +43,45 @@ export const propertyIdInput = z.object({
     .describe("Opaque id from a previous search_housing result."),
 });
 
+export const tourSceneInput = z.object({
+  tourId: z
+    .string()
+    .min(1)
+    .max(128)
+    .describe("Tour id from a previous get_property_tour result."),
+  panoramaId: z
+    .string()
+    .min(1)
+    .max(128)
+    .optional()
+    .describe(
+      "Panorama id from the same tour. Defaults to the first panorama.",
+    ),
+});
+
+export const findTourMarkerInput = z.object({
+  tourId: z
+    .string()
+    .min(1)
+    .max(128)
+    .describe("Tour id from a previous get_property_tour result."),
+  query: z
+    .string()
+    .min(1)
+    .max(80)
+    .describe(
+      "Room, feature or category to look for, such as 'kitchen island', 'balcony' or 'storage'.",
+    ),
+});
+
+export const tourMarkerInput = tourSceneInput.extend({
+  markerId: z
+    .string()
+    .min(1)
+    .max(128)
+    .describe("Marker id from a previous list_tour_markers or find_tour_marker result."),
+});
+
 export type SearchHousingInput = z.infer<typeof searchHousingInput>;
 
 /** Output shape shared by the tools and the chat UI. */
@@ -84,8 +123,43 @@ export const tourRefSchema = z.object({
   url: z.string(),
   embedUrl: z.string().optional(),
   provider: z.string().optional(),
+  tourId: z.string().optional(),
 });
+
+/** Panorama-level summary: enough to pick a room, no marker payload. */
+export const tourPanoramaSummarySchema = z.object({
+  id: z.string(),
+  name: localizedTextSchema,
+  markerCount: z.number(),
+});
+
+export const tourMarkerSchema = z.object({
+  id: z.string(),
+  name: localizedTextSchema,
+  panoramaId: z.string(),
+  panoramaName: localizedTextSchema,
+  category: z.array(z.string()).optional(),
+  description: localizedTextSchema.optional(),
+});
+
+export type ToolTourPanoramaSummary = z.infer<
+  typeof tourPanoramaSummarySchema
+>;
+export type ToolTourMarker = z.infer<typeof tourMarkerSchema>;
 
 export const getPropertyTourOutputSchema = z.object({
   tour: tourRefSchema.nullable(),
+  panoramas: z.array(tourPanoramaSummarySchema),
+});
+
+export const tourMarkersOutputSchema = z.object({
+  markers: z.array(tourMarkerSchema),
+});
+
+export const findTourMarkerOutputSchema = z.object({
+  matches: z.array(tourMarkerSchema),
+});
+
+export const getTourMarkerOutputSchema = z.object({
+  marker: tourMarkerSchema.nullable(),
 });

@@ -11,24 +11,7 @@ import { useTranslations } from "next-intl";
 import type { AppLocale } from "@/i18n/routing";
 import type { ToolHousingOption } from "@/lib/agent/tools/schemas";
 
-function pickLocalizedText(
-  value: ToolHousingOption["title"],
-  locale: AppLocale,
-) {
-  if (typeof value === "string") {
-    return value;
-  }
-
-  const order = locale === "zh-TW" ? ["zh-TW", "en"] : ["en", "zh-TW"];
-  for (const key of order) {
-    const text = value[key];
-    if (text) {
-      return text;
-    }
-  }
-
-  return Object.values(value)[0] ?? "";
-}
+import { pickLocalizedText } from "./localized-text";
 
 function formatPrice(
   price: ToolHousingOption["price"],

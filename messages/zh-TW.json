@@ -68,7 +68,12 @@
     "tools": {
       "resultsLabel": "符合條件的房源",
       "viewTour": "觀看 360° 導覽",
-      "perMonth": "每月"
+      "perMonth": "每月",
+      "tourLabel": "360° 導覽",
+      "scenesLabel": "導覽中的空間",
+      "markersLabel": "標記的特色",
+      "matchesLabel": "符合的特色",
+      "markerLabel": "特色"
     },
     "newConversation": "新對話",
     "errors": {
