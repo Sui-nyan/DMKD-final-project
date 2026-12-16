@@ -97,9 +97,12 @@ Smallest complete diff; a one-liner that needs decoding is not small.
 - Never cut input validation, error handling that prevents data loss, or
   accessibility.
 
-## HomeMatch/ (separate subproject)
+## osm/ (separate subproject)
 
-Neo4j knowledge-graph datasets (`neihu/`, `daya/`) with Cypher imports, PowerShell
-Docker bootstrap and a static `preview.html`. Not part of the Next build; docs are
-Chinese in `HomeMatch/README.md`. Don't wire it into the app or run its scripts as
-part of normal dev.
+OpenStreetMap extract pipeline: `osm/scripts/extract_osm.py` (pyosmium) turns
+`osm/data/taiwan-261207.osm.pbf` into four point CSVs under `osm/data/out/`
+(places, coast, lines, areas). Not part of the Next build and not in the Docker
+context; the PBF is gitignored and the CSVs are committed. Nothing loads them
+yet — they are prepared for the RDF/SPARQL store. Run with
+`uv run --with osmium` from `osm/`; details, columns and limits in
+`osm/data/OSM.md`. Don't wire it into the app or run it as part of normal dev.
