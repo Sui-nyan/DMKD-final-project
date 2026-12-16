@@ -1,0 +1,71 @@
+{
+  "version": "2.0",
+  "physicalAssets": [
+    {
+      "id": "ASSET-A-FRIDGE-01",
+      "houseId": "HOUSE-A",
+      "kind": "Refrigerator",
+      "label": "接待區整合式冰箱",
+      "markerIds": [
+        "REC-FR01"
+      ],
+      "sourceIds": [
+        "SRC-A-USER"
+      ],
+      "evidence": "使用者先前已明確辨識檯面左側整合式冰箱，並確認其使用影片。",
+      "registeredAt": "2026-12-13T11:50:06+00:00",
+      "confirmationBasis": "priorExplicitUserIdentification"
+    },
+    {
+      "id": "ASSET-A-TALL-CABINET-01",
+      "houseId": "HOUSE-A",
+      "kind": "CabinetUnit",
+      "label": "烤箱旁收納高櫃",
+      "markerIds": [
+        "REC-C07"
+      ],
+      "sourceIds": [
+        "SRC-A-USER"
+      ],
+      "evidence": "使用者先前明確辨識烤箱旁收納高櫃，並確認其使用影片。",
+      "registeredAt": "2026-12-13T11:50:06+00:00",
+      "confirmationBasis": "priorExplicitUserIdentification"
+    },
+    {
+      "id": "ASSET-A-OVEN-01",
+      "houseId": "HOUSE-A",
+      "kind": "Oven",
+      "label": "接待區嵌入式烤箱",
+      "markerIds": [
+        "REC-E01"
+      ],
+      "sourceIds": [
+        "SRC-A-USER"
+      ],
+      "evidence": "使用者先前確認 REC-C06 與 REC-E01 為同一烤箱指認；沿用已修正 REC-E01。",
+      "registeredAt": "2026-12-13T11:50:06+00:00",
+      "confirmationBasis": "priorExplicitUserIdentification"
+    }
+  ],
+  "physicalSpaces": [],
+  "buildings": [],
+  "places": [
+    {
+      "id": "PLACE-A-SHOWROOM",
+      "houseId": "HOUSE-A",
+      "label": "房屋 A 展示場所",
+      "sourceId": "SRC-A-TOUR",
+      "boundaryStatus": "identifiedPlaceUnmeasured",
+      "buildingId": null
+    },
+    {
+      "id": "PLACE-B-SHOWROOM",
+      "houseId": "HOUSE-B",
+      "label": "房屋 B 展示場所",
+      "sourceId": "SRC-B-TOUR",
+      "boundaryStatus": "identifiedPlaceUnmeasured",
+      "buildingId": null
+    }
+  ],
+  "note": "Only prior explicit user identifications seed actual object bindings. Unresolved markers remain hypotheses. Place identification does not establish a building identity or room boundary."
+}

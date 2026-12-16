@@ -1,0 +1,37 @@
+{
+  "status": "clarify",
+  "conversationId": "33333333-3333-4333-8333-333333333333",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "你說的是哪一個？請選擇物件，或回覆下方編號。",
+  "candidates": [
+    {
+      "id": "REC-C01",
+      "label": "檯面上方靠冰箱上櫃單元",
+      "anchor": "面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列",
+      "houseId": "HOUSE-A",
+      "sceneIds": ["A-SC01"],
+      "identityStatus": "confirmed"
+    },
+    {
+      "id": "REC-C02",
+      "label": "檯面上方中央上櫃單元",
+      "anchor": "面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列",
+      "houseId": "HOUSE-A",
+      "sceneIds": ["A-SC01"],
+      "identityStatus": "confirmed"
+    },
+    {
+      "id": "REC-C03",
+      "label": "檯面上方靠烤箱上櫃單元",
+      "anchor": "面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列",
+      "houseId": "HOUSE-A",
+      "sceneIds": ["A-SC01"],
+      "identityStatus": "confirmed"
+    }
+  ],
+  "originalQuestion": "上櫃的尺寸是多少？",
+  "evidenceTrace": { "nodes": [] },
+  "queryUnderstanding": { "plan": {} }
+}

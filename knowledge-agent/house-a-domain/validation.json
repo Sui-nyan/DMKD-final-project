@@ -1,0 +1,244 @@
+{
+  "passed": true,
+  "markerCount": 170,
+  "sceneCount": 5,
+  "mediaCount": 5,
+  "pendingIdentityCount": 10,
+  "openGapCount": 22,
+  "confirmedIndependentPhysicalCount": null,
+  "checks": {
+    "unique_marker_ids": true,
+    "five_scene_capture_points": true,
+    "one_capture_point_per_area": true,
+    "no_asserted_independent_room_count": true,
+    "every_marker_has_observation": true,
+    "no_media_counted_as_physical": true,
+    "references_house_scope_and_parts_valid": true,
+    "no_invented_specs": true,
+    "pending_identity_not_merged": true,
+    "reception_ids_preserved": true,
+    "legacy_duplicate_oven_absent": true,
+    "qa_scene_scope": true,
+    "approved_same_unifies_canonical": true,
+    "approved_different_keeps_ids": true,
+    "evidence_required": true,
+    "contradictory_decisions_rejected": true,
+    "cross_house_merge_rejected": true,
+    "whole_part_merge_rejected": true,
+    "transitive_identity_conflict_rejected": true,
+    "review_dry_runs_did_not_write": true,
+    "rdf_jsonld_equivalent": true,
+    "no_upper_import_or_mapping": true,
+    "no_sameAs_identity_guess": true,
+    "shacl_conforms": true,
+    "media_as_observed_object_rejected": true,
+    "media_not_in_object_registry": true
+  },
+  "qa": [
+    {
+      "name": "ambiguous_cabinet",
+      "question": "這個置物櫃多少錢？",
+      "scene": "A-SC01",
+      "objectId": null,
+      "expectedStatus": "clarify",
+      "actualStatus": "clarify",
+      "passed": true
+    },
+    {
+      "name": "ambiguous_upper_cabinets",
+      "question": "上櫃怎麼使用？",
+      "scene": "A-SC01",
+      "objectId": null,
+      "expectedStatus": "clarify",
+      "actualStatus": "clarify",
+      "passed": true
+    },
+    {
+      "name": "selected_price_unknown",
+      "question": "多少錢？",
+      "scene": "A-SC01",
+      "objectId": "REC-C01",
+      "expectedStatus": "scenario_answer",
+      "actualStatus": "scenario_answer",
+      "passed": true
+    },
+    {
+      "name": "selected_fridge_video",
+      "question": "怎麼使用？",
+      "scene": "A-SC01",
+      "objectId": "REC-FR01",
+      "expectedStatus": "scenario_answer",
+      "actualStatus": "scenario_answer",
+      "passed": true
+    },
+    {
+      "name": "selected_tall_cabinet_video",
+      "question": "怎麼打開？",
+      "scene": "A-SC01",
+      "objectId": "REC-C07",
+      "expectedStatus": "scenario_answer",
+      "actualStatus": "scenario_answer",
+      "passed": true
+    },
+    {
+      "name": "selected_unknown_manual",
+      "question": "怎麼使用？",
+      "scene": "A-SC02",
+      "objectId": "A-S02-E01",
+      "expectedStatus": "scenario_answer",
+      "actualStatus": "scenario_answer",
+      "passed": true
+    },
+    {
+      "name": "actual_location_not_inferred",
+      "question": "在哪裡？",
+      "scene": "A-SC01",
+      "objectId": "REC-FR01",
+      "expectedStatus": "scene_navigation",
+      "actualStatus": "scene_navigation",
+      "passed": true
+    },
+    {
+      "name": "other_scene_selection_rejected",
+      "question": "多少錢？",
+      "scene": "A-SC02",
+      "objectId": "REC-FR01",
+      "expectedStatus": "object_not_visible",
+      "actualStatus": "object_not_visible",
+      "passed": true
+    },
+    {
+      "name": "invalid_house",
+      "question": "冰箱",
+      "scene": "A-SC01",
+      "objectId": null,
+      "expectedStatus": "invalid_house",
+      "actualStatus": "invalid_house",
+      "passed": true
+    },
+    {
+      "name": "invalid_scene",
+      "question": "冰箱",
+      "scene": "A-SC99",
+      "objectId": null,
+      "expectedStatus": "invalid_scene",
+      "actualStatus": "invalid_scene",
+      "passed": true
+    },
+    {
+      "name": "nonexistent_object",
+      "question": "什麼規格？",
+      "scene": "A-SC01",
+      "objectId": "NOT-AN-ID",
+      "expectedStatus": "invalid_object",
+      "actualStatus": "invalid_object",
+      "passed": true
+    },
+    {
+      "name": "media_not_an_asset",
+      "question": "怎麼使用？",
+      "scene": "A-SC01",
+      "objectId": "REC-V01",
+      "expectedStatus": "invalid_object",
+      "actualStatus": "invalid_object",
+      "passed": true
+    },
+    {
+      "name": "brand_unknown",
+      "question": "品牌型號？",
+      "scene": "A-SC01",
+      "objectId": "REC-FR01",
+      "expectedStatus": "unknown",
+      "actualStatus": "unknown",
+      "passed": true
+    },
+    {
+      "name": "legacy_oven_resolves",
+      "question": "多少錢？",
+      "scene": "A-SC01",
+      "objectId": "REC-C06",
+      "expectedStatus": "unknown",
+      "actualStatus": "unknown",
+      "passed": true
+    },
+    {
+      "name": "child_id_not_parent_prefix_match",
+      "question": "REC-C04-D01",
+      "scene": "A-SC01",
+      "objectId": null,
+      "expectedStatus": "identified",
+      "actualStatus": "identified",
+      "passed": true
+    },
+    {
+      "name": "unknown_not_absence",
+      "question": "游泳池",
+      "scene": "A-SC01",
+      "objectId": null,
+      "expectedStatus": "not_found",
+      "actualStatus": "not_found",
+      "passed": true
+    },
+    {
+      "name": "cabinet_scene_scope",
+      "question": "置物櫃",
+      "scene": "A-SC03",
+      "objectId": null,
+      "expectedStatus": "clarify",
+      "actualStatus": "clarify",
+      "passed": true
+    },
+    {
+      "name": "kitchen_jar_ambiguity",
+      "question": "罐子多少錢？",
+      "scene": "A-SC05",
+      "objectId": null,
+      "expectedStatus": "clarify",
+      "actualStatus": "clarify",
+      "passed": true
+    }
+  ],
+  "sparql": {
+    "01-scenes.rq": {
+      "expected": 5,
+      "actual": 5,
+      "passed": true
+    },
+    "02-scene-markers.rq": {
+      "expected": 38,
+      "actual": 38,
+      "passed": true
+    },
+    "03-pending-identity.rq": {
+      "expected": 10,
+      "actual": 10,
+      "passed": true
+    },
+    "04-videos.rq": {
+      "expected": 2,
+      "actual": 2,
+      "passed": true
+    },
+    "05-confirmed-location.rq": {
+      "expected": 0,
+      "actual": 0,
+      "passed": true
+    },
+    "06-open-gaps.rq": {
+      "expected": 22,
+      "actual": 22,
+      "passed": true
+    },
+    "07-candidates.rq": {
+      "expected": 6,
+      "actual": 6,
+      "passed": true
+    },
+    "08-media-not-physical.rq": {
+      "expected": false,
+      "actual": false,
+      "passed": true
+    }
+  },
+  "limitations": "Structural and rule-based QA only. Not all real-world objects identified. Physical room boundaries, exact cabinet structure, actual locations and cross-scene identity remain subject to human confirmation. No LLM or iStaging write integration."
+}

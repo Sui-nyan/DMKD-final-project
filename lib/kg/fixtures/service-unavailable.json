@@ -1,0 +1,11 @@
+{
+  "status": "service_unavailable",
+  "conversationId": "bbbbbbbb-bbbb-4bbb-8bbb-bbbbbbbbbbbb",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "問題解析服務連線失敗，已保留原問題與補充內容；本輪尚未查詢KG。請稍後重試，不需要重新描述。",
+  "retryable": true,
+  "failureStage": "understanding_service",
+  "generation": { "used": false, "provider": "gemini", "reason": "query_understanding_service_error" }
+}

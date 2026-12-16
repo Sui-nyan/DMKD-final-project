@@ -1,0 +1,51 @@
+[
+  {
+    "leftId": "A-S02-L01",
+    "rightId": "REC-B08",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S03-T01",
+    "rightId": "A-S04-T02",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S03-D01",
+    "rightId": "A-S04-D01",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S03-E09",
+    "rightId": "A-S04-P02",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S04-T02",
+    "rightId": "A-S03-T01",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S04-D01",
+    "rightId": "A-S03-D01",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  },
+  {
+    "leftId": "A-S04-P02",
+    "rightId": "A-S03-E09",
+    "relationship": "identityOrSameGroupCandidate",
+    "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+    "identityMergeAuthorized": false
+  }
+]

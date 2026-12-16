@@ -1,0 +1,58 @@
+{
+  "pipelineVersion": "bounded-react-v6",
+  "status": "answered",
+  "objectId": "B-S04-O01",
+  "message": "依本次查得的可發布證據：\n尺寸（保留量測基準）：38×28×18 cm（手工編織天然海草／藤編籃）。 [1]",
+  "generation": {
+    "used": true,
+    "provider": "gemini",
+    "role": "react_controller",
+    "model": "gemini-3.5-flash-lite",
+    "strategy": "bounded ReAct tool selection"
+  },
+  "citations": [
+    {
+      "id": "KP-B-S04-O01-dimensions",
+      "houseId": "HOUSE-B",
+      "objectId": "B-S04-O01",
+      "kind": "claim",
+      "field": "dimensions",
+      "text": "尺寸（保留量測基準）：38×28×18 cm（手工編織天然海草／藤編籃）。",
+      "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+      "status": "confirmed",
+      "category": "verified"
+    }
+  ],
+  "observations": [
+    {
+      "tool": "get_object_facts",
+      "arguments": {
+        "objectId": "B-S04-O01",
+        "fields": [
+          "dimensions"
+        ]
+      },
+      "result": {
+        "objectId": "B-S04-O01",
+        "evidence": [
+          {
+            "id": "KP-B-S04-O01-dimensions",
+            "houseId": "HOUSE-B",
+            "objectId": "B-S04-O01",
+            "kind": "claim",
+            "field": "dimensions",
+            "text": "尺寸（保留量測基準）：38×28×18 cm（手工編織天然海草／藤編籃）。",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "status": "confirmed",
+            "category": "verified"
+          }
+        ],
+        "withheldFields": []
+      }
+    }
+  ],
+  "mocked": false,
+  "testedWithFreshHttpServer": true,
+  "port8765RequiresRestart": true,
+  "testScope": "Object supplied to isolate new-data read and Gemini ReAct tool execution; not a free-language grounding benchmark."
+}

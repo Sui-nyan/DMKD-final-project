@@ -1,0 +1,42 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+taya:03-terminology a owl:Ontology ;
+    dcterms:title "術語模組：詞與概念分開"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+taya:TERM-CABINET a taya:TerminologyConcept ;
+    skos:altLabel "置物櫃"@zh-Hant ;
+    skos:definition "收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"@zh-Hant ;
+    skos:prefLabel "收納櫃"@zh-Hant ;
+    taya:denotesClass taya:CabinetUnit .
+
+taya:TERM-OVEN a taya:TerminologyConcept ;
+    skos:altLabel "嵌入式烤箱"@zh-Hant ;
+    skos:definition "此專案以烤箱指設備本體，不包含整組周圍櫃體。"@zh-Hant ;
+    skos:prefLabel "烤箱"@zh-Hant ;
+    taya:denotesClass taya:Oven .
+
+taya:TERM-REFRIGERATOR a taya:TerminologyConcept ;
+    skos:altLabel "冷藏設備"@zh-Hant ;
+    skos:definition "冰箱類別的術語；類別不等於本場景特定的一台。"@zh-Hant ;
+    skos:prefLabel "冰箱"@zh-Hant ;
+    taya:denotesClass taya:Refrigerator .
+
+taya:denotesClass a owl:AnnotationProperty ;
+    rdfs:label "術語對應類別"@zh-Hant .
+
+taya:usesConcept a owl:ObjectProperty ;
+    rdfs:label "使用術語概念"@zh-Hant ;
+    rdfs:domain taya:Entity ;
+    rdfs:range taya:TerminologyConcept .
+
+taya:TerminologyConcept a owl:Class ;
+    rdfs:label "術語概念"@zh-Hant ;
+    rdfs:subClassOf skos:Concept,
+        taya:InformationContent ;
+    skos:definition "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"@zh-Hant .
+

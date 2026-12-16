@@ -1,86 +1,66 @@
-import ArrowBackRoundedIcon from "@mui/icons-material/ArrowBackRounded";
-import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
-import Box from "@mui/material/Box";
-import Chip from "@mui/material/Chip";
-import Container from "@mui/material/Container";
-import Paper from "@mui/material/Paper";
-import Typography from "@mui/material/Typography";
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 
-import { LinkButton } from "@/components/link-button";
-import { SiteHeader } from "@/components/site-header";
+import { TourExperience } from "@/components/tour/tour-experience";
 import { resolveLocale } from "@/i18n/routing";
+import { chatIdSchema } from "@/lib/kg/schemas";
+import {
+  getShowroomScene,
+  getShowroomTour,
+  isTourSlug,
+} from "@/lib/kg/showrooms";
+
+function firstParam(value: string | string[] | undefined): string | undefined {
+  return Array.isArray(value) ? value[0] : value;
+}
+
+export async function generateMetadata({
+  params,
+}: PageProps<"/[locale]/tour/[slug]">): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const activeLocale = resolveLocale(locale);
+  const tour = isTourSlug(slug) ? getShowroomTour(slug) : undefined;
+  const t = await getTranslations({
+    locale: activeLocale,
+    namespace: "Tour.metadata",
+  });
+
+  return {
+    title: tour ? t("title", { house: tour.label }) : t("fallbackTitle"),
+    description: t("description"),
+  };
+}
 
 export default async function TourPage({
   params,
+  searchParams,
 }: PageProps<"/[locale]/tour/[slug]">) {
   const { locale, slug } = await params;
   setRequestLocale(resolveLocale(locale));
 
-  const t = await getTranslations("Tour");
-  const common = await getTranslations("Common");
+  if (!isTourSlug(slug)) {
+    notFound();
+  }
+  const tour = getShowroomTour(slug);
+  if (!tour) {
+    notFound();
+  }
+
+  const query = await searchParams;
+  const rawChat = firstParam(query.chat);
+  const chatId =
+    rawChat && chatIdSchema.safeParse(rawChat).success ? rawChat : undefined;
+  const validScene = getShowroomScene(slug, firstParam(query.scene));
+  const initialSceneId = validScene?.sceneId ?? tour.scenes[0]?.sceneId;
 
   return (
-    <>
-      <SiteHeader />
-
-      <Box component="main" sx={{ flexGrow: 1 }}>
-        <Container maxWidth="md" sx={{ maxWidth: 768, py: { xs: 7, lg: 10 } }}>
-          <LinkButton
-            href="/chat"
-            color="inherit"
-            size="small"
-            startIcon={<ArrowBackRoundedIcon />}
-            sx={{ px: 0, color: "text.secondary", "&:hover": { bgcolor: "transparent", color: "text.primary" } }}
-          >
-            {t("backToChat")}
-          </LinkButton>
-
-          <Paper
-            variant="outlined"
-            sx={{ mt: 3, p: { xs: 3, sm: 4 }, borderRadius: 4, boxShadow: 1 }}
-          >
-            <Chip
-              icon={<LocationOnOutlinedIcon />}
-              label={`${t("slugLabel")}: ${slug}`}
-              size="small"
-              sx={{ bgcolor: "action.hover", fontWeight: 500 }}
-            />
-
-            <Typography
-              variant="h4"
-              component="h1"
-              sx={{ mt: 2, fontWeight: 600, letterSpacing: "-0.01em" }}
-            >
-              {t("title")}
-            </Typography>
-            <Typography
-              variant="body2"
-              color="text.secondary"
-              sx={{ mt: 1, maxWidth: 480, lineHeight: 1.75 }}
-            >
-              {t("subtitle")}
-            </Typography>
-
-            <Box
-              sx={{
-                display: "grid",
-                placeItems: "center",
-                aspectRatio: "16 / 9",
-                mt: 3,
-                border: 1,
-                borderStyle: "dashed",
-                borderColor: "divider",
-                borderRadius: 3,
-                bgcolor: "action.hover",
-                color: "text.secondary",
-              }}
-            >
-              <Typography variant="body2">{common("comingSoon")}</Typography>
-            </Box>
-          </Paper>
-        </Container>
-      </Box>
-    </>
+    <TourExperience
+      locale={resolveLocale(locale)}
+      tour={tour}
+      initialChatId={chatId}
+      initialSceneId={initialSceneId}
+      initialChatOpen={firstParam(query.chatOpen) === "1"}
+    />
   );
 }

@@ -1,0 +1,179 @@
+@prefix dom: <https://example.org/taya/domain/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dom:CurrentClaimHeadShape a sh:NodeShape ;
+    sh:sparql [ sh:message "Every logical claim requires a current version" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:hasAssertion ?a . ?a dom:fieldName ?f . FILTER NOT EXISTS {$this dom:hasCurrentAssertion ?c . ?c dom:fieldName ?f}}""" ],
+        [ sh:message "At most one current version per field" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:hasCurrentAssertion ?a, ?b . ?a dom:fieldName ?f . ?b dom:fieldName ?f . FILTER(?a != ?b)}""" ] ;
+    sh:targetClass dom:KnowledgeProfile .
+
+dom:EventDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:InformationRecord ],
+        [ sh:class dom:SpatialRegion ] ;
+    sh:targetClass dom:Event .
+
+dom:InformationRecordDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:Event ],
+        [ sh:class dom:SpatialRegion ] ;
+    sh:targetClass dom:InformationRecord .
+
+dom:InstructionStepShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:instructionText ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 1 ;
+            sh:path dom:stepOrder ] ;
+    sh:targetClass dom:InstructionStep .
+
+dom:MarkerSemanticShape a sh:NodeShape ;
+    sh:not [ sh:class dom:PhysicalObject ] ;
+    sh:sparql [ sh:message "Physical binding cannot cross tours" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:denotesPhysicalObject ?p;dom:inHouse ?h . ?p dom:inHouse ?other . FILTER(?h != ?other)}""" ] ;
+    sh:targetClass dom:ObjectMarker ;
+    sh:xone ( [ sh:property [ sh:maxCount 0 ;
+                        sh:path dom:proposesObject ],
+                    [ sh:class dom:PhysicalObject ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path dom:denotesPhysicalObject ] ] [ sh:property [ sh:class dom:PhysicalObjectHypothesis ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path dom:proposesObject ],
+                    [ sh:maxCount 0 ;
+                        sh:path dom:denotesPhysicalObject ] ] ) .
+
+dom:PhysicalObjectDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class dom:SpatialRegion ],
+        [ sh:class dom:Event ],
+        [ sh:class dom:InformationRecord ] ;
+    sh:targetClass dom:PhysicalObject .
+
+dom:PhysicalScopeShape a sh:NodeShape ;
+    sh:property [ sh:class dom:TourCollection ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:inHouse ] ;
+    sh:targetClass dom:PhysicalObject .
+
+dom:QuantityValueShape a sh:NodeShape ;
+    sh:property [ sh:in ( dom:Centimetre dom:Litre dom:NewTaiwanDollar ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:unit ],
+        [ sh:datatype xsd:decimal ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minExclusive 0.0 ;
+            sh:path dom:numericValue ] ;
+    sh:targetClass dom:QuantityValue .
+
+dom:SpaceRecordSemanticShape a sh:NodeShape ;
+    sh:not [ sh:class dom:SpatialRegion ] ;
+    sh:targetClass dom:SpaceRecord ;
+    sh:xone ( [ sh:property [ sh:maxCount 0 ;
+                        sh:path dom:proposesRegion ],
+                    [ sh:class dom:PhysicalSpace ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path dom:describesPhysicalSpace ] ] [ sh:property [ sh:maxCount 0 ;
+                        sh:path dom:describesPhysicalSpace ],
+                    [ sh:class dom:SpatialRegionHypothesis ;
+                        sh:maxCount 1 ;
+                        sh:minCount 1 ;
+                        sh:path dom:proposesRegion ] ] ) .
+
+dom:SpatialRegionDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:Event ],
+        [ sh:class dom:InformationRecord ] ;
+    sh:targetClass dom:SpatialRegion .
+
+dom:TourCollectionSemanticShape a sh:NodeShape ;
+    sh:property [ sh:class dom:ShowroomPlace ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:depictsPlace ] ;
+    sh:targetClass dom:TourCollection .
+
+dom:UpperEventDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+        [ sh:class <https://example.org/taya/ontology/InformationContent> ],
+        [ sh:class <https://example.org/taya/ontology/SpatialRegion> ] ;
+    sh:targetClass <https://example.org/taya/ontology/Event> .
+
+dom:UpperInformationContentDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+        [ sh:class <https://example.org/taya/ontology/Event> ],
+        [ sh:class <https://example.org/taya/ontology/SpatialRegion> ] ;
+    sh:targetClass <https://example.org/taya/ontology/InformationContent> .
+
+dom:UpperPhysicalObjectDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class <https://example.org/taya/ontology/InformationContent> ],
+        [ sh:class <https://example.org/taya/ontology/SpatialRegion> ],
+        [ sh:class <https://example.org/taya/ontology/Event> ] ;
+    sh:targetClass <https://example.org/taya/ontology/PhysicalObject> .
+
+dom:UpperSpatialRegionDisjointShape a sh:NodeShape ;
+    sh:not [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+        [ sh:class <https://example.org/taya/ontology/Event> ],
+        [ sh:class <https://example.org/taya/ontology/InformationContent> ] ;
+    sh:targetClass <https://example.org/taya/ontology/SpatialRegion> .
+
+dom:UsageInstructionShape a sh:NodeShape ;
+    sh:property [ sh:class dom:InstructionStep ;
+            sh:minCount 1 ;
+            sh:path dom:hasStep ],
+        [ sh:class dom:KnowledgeAssertion ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:derivedFromAssertion ] ;
+    sh:sparql [ sh:message "Step order must be unique within an instruction" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:hasStep ?a, ?b . ?a dom:stepOrder ?n . ?b dom:stepOrder ?n . FILTER(?a != ?b)}""" ] ;
+    sh:targetClass dom:UsageInstruction .
+
+dom:VersionedAssertionShape a sh:NodeShape ;
+    sh:property [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:recordedAt ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 1 ;
+            sh:path dom:revision ],
+        [ sh:in ( "unknown" "generatedExample" "inferredRole" "projectPolicy" "confirmed" "pending" "withdrawn" "refuted" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:knowledgeStatus ],
+        [ sh:in ( "active" "superseded" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:lifecycleState ],
+        [ sh:class dom:ObjectMarker ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:claimAboutMarker ] ;
+    sh:sparql [ sh:message "Revision cannot change subject or field" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:supersedes ?old;dom:claimAboutMarker ?m;dom:fieldName ?f . ?old dom:claimAboutMarker ?oldm;dom:fieldName ?oldf . FILTER(?m != ?oldm || ?f != ?oldf)}""" ],
+        [ sh:message "Generated/inferred source cannot confirm a fact" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:knowledgeStatus "confirmed";dom:assertionSource ?source . FILTER(CONTAINS(STR(?source),"GENERATED") || CONTAINS(STR(?source),"CLASSIFICATION"))}""" ],
+        [ sh:message "Revision cycle" ;
+            sh:select """PREFIX dom: <https://example.org/taya/domain/>
+SELECT $this WHERE {$this dom:supersedes+ $this}""" ] ;
+    sh:targetClass dom:KnowledgeAssertion .
+

@@ -1,0 +1,4 @@
+PREFIX dom: <https://example.org/taya/domain/>
+PREFIX a: <https://example.org/taya/house-a/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?scene ?label WHERE { ?scene a dom:Scene ; rdfs:label ?label . } ORDER BY ?scene

@@ -7,19 +7,40 @@ import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
 import { searchHousingOutputSchema } from "@/lib/agent/tools/schemas";
+import type { KgCandidate } from "@/lib/kg/port";
+import type { TourSlug } from "@/lib/kg/showrooms";
 
+import {
+  KgResultCard,
+  extractKgPresentations,
+} from "./kg-result-card";
 import { PropertyCard } from "./property-card";
+import { getTourBlocks, TourResults } from "./tour-results";
 
 export type ToolResultsProps = {
   message: UIMessage;
   locale: AppLocale;
+  chatId: string;
+  tourSlug?: TourSlug;
+  activeSelectionTurnId: string | null;
+  isBusy: boolean;
+  onSelectCandidate?: (turnId: string, candidate: KgCandidate) => void;
 };
 
 /**
- * Renders successful search_housing outputs as property cards. Every payload
- * is validated at runtime so a provider change cannot crash the chat UI.
+ * Renders successful search_housing outputs as property cards, tour tool
+ * outputs and KG presentations as authoritative KG cards. Every payload is
+ * validated at runtime so a provider change cannot crash the chat UI.
  */
-export function ToolResults({ message, locale }: ToolResultsProps) {
+export function ToolResults({
+  message,
+  locale,
+  chatId,
+  tourSlug,
+  activeSelectionTurnId,
+  isBusy,
+  onSelectCandidate,
+}: ToolResultsProps) {
   const t = useTranslations("Chat.tools");
 
   const groups = message.parts.flatMap((part) => {
@@ -39,7 +60,10 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
     return [{ key: part.toolCallId, items: parsed.data.items }];
   });
 
-  if (groups.length === 0) {
+  const tourBlocks = getTourBlocks(message);
+  const kgResults = extractKgPresentations(message);
+
+  if (groups.length === 0 && tourBlocks.length === 0 && kgResults.length === 0) {
     return null;
   }
 
@@ -54,6 +78,24 @@ export function ToolResults({ message, locale }: ToolResultsProps) {
             <PropertyCard key={item.id} item={item} locale={locale} />
           ))}
         </Stack>
+      ))}
+
+      <TourResults message={message} locale={locale} blocks={tourBlocks} />
+
+      {kgResults.map((result) => (
+        <KgResultCard
+          key={result.key}
+          presentation={result.presentation}
+          locale={locale}
+          chatId={chatId}
+          tourSlug={tourSlug}
+          isSelectionActive={
+            Boolean(result.presentation.selectionTurnId) &&
+            result.presentation.selectionTurnId === activeSelectionTurnId
+          }
+          isBusy={isBusy}
+          onSelectCandidate={onSelectCandidate}
+        />
       ))}
     </Stack>
   );

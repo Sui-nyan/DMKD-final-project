@@ -41,7 +41,18 @@
         "body": "用 iStaging 360° 導覽打開配對到的房子，邊看邊問問題。"
       }
     },
-    "disclaimer": "原型展示——房源為範例資料，不構成買賣或租賃要約。"
+    "disclaimer": "原型展示——房源為範例資料，不構成買賣或租賃要約。",
+    "carousel": {
+      "title": "??????",
+      "subtitle": "?? 360? ????????????????????????",
+      "previous": "???????",
+      "next": "???????",
+      "label": "???? {number}",
+      "houseA": "Taya ??",
+      "houseB": "Taya ??",
+      "sceneCount": "{count} ???",
+      "explore": "??????"
+    }
   },
   "Chat": {
     "metadata": {
@@ -68,20 +79,83 @@
     "tools": {
       "resultsLabel": "符合條件的房源",
       "viewTour": "觀看 360° 導覽",
-      "perMonth": "每月"
+      "perMonth": "每月",
+      "tourLabel": "360° 導覽",
+      "scenesLabel": "導覽中的空間",
+      "markersLabel": "標記的特色",
+      "matchesLabel": "符合的特色",
+      "markerLabel": "特色",
+      "categories": {
+        "livingRoom": "客廳",
+        "kitchen": "廚房",
+        "bedroom": "臥室",
+        "bathroom": "衛浴",
+        "window": "窗戶",
+        "storage": "收納",
+        "appliance": "家電"
+      }
     },
     "newConversation": "新對話",
     "errors": {
       "title": "助理暫時無法回覆",
       "body": "請稍後再試一次。",
       "retry": "再試一次"
+    },
+    "context": {
+      "title": "展示場域情境",
+      "houseLabel": "展示場域",
+      "sceneLabel": "對話情境場景",
+      "noShowroom": "不使用展示場域",
+      "noScene": "整個展示場域（不指定場景）",
+      "chipWithScene": "{house} · 對話情境場景：{scene}",
+      "chipNoScene": "{house} · 整個展示場域",
+      "openTour": "開啟導覽",
+      "invalidScene": "此場景不屬於所選展示場域，對話情境將使用展示場域但不指定場景。",
+      "sceneNote": "對話情境場景由使用者明確選擇，不會從導覽檢視器讀取。"
+    },
+    "kg": {
+      "sources": "來源",
+      "notConfirmed": "尚未確認",
+      "withheldItem": "{field}（{reason}）",
+      "candidates": "選擇物件",
+      "sceneSwitches": "虛擬場景切換",
+      "switchScene": "切換至 {scene}",
+      "currentScene": "目前對話情境場景",
+      "originalLabel": "原文（繁體中文）",
+      "unavailable": "展示場域知識服務暫時無法使用，請稍後再試。",
+      "contractMismatch": "展示場域知識服務回傳了非預期的結果，請稍後再試。",
+      "invalidRequest": "無法完成這次展示場域查詢，請稍後再試。",
+      "selectionExpired": "這個選項已失效，請重新提問。",
+      "conversationExpired": "此展示場域對話已過期，請重新提出問題。",
+      "conversationScopeMismatch": "此展示場域對話已不在目前範圍內，請重新提出問題。",
+      "invalidScope": "這個請求超出目前展示場域的範圍，請針對目前展示場域提問。",
+      "crossHouseReference": "同一個問題不能混合不同展示場域，請針對目前展示場域的物件提問。",
+      "translationFailed": "無法安全地翻譯這個問題，因此尚未送往展示場域知識服務，請再試一次。",
+      "translationUnavailableNotice": "自動英文翻譯暫時無法使用；上方顯示的是繁體中文原文。"
+    },
+    "loadingConversation": "???????",
+    "closeAssistant": "????",
+    "tourGreeting": "????????????????????????",
+    "tourGreetingScene": "?????{scene}????????",
+    "tourSuggestions": {
+      "space": "?????????????",
+      "needs": "????????????"
     }
   },
   "Tour": {
-    "title": "房源導覽",
-    "subtitle": "360° 導覽與房源專屬對話將於里程碑 4 推出。",
-    "slugLabel": "房源代號",
-    "backToChat": "回到對話"
+    "metadata": {
+      "title": "{house} ? 360? ??????",
+      "fallbackTitle": "??????",
+      "description": "? 360? ????????? HomeMatch ???????????"
+    },
+    "backHome": "??",
+    "viewerTitle": "{house} ? 360? ??",
+    "askAssistant": "????????",
+    "askingAbout": "????",
+    "sceneLabel": "???????",
+    "wholeShowroom": "??????",
+    "sceneNote": "????????????????????????",
+    "loadingChat": "???????"
   },
   "NotFound": {
     "title": "找不到頁面",

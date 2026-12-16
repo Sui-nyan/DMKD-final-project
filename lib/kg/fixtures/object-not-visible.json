@@ -1,0 +1,8 @@
+{
+  "status": "object_not_visible",
+  "conversationId": "ffffffff-ffff-4fff-8fff-ffffffffffff",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC02",
+  "publicationMode": "showroom",
+  "message": "這個物件尚未記錄為目前場景可見，請切換場景或確認 ID。"
+}

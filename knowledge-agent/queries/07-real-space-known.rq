@@ -1,0 +1,4 @@
+PREFIX taya: <https://example.org/taya/ontology/>
+PREFIX rec: <https://example.org/taya-reception/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+ASK { rec:REC-SCENE01 taya:depictsSpace ?space . ?space a taya:RoomSpace . }

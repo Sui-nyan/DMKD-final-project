@@ -1,0 +1,58 @@
+{
+  "pipelineVersion": "bounded-react-v6.2-scoped-candidates",
+  "status": "answered",
+  "conversationId": "11111111-1111-4111-8111-111111111111",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "依本展示屋目前設定：\n外部尺寸（寬×深×高）：60×60×180 cm。[1]\n部分欄位尚未有獨立可發布的結構化值：warranty。",
+  "candidates": [
+    {
+      "id": "REC-FR01",
+      "label": "檯面左側整合式冰箱",
+      "anchor": "灰色櫃牆檯面左側",
+      "houseId": "HOUSE-A",
+      "sceneIds": ["A-SC01"],
+      "identityStatus": "confirmed",
+      "evidence": [{ "value": "must-not-leak" }]
+    },
+    {
+      "id": "B-S03-E05",
+      "label": "跨屋物件",
+      "anchor": "跨屋",
+      "houseId": "HOUSE-B",
+      "sceneIds": ["B-SC03"]
+    }
+  ],
+  "citations": [
+    {
+      "id": "KP-REC-FR01-dimensions",
+      "houseId": "HOUSE-A",
+      "objectId": "REC-FR01",
+      "kind": "claim",
+      "field": "dimensions",
+      "text": "外部尺寸（寬×深×高）：60×60×180 cm。",
+      "sourceId": "SRC-A-USER",
+      "status": "confirmed",
+      "category": "confirmed",
+      "recordedAt": "2026-01-01"
+    },
+    {
+      "id": "DOC-1",
+      "houseId": "HOUSE-A",
+      "objectId": "REC-FR01",
+      "kind": "document",
+      "text": "使用說明書。",
+      "sourceId": "SRC-A-USER",
+      "locator": "p.2"
+    }
+  ],
+  "routes": [],
+  "withheldFields": [
+    { "field": "warranty", "reason": "notRecorded", "value": "must-not-leak" }
+  ],
+  "generation": { "used": true, "provider": "gemini" },
+  "evidenceTrace": { "nodes": [] },
+  "queryUnderstanding": { "plan": { "secret": true } },
+  "retrievalBackend": "RDF/Oxigraph/SPARQL"
+}

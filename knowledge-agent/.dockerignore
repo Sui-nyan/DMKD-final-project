@@ -1,0 +1,27 @@
+# Local state and secrets. runtime/ is rebuilt inside the image.
+**/runtime
+**/__pycache__
+**/*.pyc
+**/.env
+**/.env.local
+.vscode
+*.log
+
+# Generated RDF/JSON exports that the service never reads at request time.
+# The image is built from the committed alignment/joint-*.ttl sources, so
+# these can be regenerated at will and only bloat the build context.
+house-a-domain/alignment/joint-inferred.ttl
+house-a-domain/alignment/alignment-projection.ttl
+house-a-domain/alignment/domain-to-foundation.ttl
+house-a-domain/house-a.ttl
+house-a-domain/house-a.jsonld
+house-a-domain/house-b.ttl
+house-a-domain/house-b.jsonld
+house-a-domain/house-all.ttl
+house-a-domain/house-all.jsonld
+
+# Upper-ontology sources at the context root. Only build_alignment.py and
+# validate.py read these, and the image does not run either: it consumes the
+# already-generated alignment/joint-*.ttl files.
+*.ttl
+*.jsonld

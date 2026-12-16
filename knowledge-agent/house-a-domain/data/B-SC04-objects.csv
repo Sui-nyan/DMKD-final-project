@@ -1,0 +1,40 @@
+﻿id,houseId,label,kind,anchor,firstSceneId,actualSpaceId,status,partOf,aliases
+B-S04-C01,HOUSE-B,黑框玻璃衣櫃門面第1單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第1單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-C02,HOUSE-B,黑框玻璃衣櫃門面第2單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第2單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-C03,HOUSE-B,黑框玻璃衣櫃門面第3單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第3單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-C04,HOUSE-B,黑框玻璃衣櫃門面第4單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第4單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-C05,HOUSE-B,黑框玻璃衣櫃門面第5單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第5單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-C06,HOUSE-B,黑框玻璃衣櫃門面第6單元,Wardrobe,更衣間大面玻璃櫃牆，由左至右；按本面視角由左至右第6單元,B-SC04,,boundaryProvisional,,衣櫃 | 高櫃 | 置物櫃 | 櫃子
+B-S04-D01,HOUSE-B,玻璃衣櫃中央抽屜第1單元,Drawer,玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第1單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-D02,HOUSE-B,玻璃衣櫃中央抽屜第2單元,Drawer,玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第2單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-D03,HOUSE-B,玻璃衣櫃中央抽屜第3單元,Drawer,玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第3單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-D04,HOUSE-B,玻璃衣櫃中央抽屜第4單元,Drawer,玻璃衣櫃中段可辨抽屜由上至下；按本面視角由左至右第4單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-C07,HOUSE-B,右側開放掛衣櫃,Wardrobe,玻璃櫃牆最右側、可見衣架,B-SC04,,visuallyObserved,,衣櫃 | 置物櫃 | 櫃子
+B-S04-D05,HOUSE-B,右側開放衣櫃白色淺抽,Drawer,右側開放掛衣櫃中段,B-SC04,,visuallyObserved,B-S04-C07,抽屜
+B-S04-C08,HOUSE-B,窗側木紋抽屜櫃單元,CabinetFront,黃色提袋旁、鏡面左側木紋櫃,B-SC04,,visuallyObserved,,置物櫃 | 櫃子
+B-S04-N01,HOUSE-B,窗側木紋櫃抽屜第1單元,Drawer,窗側木紋櫃可辨兩層；按本面視角由左至右第1單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-N02,HOUSE-B,窗側木紋櫃抽屜第2單元,Drawer,窗側木紋櫃可辨兩層；按本面視角由左至右第2單元,B-SC04,,boundaryProvisional,,抽屜
+B-S04-S01,HOUSE-B,窗側黑框開放掛衣層架,Shelf,黃色提袋上方黑色橫架,B-SC04,,visuallyObserved,,置物架 | 置物櫃 | 櫃子
+B-S04-S02,HOUSE-B,鏡面旁小物收納格模組,Shelf,木紋工作檯上方多格收納,B-SC04,,visuallyObserved,,置物架 | 置物櫃 | 櫃子
+B-S04-S03,HOUSE-B,長鏡前工作檯與層架,Shelf,小物格模組旁的長檯,B-SC04,,visuallyObserved,,置物架 | 置物櫃 | 櫃子
+B-S04-S04,HOUSE-B,走道端黑框收納架,Shelf,窗與走道交界處，可見多層格,B-SC04,,visuallyObserved,,置物架 | 置物櫃 | 櫃子
+B-S04-M01,HOUSE-B,更衣間長方形鏡面,Mirror,小物格與木紋工作檯背後,B-SC04,,visuallyObserved,,鏡子
+B-S04-D06,HOUSE-B,更衣間黑框玻璃隔門,Door,通往走道的黑框雙片玻璃區,B-SC04,,visuallyObserved,,門
+B-S04-W01,HOUSE-B,更衣間窗組,Window,窗側掛衣架後方,B-SC04,,visuallyObserved,,窗戶
+B-S04-F01,HOUSE-B,更衣間中央島櫃檯,Furniture,草編籃所在長形中央島櫃；收納結構待補,B-SC04,,visuallyObserved,,家具 | 中島
+B-S04-O01,HOUSE-B,中央草編收納籃,DisplayObject,中央島櫃近端,B-SC04,,visuallyObserved,,籃子 | 擺設
+B-S04-O02,HOUSE-B,黃色展示提袋,DisplayObject,窗側黑框掛衣架檯面,B-SC04,,visuallyObserved,,提袋 | 擺設
+B-S04-B01,HOUSE-B,玻璃櫃內橘色展示盒第1單元,DisplayObject,左半玻璃櫃檯面可辨盒件；按本面視角由左至右第1單元,B-SC04,,boundaryProvisional,,盒子 | 擺設
+B-S04-B02,HOUSE-B,玻璃櫃內橘色展示盒第2單元,DisplayObject,左半玻璃櫃檯面可辨盒件；按本面視角由左至右第2單元,B-SC04,,boundaryProvisional,,盒子 | 擺設
+B-S04-B03,HOUSE-B,玻璃櫃內橘色展示盒第3單元,DisplayObject,左半玻璃櫃檯面可辨盒件；按本面視角由左至右第3單元,B-SC04,,boundaryProvisional,,盒子 | 擺設
+B-S04-O03,HOUSE-B,右側開放櫃橘色展示盒,DisplayObject,開放掛衣櫃下部,B-SC04,,visuallyObserved,,盒子 | 擺設
+B-S04-O04,HOUSE-B,玻璃衣櫃內深色展示衣物,DisplayObject,玻璃櫃右半掛衣桿,B-SC04,,visuallyObserved,,衣物 | 擺設
+B-S04-O05,HOUSE-B,靠走道淺色展示衣物,DisplayObject,靠走道黑框掛衣架內,B-SC04,,visuallyObserved,,衣物 | 擺設
+B-S04-O06,HOUSE-B,右側開放衣櫃衣架,DisplayObject,最右開放掛衣櫃上方,B-SC04,,visuallyObserved,,衣架 | 擺設
+B-S04-O07,HOUSE-B,窗側高枝展示植物,Plant,黃色提袋左側地面花盆,B-SC04,,visuallyObserved,,植物 | 擺設
+B-S04-O08,HOUSE-B,高枝植物編紋花盆,DisplayObject,窗側高枝植物下,B-SC04,,visuallyObserved,,花盆 | 擺設
+B-S04-O09,HOUSE-B,窗側低矮展示植物,Plant,高枝花盆右側地面,B-SC04,,visuallyObserved,,植物 | 擺設
+B-S04-O10,HOUSE-B,低矮植物花盆,DisplayObject,低矮植物下,B-SC04,,visuallyObserved,,花盆 | 擺設
+B-S04-O11,HOUSE-B,開放衣櫃底部鞋狀擺設,DisplayObject,右側白色掛衣櫃底格,B-SC04,,visuallyObserved,,擺設
+B-S04-O12,HOUSE-B,開放衣櫃檯面小相框,Artwork,右側白色淺抽上,B-SC04,,visuallyObserved,,相框 | 擺設
+B-S04-P01,HOUSE-B,更衣間隔牆白色插座,Outlet,中央島櫃右側隔牆下部,B-SC04,,visuallyObserved,,插座

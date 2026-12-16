@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "mode": "showroomDefaults",
+  "showGenerationLabel": false,
+  "preserveInternalProvenance": true,
+  "describeAsMeasuredOrVerified": false,
+  "unknownValuesRemainUnknown": true,
+  "note": "既有非空內容採為展示問答的預設值；可直接修訂主張。未實測內容不可聲稱已實測，估價不可聲稱正式報價。"
+}

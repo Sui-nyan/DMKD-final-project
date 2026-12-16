@@ -1,0 +1,7 @@
+@prefix d: <https://example.org/taya/domain/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+d:OpenDataset a owl:Class ; rdfs:subClassOf d:InformationRecord .
+d:EnergyRegistration a owl:Class ; rdfs:subClassOf d:InformationRecord .
+d:hasReferenceDataset a owl:ObjectProperty ; rdfs:range d:OpenDataset .
+d:fromDataset a owl:ObjectProperty ; rdfs:range d:OpenDataset .

@@ -1,0 +1,10 @@
+{
+  "status": "scenario_list",
+  "conversationId": "99999999-9999-4999-8999-999999999999",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC03",
+  "publicationMode": "showroom",
+  "message": "依專案暫定分類列出標記；不是已去重交屋清單。\nREC-FR01 冰箱",
+  "objectIds": ["REC-FR01"],
+  "notice": "暫定分類"
+}

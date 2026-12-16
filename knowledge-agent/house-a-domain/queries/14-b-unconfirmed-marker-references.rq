@@ -1,0 +1,6 @@
+PREFIX dom: <https://example.org/taya/domain/>
+PREFIX b: <https://example.org/taya/house-b/>
+SELECT ?marker ?hypothesis WHERE {
+ ?marker dom:inHouse b:HOUSE-B ; dom:proposesObject ?hypothesis .
+ FILTER NOT EXISTS { ?marker dom:denotesPhysicalObject ?physical }
+}

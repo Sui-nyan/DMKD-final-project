@@ -1,0 +1,9 @@
+{
+  "status": "needs_product_model",
+  "houseId": "HOUSE-A",
+  "message": "請提供冰箱銘牌的製造商與完整型號；目前尚未確認現場型號，不能把登錄型號當成這台冰箱。",
+  "objectId": "REC-FR01",
+  "source": { "dataset": "MOEA" },
+  "matches": [],
+  "installedProductConfirmed": false
+}

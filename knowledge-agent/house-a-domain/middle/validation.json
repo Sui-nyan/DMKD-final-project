@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "checks": {
+    "middle_has_no_domain_dependency": true,
+    "middle_contains_no_house_individuals": true,
+    "domain_bridge_points_to_middle": true,
+    "no_active_direct_domain_upper_class_link": true,
+    "three_level_oven_chain": true,
+    "actual_asset_reaches_middle_and_upper": true,
+    "marker_reaches_middle_record_not_physical": true,
+    "b_hypothesis_remains_information": true,
+    "area_record_and_real_extent_separate": true,
+    "tour_reaches_middle_dataset": true,
+    "sources_and_claims_reach_middle": true,
+    "middle_property_can_query_marker_visibility": true,
+    "middle_visibility_not_physical_visibility": true,
+    "middle_scoped_tours_preserved": true,
+    "middle_claim_support_reaches_upper": true,
+    "same_house_retrieval_via_middle": true
+  },
+  "middleClasses": 52,
+  "middleProperties": 30,
+  "domainClassMappings": 49,
+  "domainPropertyMappings": 25,
+  "middleNamespace": "https://example.org/taya/middle/",
+  "scope": "Reusable schema only. No new physical identities, room boundaries, measurements, sale facts or LLM integration."
+}

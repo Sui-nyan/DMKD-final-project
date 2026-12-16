@@ -1,0 +1,4 @@
+PREFIX dom: <https://example.org/taya/domain/>
+PREFIX a: <https://example.org/taya/house-a/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?review ?left ?right WHERE { ?review a dom:IdentityReview ; dom:status "pending" ; dom:leftMarker ?left ; dom:rightMarker ?right . }

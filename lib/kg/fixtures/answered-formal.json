@@ -1,0 +1,25 @@
+{
+  "status": "answered",
+  "conversationId": "22222222-2222-4222-8222-222222222222",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "formal",
+  "message": "依目前有效且有證據的已確認資料：\n外部尺寸（寬×深×高）：60×60×180 cm。[1]",
+  "citations": [
+    {
+      "id": "KP-REC-FR01-dimensions",
+      "houseId": "HOUSE-A",
+      "objectId": "REC-FR01",
+      "kind": "claim",
+      "text": "外部尺寸（寬×深×高）：60×60×180 cm。",
+      "sourceId": "SRC-A-USER"
+    }
+  ],
+  "withheldFields": [
+    {
+      "field": "classification",
+      "reason": "generatedExample",
+      "value": "provisional-example-must-not-be-displayed"
+    }
+  ]
+}

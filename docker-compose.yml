@@ -1,0 +1,72 @@
+# Single-host deployment for the Next.js web app and the private Python KG
+# answer backend.
+#
+# IMPORTANT: run exactly one `web` replica and one `kg` worker. Next keeps KG
+# session pointers and pending candidate turns in an in-process map, and Python
+# keeps `_sessions` in its own process. Scaling either service to multiple
+# replicas breaks candidate selection and follow-up context until a shared
+# session store is introduced.
+#
+# The `kg` service has no published port: it is reachable only on the Compose
+# network as http://kg:8765. The web container receives only the Next Gemini
+# credentials; the kg container receives only the Python Gemini credentials.
+
+services:
+  kg:
+    build:
+      context: ./knowledge-agent
+      dockerfile: Dockerfile
+    # No published port: the API is reachable only as http://kg:8765 on the
+    # Compose network, and the legacy /rag review pages stay off the browser
+    # production path.
+    expose:
+      - "8765"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      GEMINI_TIMEOUT_SECONDS: ${GEMINI_TIMEOUT_SECONDS:-30}
+      RAG_USE_LLM: ${RAG_USE_LLM:-true}
+      APP_HOST: 0.0.0.0
+      APP_PORT: "8765"
+    read_only: true
+    tmpfs:
+      - /tmp
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/health', timeout=4).read()"
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+    restart: unless-stopped
+    # One worker only: Python sessions are process-local.
+    deploy:
+      replicas: 1
+
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      NODE_ENV: production
+      GOOGLE_GENERATIVE_AI_API_KEY: ${GOOGLE_GENERATIVE_AI_API_KEY:-}
+      AGENT_MODEL: ${AGENT_MODEL:-gemini-flash-lite-latest}
+      HOUSING_PROVIDER: ${HOUSING_PROVIDER:-none}
+      ISTAGING_EMBED_URL_TEMPLATE: ${ISTAGING_EMBED_URL_TEMPLATE:-https://tour.istaging.com/{id}}
+      DATABASE_PATH: ${DATABASE_PATH:-./data/dmkd.db}
+      KG_PROVIDER: service
+      KG_SERVICE_URL: http://kg:8765
+      KG_MODE_DEFAULT: ${KG_MODE_DEFAULT:-showroom}
+      KG_TIMEOUT_MS: ${KG_TIMEOUT_MS:-60000}
+    depends_on:
+      kg:
+        condition: service_healthy
+    restart: unless-stopped
+    # One Next process only: the in-memory KgSessionStore is not shared.
+    deploy:
+      replicas: 1

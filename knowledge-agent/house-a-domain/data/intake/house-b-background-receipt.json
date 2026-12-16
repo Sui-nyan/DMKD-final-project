@@ -1,0 +1,16 @@
+{
+  "houseId": "HOUSE-B",
+  "objects": 174,
+  "sceneCounts": {
+    "B-SC01": 47,
+    "B-SC02": 53,
+    "B-SC03": 35,
+    "B-SC04": 39
+  },
+  "confirmedClaims": 668,
+  "clearedGeneratedClaims": 570,
+  "newRevisions": 1238,
+  "houseAUnchanged": true,
+  "identityMerges": 0,
+  "sourceId": "SRC-B-USER-CONFIRMED-20261215"
+}

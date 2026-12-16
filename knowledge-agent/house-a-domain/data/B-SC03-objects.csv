@@ -1,0 +1,36 @@
+﻿id,houseId,label,kind,anchor,firstSceneId,actualSpaceId,status,partOf,aliases
+B-S03-E01,HOUSE-B,廚房大型金屬抽油煙機,RangeHood,拍攝點旁近景爐具正上方,B-SC03,,visuallyObserved,,抽油煙機
+B-S03-E02,HOUSE-B,廚房黑色多爐頭爐具,Cooktop,近景金屬煙機下方,B-SC03,,visuallyObserved,,爐具 | 爐面
+B-S03-O01,HOUSE-B,近景深身金屬有蓋鍋,DisplayObject,近景爐具靠窗端左側,B-SC03,,visuallyObserved,,鍋子 | 擺設
+B-S03-O02,HOUSE-B,近景圓頂蓋金屬炒鍋,DisplayObject,近景爐具右側、金屬背板前,B-SC03,,visuallyObserved,,鍋子 | 擺設
+B-S03-T01,HOUSE-B,廚房近景工作檯面,Surface,爐具旁延伸至展示層架,B-SC03,,visuallyObserved,,檯面
+B-S03-S01,HOUSE-B,靠窗金屬框開放層架,Shelf,近景爐具右側,B-SC03,,visuallyObserved,,置物架 | 置物櫃 | 櫃子
+B-S03-J01,HOUSE-B,展示層架澆水壺第1單元,DisplayObject,靠窗層架不同層位，各自保留標記；按本面視角由左至右第1單元,B-SC03,,boundaryProvisional,,澆水壺 | 擺設
+B-S03-J02,HOUSE-B,展示層架澆水壺第2單元,DisplayObject,靠窗層架不同層位，各自保留標記；按本面視角由左至右第2單元,B-SC03,,boundaryProvisional,,澆水壺 | 擺設
+B-S03-J03,HOUSE-B,展示層架澆水壺第3單元,DisplayObject,靠窗層架不同層位，各自保留標記；按本面視角由左至右第3單元,B-SC03,,boundaryProvisional,,澆水壺 | 擺設
+B-S03-O03,HOUSE-B,層架內黑色淺盤,DisplayObject,靠窗展示層架中層左側,B-SC03,,visuallyObserved,,盤子 | 擺設
+B-S03-O04,HOUSE-B,黑色圓柱展示桶,DisplayObject,開放層架底部靠餐桌側,B-SC03,,visuallyObserved,,擺設
+B-S03-O05,HOUSE-B,紅色圓柱展示桶,DisplayObject,黑色展示桶右側,B-SC03,,visuallyObserved,,擺設
+B-S03-E03,HOUSE-B,設備牆左側方形黑色嵌入設備,Appliance,三台嵌入設備中最左側,B-SC03,,visuallyObserved,,設備
+B-S03-E04,HOUSE-B,設備牆中央嵌入設備,Appliance,三台嵌入設備中間，功能型號待確認,B-SC03,,visuallyObserved,,設備
+B-S03-E05,HOUSE-B,設備牆右側嵌入式烤箱,Oven,三台嵌入設備最右側，可辨烤架腔體,B-SC03,,visuallyObserved,,烤箱
+B-S03-C01,HOUSE-B,設備牆下部可見櫃門單元第1單元,CabinetFront,三台嵌入設備下方與左側；按本面視角由左至右第1單元,B-SC03,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S03-C02,HOUSE-B,設備牆下部可見櫃門單元第2單元,CabinetFront,三台嵌入設備下方與左側；按本面視角由左至右第2單元,B-SC03,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S03-C03,HOUSE-B,設備牆下部可見櫃門單元第3單元,CabinetFront,三台嵌入設備下方與左側；按本面視角由左至右第3單元,B-SC03,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S03-C04,HOUSE-B,設備牆下部可見櫃門單元第4單元,CabinetFront,三台嵌入設備下方與左側；按本面視角由左至右第4單元,B-SC03,,boundaryProvisional,,下櫃 | 置物櫃 | 櫃子
+B-S03-C05,HOUSE-B,設備牆右側高櫃門面,CabinetFront,右側烤箱右邊,B-SC03,,visuallyObserved,,高櫃 | 置物櫃 | 櫃子
+B-S03-S02,HOUSE-B,設備牆上方長展示層架,Shelf,三台設備上方長橫板,B-SC03,,visuallyObserved,,置物架 | 櫃子
+B-S03-P01,HOUSE-B,設備牆上方相框第1單元,Artwork,長展示層架上由左至右可辨三框；按本面視角由左至右第1單元,B-SC03,,boundaryProvisional,,相框 | 擺設
+B-S03-P02,HOUSE-B,設備牆上方相框第2單元,Artwork,長展示層架上由左至右可辨三框；按本面視角由左至右第2單元,B-SC03,,boundaryProvisional,,相框 | 擺設
+B-S03-P03,HOUSE-B,設備牆上方相框第3單元,Artwork,長展示層架上由左至右可辨三框；按本面視角由左至右第3單元,B-SC03,,boundaryProvisional,,相框 | 擺設
+B-S03-O06,HOUSE-B,長層架乾燥花器,DisplayObject,設備牆上方中央,B-SC03,,visuallyObserved,,花器 | 擺設
+B-S03-C06,HOUSE-B,遠側玻璃展示櫃左門,CabinetFront,餐桌對側、深色玻璃門展示櫃,B-SC03,,visuallyObserved,,置物櫃 | 櫃子
+B-S03-C07,HOUSE-B,遠側玻璃展示櫃右門,CabinetFront,左門右側,B-SC03,,visuallyObserved,,置物櫃 | 櫃子
+B-S03-F01,HOUSE-B,木色洽談餐桌,Table,黑紅展示桶後方,B-SC03,,visuallyObserved,,桌子 | 家具
+B-S03-CH01,HOUSE-B,餐桌深色編織紋靠背椅第1單元,Chair,餐桌後方可辨兩張椅子；按本面視角由左至右第1單元,B-SC03,,boundaryProvisional,,椅子 | 家具
+B-S03-CH02,HOUSE-B,餐桌深色編織紋靠背椅第2單元,Chair,餐桌後方可辨兩張椅子；按本面視角由左至右第2單元,B-SC03,,boundaryProvisional,,椅子 | 家具
+B-S03-L01,HOUSE-B,餐桌白色幾何吊燈第1單元,Light,木色餐桌上方；按本面視角由左至右第1單元,B-SC03,,boundaryProvisional,,吊燈
+B-S03-L02,HOUSE-B,餐桌白色幾何吊燈第2單元,Light,木色餐桌上方；按本面視角由左至右第2單元,B-SC03,,boundaryProvisional,,吊燈
+B-S03-O07,HOUSE-B,玻璃水果碗,DisplayObject,近景中島另一側的透明碗,B-SC03,,visuallyObserved,,碗 | 擺設
+B-S03-O08,HOUSE-B,水果碗展示水果組,DisplayAssembly,透明碗內，個數與材質待核對,B-SC03,,visuallyObserved,,擺設
+B-S03-O09,HOUSE-B,中島金屬疊鍋展示組,DisplayAssembly,水果碗旁；各鍋未完全分界,B-SC03,,visuallyObserved,,擺設

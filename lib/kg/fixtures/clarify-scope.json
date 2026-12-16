@@ -1,0 +1,7 @@
+{
+  "status": "clarify_scope",
+  "message": "這個問題提到兩個房屋，請先說明要詢問房屋 A 還是房屋 B。",
+  "conversationId": null,
+  "selection": { "status": "ambiguous", "houseId": null, "scenes": [], "object": null },
+  "evidenceTrace": { "kind": "observable_evidence_provenance", "nodes": [] }
+}

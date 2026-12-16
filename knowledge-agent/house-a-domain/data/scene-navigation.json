@@ -1,0 +1,187 @@
+{
+  "version": "1.2",
+  "kind": "virtualSceneSwitch",
+  "physicalAdjacencyConfirmed": false,
+  "links": [
+    {
+      "id": "NAV-A-SC01-A-SC02",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC01",
+      "toSceneId": "A-SC02",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC01-A-SC03",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC01",
+      "toSceneId": "A-SC03",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC01-A-SC04",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC01",
+      "toSceneId": "A-SC04",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC01-A-SC05",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC01",
+      "toSceneId": "A-SC05",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC02-A-SC01",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC02",
+      "toSceneId": "A-SC01",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC02-A-SC03",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC02",
+      "toSceneId": "A-SC03",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC02-A-SC04",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC02",
+      "toSceneId": "A-SC04",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC02-A-SC05",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC02",
+      "toSceneId": "A-SC05",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC03-A-SC01",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC03",
+      "toSceneId": "A-SC01",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC03-A-SC02",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC03",
+      "toSceneId": "A-SC02",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC03-A-SC04",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC03",
+      "toSceneId": "A-SC04",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC03-A-SC05",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC03",
+      "toSceneId": "A-SC05",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC04-A-SC01",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC04",
+      "toSceneId": "A-SC01",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC04-A-SC02",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC04",
+      "toSceneId": "A-SC02",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC04-A-SC03",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC04",
+      "toSceneId": "A-SC03",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC04-A-SC05",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC04",
+      "toSceneId": "A-SC05",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC05-A-SC01",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC05",
+      "toSceneId": "A-SC01",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC05-A-SC02",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC05",
+      "toSceneId": "A-SC02",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC05-A-SC03",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC05",
+      "toSceneId": "A-SC03",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    },
+    {
+      "id": "NAV-A-SC05-A-SC04",
+      "houseId": "HOUSE-A",
+      "fromSceneId": "A-SC05",
+      "toSceneId": "A-SC04",
+      "kind": "virtualSceneSwitch",
+      "evidence": "sceneMembership",
+      "physicalAdjacencyConfirmed": false
+    }
+  ]
+}

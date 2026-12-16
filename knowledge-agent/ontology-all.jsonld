@@ -1,0 +1,2403 @@
+{
+  "@context": {
+    "brick": "https://brickschema.org/schema/Brick#",
+    "csvw": "http://www.w3.org/ns/csvw#",
+    "dc": "http://purl.org/dc/elements/1.1/",
+    "dcam": "http://purl.org/dc/dcam/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcmitype": "http://purl.org/dc/dcmitype/",
+    "dcterms": "http://purl.org/dc/terms/",
+    "doap": "http://usefulinc.com/ns/doap#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "geo": "http://www.opengis.net/ont/geosparql#",
+    "ns1": "https://example.org/taya/ontology/",
+    "odrl": "http://www.w3.org/ns/odrl/2/",
+    "org": "http://www.w3.org/ns/org#",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "prof": "http://www.w3.org/ns/dx/prof/",
+    "prov": "http://www.w3.org/ns/prov#",
+    "qb": "http://purl.org/linked-data/cube#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "schema": "https://schema.org/",
+    "sh": "http://www.w3.org/ns/shacl#",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "ssn": "http://www.w3.org/ns/ssn/",
+    "time": "http://www.w3.org/2006/time#",
+    "vann": "http://purl.org/vocab/vann/",
+    "void": "http://rdfs.org/ns/void#",
+    "wgs": "https://www.w3.org/2003/01/geo/wgs84_pos#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#"
+  },
+  "@graph": [
+    {
+      "@id": "https://example.org/taya-reception/REC-O09",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "紅白資訊展示牌一"
+      }
+    },
+    {
+      "@id": "ns1:Equipment",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "設備"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "空間中可獨立辨識的實體設備。"
+      }
+    },
+    {
+      "@id": "ns1:RoomSpace",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實際室內空間"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:BuildingZone"
+        },
+        {
+          "@id": "https://w3id.org/bot#Space"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "經辨識的實際室內空間；一個空間可被多個場景拍到。"
+      }
+    },
+    {
+      "@id": "ns1:LegalArticle",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "條文版本"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "隸屬特定法規版本的條文內容。"
+      }
+    },
+    {
+      "@id": "ns1:describesRole",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalNorm"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "規範描述角色"
+      },
+      "rdfs:range": {
+        "@id": "ns1:LegalRole"
+      }
+    },
+    {
+      "@id": "ns1:MediaContent",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "媒體內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "供使用者觀看的資訊內容，不是展示空間的實體設備。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-V01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:comment": "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "整合式冰箱使用影片"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-B06",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "逐段定位與用途待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "天花長條格柵"
+      }
+    },
+    {
+      "@id": "ns1:BuildingZone",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實際建築區域"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:SpatialRegion"
+        },
+        {
+          "@id": "https://w3id.org/bot#Zone"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-FR01",
+      "@type": "ns1:Refrigerator",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-REFRIGERATOR"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:comment": "不因外觀為灰色門板而歸為一般置物櫃。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面左側整合式冰箱"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-F01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "接待檯"
+      }
+    },
+    {
+      "@id": "ns1:hasParty",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Contract"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "契約當事人"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Agent"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C04-D01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "左側下櫃上方淺抽"
+      }
+    },
+    {
+      "@id": "ns1:Appliance",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "家電"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Equipment"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "具有特定使用功能的家電設備。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/InventoryTask",
+      "rdfs:subClassOf": {
+        "@id": "ns1:InventoryTask"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-E04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "高彈簧式水龍頭"
+      }
+    },
+    {
+      "@id": "ns1:ViewRegion",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "辨識分區"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/CabinetUnit",
+      "rdfs:subClassOf": {
+        "@id": "ns1:CabinetUnit"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-Z03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "後方接待與桌椅可見區"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Scene",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Scene"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/partOf",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:directPartOf"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-11",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-S03 below REC-C03"
+      }
+    },
+    {
+      "@id": "ns1:PermissionSpecification",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "許可內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalNorm"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "文件表達的允許行為內容；不因畫面可見或物件存在就成立。"
+      }
+    },
+    {
+      "@id": "ns1:ObligationSpecification",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "義務內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalNorm"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"
+      }
+    },
+    {
+      "@id": "ns1:Organization",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "組織"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:Agent"
+        },
+        {
+          "@id": "prov:Organization"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "品牌公司、管理組織等行動者。"
+      }
+    },
+    {
+      "@id": "ns1:CabinetUnit",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "櫃體辨識單元"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-V02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:comment": "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "收納高櫃使用影片"
+      }
+    },
+    {
+      "@id": "ns1:VideoContent",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "影片內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:MediaContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "影片形式的資訊內容；可介紹設備、流程或其他事物。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/LEGACY-C06",
+      "ns1:legacyIdentifier": "REC-C06",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:comment": "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "舊盤點 REC-C06"
+      }
+    },
+    {
+      "@id": "ns1:LegalRole",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法律角色定義"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-E02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "未確認為電磁爐或其他加熱技術。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "黑色玻璃爐面"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-B04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "逐盞定位與總數待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "天花其他照明"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-B01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "只記錄可見外觀與位置，不由標誌推定其他設備品牌。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "Beckermann 品牌字樣"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "透明圓筒容器"
+      }
+    },
+    {
+      "@id": "ns1:PhysicalObject",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "物理物件"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:Entity"
+        },
+        {
+          "@id": "http://purl.obolibrary.org/obo/BFO_0000040"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/about",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:about"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-O05",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實體有蓋透明展示罐"
+      }
+    },
+    {
+      "@id": "ns1:Refrigerator",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "冰箱"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Appliance"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "冰箱類型；個別設備以穩定 ID 識別。"
+      }
+    },
+    {
+      "@id": "ns1:Sign",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實體標示"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "實拍場景中的實體字樣或標示，不包含疊加媒體。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O06",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "BOSCH 服務資訊立牌"
+      }
+    },
+    {
+      "@id": "ns1:RetiredIdentifierRecord",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "舊編號修訂紀錄"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"
+      }
+    },
+    {
+      "@id": "ns1:supportedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Claim"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "由證據支持"
+      },
+      "rdfs:range": {
+        "@id": "ns1:EvidenceRecord"
+      }
+    },
+    {
+      "@id": "ns1:StatuteVersion",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法規版本"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalDocument"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "特定法域、版本與效力狀態的法規文件。"
+      }
+    },
+    {
+      "@id": "ns1:supportedByDocument",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Claim"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "由文件支持"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Document"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "prov:wasDerivedFrom"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-F02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "後方桌子"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-Z01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:comment": "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "灰色櫃牆辨識區"
+      }
+    },
+    {
+      "@id": "ns1:EvidenceRecord",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "證據紀錄"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:InformationContent"
+        },
+        {
+          "@id": "prov:Entity"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "用來支持說法的觀察、文件或確認紀錄。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/replacedBy",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:canonicalObject"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C03",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面上方靠烤箱上櫃單元"
+      }
+    },
+    {
+      "@id": "ns1:DesignSpecification",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "設計說明"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Document"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "描述具體設計及理由的文件內容。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-O07",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "須逐本近照辨識，尚不提供虛構的單本 ID。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "櫃牆檯面書籍"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Drawer",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Drawer"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C01",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面上方靠冰箱上櫃單元"
+      }
+    },
+    {
+      "@id": "ns1:inJurisdiction",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalDocument"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "適用法域"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Jurisdiction"
+      }
+    },
+    {
+      "@id": "ns1:locatedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實際位於"
+      },
+      "rdfs:range": {
+        "@id": "ns1:SpatialRegion"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-B03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "各段應逐一定位，不能當成同一盞燈。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "上櫃下方條形照明"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-SCENE01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "接待廳"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-C02 leftOf REC-C03"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/DisplayObject",
+      "rdfs:subClassOf": {
+        "@id": "ns1:DisplayObject"
+      }
+    },
+    {
+      "@id": "ns1:Document",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "文件內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "有組織的資訊內容，例如手冊、報價文件或設計說明。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-C01 leftOf REC-C02"
+      }
+    },
+    {
+      "@id": "ns1:InformationContent",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "資訊內容"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:Entity"
+        },
+        {
+          "@id": "prov:Entity"
+        },
+        {
+          "@id": "http://purl.obolibrary.org/obo/IAO_0000030"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"
+      }
+    },
+    {
+      "@id": "ns1:TERM-CABINET",
+      "@type": "ns1:TerminologyConcept",
+      "ns1:denotesClass": {
+        "@id": "ns1:CabinetUnit"
+      },
+      "skos:altLabel": {
+        "@language": "zh-Hant",
+        "@value": "置物櫃"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"
+      },
+      "skos:prefLabel": {
+        "@language": "zh-Hant",
+        "@value": "收納櫃"
+      }
+    },
+    {
+      "@id": "ns1:06-reception-bridge",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "接待廳既有資料對應"
+      },
+      "owl:versionInfo": "1.0.0"
+    },
+    {
+      "@id": "https://example.org/taya-reception/displayedIn",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:displayedIn"
+      }
+    },
+    {
+      "@id": "ns1:Entity",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實體"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-C08",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "水槽島台下部"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C07",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "烤箱旁收納高櫃"
+      }
+    },
+    {
+      "@id": "ns1:Scene",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "拍攝場景"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "一個全景拍攝或展示場景的資訊表示，不等同實際空間。"
+      }
+    },
+    {
+      "@id": "ns1:SpatialAssertion",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "有參考方向的位置說明"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "記錄左右等視角相依關係；不直接當成全域幾何事實。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-S01-Z2",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "島台檯面爐面區"
+      }
+    },
+    {
+      "@id": "ns1:about",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:InformationContent"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "內容關於"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      }
+    },
+    {
+      "@id": "ns1:denotesClass",
+      "@type": "owl:AnnotationProperty",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "術語對應類別"
+      }
+    },
+    {
+      "@id": "_:N0ec683fa00044417a1aad158e32ba38c",
+      "@type": "owl:AllDisjointClasses",
+      "owl:members": {
+        "@list": [
+          {
+            "@id": "ns1:PhysicalObject"
+          },
+          {
+            "@id": "ns1:InformationContent"
+          },
+          {
+            "@id": "ns1:SpatialRegion"
+          },
+          {
+            "@id": "ns1:Event"
+          }
+        ]
+      }
+    },
+    {
+      "@id": "ns1:DesignPrinciple",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "設計理念"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "可被品牌或設計方案引用的設計原則內容；須有來源。"
+      }
+    },
+    {
+      "@id": "ns1:visibleIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "在場景中可見"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Scene"
+      }
+    },
+    {
+      "@id": "ns1:Contract",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "契約"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalDocument"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "特定當事人之間的約定文件內容。"
+      }
+    },
+    {
+      "@id": "ns1:RightSpecification",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "權利內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalNorm"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"
+      }
+    },
+    {
+      "@id": "ns1:05-alignments",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "外部本體對應：部分引用而非整套相容宣告"
+      },
+      "owl:versionInfo": "1.0.0",
+      "rdfs:comment": {
+        "@language": "zh-Hant",
+        "@value": "只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-M01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:comment": "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "大雅廚具聯繫方式照片"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-07",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-E02 installedAt REC-S01-Z2"
+      }
+    },
+    {
+      "@id": "ns1:PhysicalSurface",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實體表面或表面部件"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-FR01 leftOf REC-C01"
+      }
+    },
+    {
+      "@id": "ns1:legacyIdentifier",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:RetiredIdentifierRecord"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "舊盤點編號"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "有蓋金屬鍋"
+      }
+    },
+    {
+      "@id": "ns1:Drawer",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "抽屜"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/LEGACY-S02",
+      "ns1:legacyIdentifier": "REC-S02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "舊盤點 REC-S02"
+      }
+    },
+    {
+      "@id": "ns1:02-building-equipment",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "建築空間與廚具領域模組"
+      },
+      "owl:versionInfo": "1.0.0"
+    },
+    {
+      "@id": "ns1:LegalDocument",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法律文件"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Document"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O12",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "金屬色裝飾物"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-F03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "後方座椅"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-B08",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "只記錄可見外觀與位置，不由標誌推定其他設備品牌。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "透明裝飾吊燈"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C02",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面上方中央上櫃單元"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-05",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-E01 leftOf REC-C07"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/visibleIn",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:visibleIn"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Sign",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Sign"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O10",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "紅白資訊展示牌二"
+      }
+    },
+    {
+      "@id": "ns1:depictsSpace",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Scene"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "拍攝或呈現空間"
+      },
+      "rdfs:range": {
+        "@id": "ns1:SpatialRegion"
+      }
+    },
+    {
+      "@id": "ns1:InventoryTask",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "待盤點紀錄"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "尚待辨識或補證據的盤點工作，不作為已確認物件。"
+      }
+    },
+    {
+      "@id": "ns1:Oven",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "烤箱"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Appliance"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O11",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "藍白資訊展示牌"
+      }
+    },
+    {
+      "@id": "ns1:partOf",
+      "@type": [
+        "owl:TransitiveProperty",
+        "owl:ObjectProperty"
+      ],
+      "rdfs:domain": {
+        "@id": "ns1:Entity"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "是…的一部分"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      }
+    },
+    {
+      "@id": "ns1:Installation",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "安裝過程"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Event"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "將設備安裝至特定位置的過程。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C04-P01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "尚不能確認是門、抽面或其他面板。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "左側下櫃下方大面板"
+      }
+    },
+    {
+      "@id": "ns1:canonicalObject",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:RetiredIdentifierRecord"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "舊編號轉向物件"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/SurfaceRegion",
+      "rdfs:subClassOf": {
+        "@id": "ns1:SurfaceRegion"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Furniture",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Furniture"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-B07",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "只記錄可見外觀與位置，不由標誌推定其他設備品牌。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "地坪"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-S01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "島台檯面"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "白色壺形花器"
+      }
+    },
+    {
+      "@id": "ns1:assertionText",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Claim"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "說法內容"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "ns1:ProhibitionSpecification",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "禁止內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:LegalNorm"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "文件表達的禁止行為內容；須保留適用條件與來源。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C04",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面下方左側櫃模組"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "插花擺飾"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C05",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-CABINET"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "四片可見抽屜面板；容量與開啟機構未確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面下方右側四層抽屜模組"
+      }
+    },
+    {
+      "@id": "ns1:Fixture",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "固定配備"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "水槽、水龍頭等實體配備。"
+      }
+    },
+    {
+      "@id": "ns1:hasEvidence",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:InformationContent"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "具有證據"
+      },
+      "rdfs:range": {
+        "@id": "ns1:EvidenceRecord"
+      }
+    },
+    {
+      "@id": "ns1:Event",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "事件或過程"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:Entity"
+        },
+        {
+          "@id": "http://purl.obolibrary.org/obo/BFO_0000003"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"
+      }
+    },
+    {
+      "@id": "ns1:SpatialRegion",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "空間區域"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Entity"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "具有空間範圍的區域；名稱或全景照片本身不是該區域。"
+      }
+    },
+    {
+      "@id": "ns1:claimAbout",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Claim"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "說法所指對象"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-B05",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "只記錄可見外觀與位置，不由標誌推定其他設備品牌。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "出口指示燈"
+      }
+    },
+    {
+      "@id": "ns1:Furniture",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "家具"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "實際桌椅等家具。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-10",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-S03 below REC-C02"
+      }
+    },
+    {
+      "@id": "ns1:Maintenance",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "維修過程"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Event"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "針對設備執行維修或保養的過程。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Light",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Light"
+      }
+    },
+    {
+      "@id": "ns1:Jurisdiction",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法域"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "法律文件適用的司法管轄範圍之識別。"
+      }
+    },
+    {
+      "@id": "ns1:hasPart",
+      "@type": "owl:ObjectProperty",
+      "owl:inverseOf": {
+        "@id": "ns1:partOf"
+      },
+      "rdfs:domain": {
+        "@id": "ns1:Entity"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "包含部分"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      }
+    },
+    {
+      "@id": "ns1:articleOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalArticle"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "隸屬法規版本"
+      },
+      "rdfs:range": {
+        "@id": "ns1:StatuteVersion"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:directPartOf"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/SRC-MODEL",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:comment": "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "建模與辨識規則"
+      }
+    },
+    {
+      "@id": "ns1:Claim",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "有來源的說法"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:InformationContent"
+        },
+        {
+          "@id": "prov:Entity"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-06",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-E03 installedAt REC-S01-Z1"
+      }
+    },
+    {
+      "@id": "ns1:assertedBy",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Claim"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "由…提出"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Agent"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "prov:wasAttributedTo"
+      }
+    },
+    {
+      "@id": "ns1:performedOn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Event"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "作用於設備"
+      },
+      "rdfs:range": {
+        "@id": "ns1:PhysicalObject"
+      }
+    },
+    {
+      "@id": "ns1:hasInstructionVideo",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "有操作說明影片"
+      },
+      "rdfs:range": {
+        "@id": "ns1:VideoContent"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Zone",
+      "rdfs:subClassOf": {
+        "@id": "ns1:ViewRegion"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Fixture",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Fixture"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Source",
+      "rdfs:subClassOf": {
+        "@id": "ns1:EvidenceRecord"
+      }
+    },
+    {
+      "@id": "ns1:TERM-OVEN",
+      "@type": "ns1:TerminologyConcept",
+      "ns1:denotesClass": {
+        "@id": "ns1:Oven"
+      },
+      "skos:altLabel": {
+        "@language": "zh-Hant",
+        "@value": "嵌入式烤箱"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "此專案以烤箱指設備本體，不包含整組周圍櫃體。"
+      },
+      "skos:prefLabel": {
+        "@language": "zh-Hant",
+        "@value": "烤箱"
+      }
+    },
+    {
+      "@id": "ns1:ImageContent",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "圖片內容"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:MediaContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "圖片形式的資訊內容。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/SRC-VISUAL",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "接待廳全景人工視覺盤點"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-E03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "黑色單槽水槽"
+      }
+    },
+    {
+      "@id": "ns1:Light",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "燈具"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Equipment"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "實際照明設備。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C05-D02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "右側抽屜櫃第2層抽屜"
+      }
+    },
+    {
+      "@id": "ns1:01-core",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "通用基礎核心：物件、資訊、空間、事件與部分"
+      },
+      "owl:versionInfo": "1.0.0"
+    },
+    {
+      "@id": "ns1:LegalNorm",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法律規範"
+      },
+      "rdfs:seeAlso": {
+        "@id": "http://www.estrellaproject.org/lkif-core/norm.owl#Norm"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:InformationContent"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "具有適用條件的規範內容；不得把未審核文字當成無條件推論。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-S03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "櫃牆工作檯面"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-O08",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "白色研缽狀器皿"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Surface",
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalSurface"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Appliance",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Appliance"
+      }
+    },
+    {
+      "@id": "ns1:articleNumber",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalArticle"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "條號"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "ns1:basedOnArticle",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalAssessment"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "評估依據條文"
+      },
+      "rdfs:range": {
+        "@id": "ns1:LegalArticle"
+      }
+    },
+    {
+      "@id": "ns1:reviewStatus",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalAssessment"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "審核狀態"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-08",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-E04 adjacentTo REC-E03"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-Z02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "前景島台辨識區"
+      }
+    },
+    {
+      "@id": "ns1:TERM-REFRIGERATOR",
+      "@type": "ns1:TerminologyConcept",
+      "ns1:denotesClass": {
+        "@id": "ns1:Refrigerator"
+      },
+      "skos:altLabel": {
+        "@language": "zh-Hant",
+        "@value": "冷藏設備"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "冰箱類別的術語；類別不等於本場景特定的一台。"
+      },
+      "skos:prefLabel": {
+        "@language": "zh-Hant",
+        "@value": "冰箱"
+      }
+    },
+    {
+      "@id": "ns1:effectiveFrom",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalDocument"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "生效起日"
+      },
+      "rdfs:range": {
+        "@id": "xsd:date"
+      }
+    },
+    {
+      "@id": "ns1:applicabilityConditions",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalNorm"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "適用條件"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "ns1:LegalAssessment",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "法律適用評估"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:Claim"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "針對特定個案、條文版本與條件提出的有來源評估。"
+      }
+    },
+    {
+      "@id": "ns1:hasDesignPrinciple",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:DesignSpecification"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "採用設計理念"
+      },
+      "rdfs:range": {
+        "@id": "ns1:DesignPrinciple"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-S01-Z1",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-MODEL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "島台檯面水槽區"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-09",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-S03 below REC-C01"
+      }
+    },
+    {
+      "@id": "ns1:displayedIn",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:MediaContent"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "在場景展示媒體"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Scene"
+      }
+    },
+    {
+      "@id": "ns1:SurfaceRegion",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "檯面辨識區段"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:ViewRegion"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"
+      }
+    },
+    {
+      "@id": "ns1:effectiveUntil",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalDocument"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "生效迄日"
+      },
+      "rdfs:range": {
+        "@id": "xsd:date"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C05-D01",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "右側抽屜櫃第1層抽屜"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Panel",
+      "rdfs:subClassOf": {
+        "@id": "ns1:Panel"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REL-04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "REC-C03 leftOf REC-E01"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/RetiredIdentifier",
+      "rdfs:subClassOf": {
+        "@id": "ns1:RetiredIdentifierRecord"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/hasUsageVideo",
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:hasInstructionVideo"
+      }
+    },
+    {
+      "@id": "ns1:expressesNorm",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:LegalArticle"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "表達規範"
+      },
+      "rdfs:range": {
+        "@id": "ns1:LegalNorm"
+      }
+    },
+    {
+      "@id": "ns1:referenceFrame",
+      "@type": "owl:DatatypeProperty",
+      "rdfs:domain": {
+        "@id": "ns1:InformationContent"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "位置參考方向"
+      },
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C05-D04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "右側抽屜櫃第4層抽屜"
+      }
+    },
+    {
+      "@id": "ns1:usesConcept",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Entity"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "使用術語概念"
+      },
+      "rdfs:range": {
+        "@id": "ns1:TerminologyConcept"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Image",
+      "rdfs:subClassOf": {
+        "@id": "ns1:ImageContent"
+      }
+    },
+    {
+      "@id": "ns1:DisplayObject",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "實體擺設"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "位於實拍空間中的擺設；不包含影片中的物件。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-B02",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "逐扇／逐片邊界、開啟方式及入口門分類待確認。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "玻璃窗與入口構件"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/SpatialAssertion",
+      "rdfs:subClassOf": {
+        "@id": "ns1:SpatialAssertion"
+      }
+    },
+    {
+      "@id": "ns1:03-terminology",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "術語模組：詞與概念分開"
+      },
+      "owl:versionInfo": "1.0.0"
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-C05-D03",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "右側抽屜櫃第3層抽屜"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/Video",
+      "rdfs:subClassOf": {
+        "@id": "ns1:VideoContent"
+      }
+    },
+    {
+      "@id": "ns1:04-legal",
+      "@type": "owl:Ontology",
+      "dcterms:title": {
+        "@language": "zh-Hant",
+        "@value": "法律領域框架：不含具體法律判斷"
+      },
+      "owl:versionInfo": "1.0.0",
+      "rdfs:seeAlso": {
+        "@id": "https://github.com/RinkeHoekstra/lkif-core"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-S04",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "櫃牆背板"
+      }
+    },
+    {
+      "@id": "ns1:directPartOf",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:Entity"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "直接隸屬於"
+      },
+      "rdfs:range": {
+        "@id": "ns1:Entity"
+      },
+      "rdfs:subPropertyOf": {
+        "@id": "ns1:partOf"
+      }
+    },
+    {
+      "@id": "ns1:Panel",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "面板"
+      },
+      "rdfs:subClassOf": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "用途可能尚未確認的實體面板，不自動推定為櫃門。"
+      }
+    },
+    {
+      "@id": "ns1:adoptsDesign",
+      "@type": "owl:ObjectProperty",
+      "rdfs:domain": {
+        "@id": "ns1:PhysicalObject"
+      },
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "採用設計"
+      },
+      "rdfs:range": {
+        "@id": "ns1:DesignSpecification"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/PENDING-C09",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "後方淺色櫃組"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/SRC-USER",
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-USER"
+      },
+      "rdfs:comment": "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "使用者確認的媒體與物件對應"
+      }
+    },
+    {
+      "@id": "ns1:Agent",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "行動者"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "ns1:Entity"
+        },
+        {
+          "@id": "prov:Agent"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "對活動或資訊負責的人、組織或其他行動者。"
+      }
+    },
+    {
+      "@id": "ns1:TerminologyConcept",
+      "@type": "owl:Class",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "術語概念"
+      },
+      "rdfs:subClassOf": [
+        {
+          "@id": "skos:Concept"
+        },
+        {
+          "@id": "ns1:InformationContent"
+        }
+      ],
+      "skos:definition": {
+        "@language": "zh-Hant",
+        "@value": "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"
+      }
+    },
+    {
+      "@id": "https://example.org/taya-reception/REC-E01",
+      "@type": "ns1:Oven",
+      "dcterms:alternative": "REC-C06：已撤回的重複盤點編號",
+      "dcterms:identifier": "REC-E01",
+      "ns1:usesConcept": {
+        "@id": "ns1:TERM-OVEN"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "https://example.org/taya-reception/SRC-VISUAL"
+      },
+      "rdfs:comment": "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。",
+      "rdfs:label": {
+        "@language": "zh-Hant",
+        "@value": "嵌入式烤箱"
+      }
+    }
+  ]
+}

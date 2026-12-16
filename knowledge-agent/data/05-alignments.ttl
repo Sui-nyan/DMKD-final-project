@@ -1,0 +1,36 @@
+@prefix bot: <https://w3id.org/bot#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+taya:05-alignments a owl:Ontology ;
+    dcterms:title "外部本體對應：部分引用而非整套相容宣告"@zh-Hant ;
+    rdfs:comment "只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+taya:Agent rdfs:subClassOf prov:Agent .
+
+taya:BuildingZone rdfs:subClassOf bot:Zone .
+
+taya:Claim rdfs:subClassOf prov:Entity .
+
+taya:Event rdfs:subClassOf obo:BFO_0000003 .
+
+taya:EvidenceRecord rdfs:subClassOf prov:Entity .
+
+taya:InformationContent rdfs:subClassOf obo:IAO_0000030,
+        prov:Entity .
+
+taya:Organization rdfs:subClassOf prov:Organization .
+
+taya:PhysicalObject rdfs:subClassOf obo:BFO_0000040 .
+
+taya:RoomSpace rdfs:subClassOf bot:Space .
+
+taya:assertedBy rdfs:subPropertyOf prov:wasAttributedTo .
+
+taya:supportedByDocument rdfs:subPropertyOf prov:wasDerivedFrom .
+

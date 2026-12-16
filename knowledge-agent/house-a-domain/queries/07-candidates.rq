@@ -1,0 +1,4 @@
+PREFIX dom: <https://example.org/taya/domain/>
+PREFIX a: <https://example.org/taya/house-a/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT ?object ?label WHERE { ?obs dom:observedInScene a:A-SC01 ; dom:observedObject ?object . ?object dom:alias "置物櫃"@zh-Hant ; rdfs:label ?label . }

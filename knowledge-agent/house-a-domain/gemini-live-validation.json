@@ -1,0 +1,11 @@
+{
+  "checkedAt": "2026-12-14T04:04:13.831858+00:00",
+  "provider": "gemini",
+  "model": "gemini-4-hydrogen",
+  "actualApiCallSucceeded": true,
+  "credentialsStoredInReport": false,
+  "navigationQuestion": "這個房間怎麼沒有烤箱",
+  "navigationStatus": "scene_navigation",
+  "ragRegressionChecks": 35,
+  "serviceNote": "Launch START-BACKGROUND.ps1 from the user local PowerShell; assistant tool processes are temporary."
+}

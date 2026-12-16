@@ -1,0 +1,182 @@
+{
+  "cases": [
+    {
+      "question": "接待廳的「整合式冰箱」尺寸和容量各是多少？",
+      "validatedPlan": {
+        "intent": "facts",
+        "target_type": "refrigerator",
+        "target_text": "整合式冰箱",
+        "reference_type": "object",
+        "reference_text": "接待廳",
+        "relation": "near",
+        "position": "none",
+        "fields": [
+          "dimensions",
+          "storage"
+        ],
+        "use_previous": false,
+        "clarification": "",
+        "operation": "new_task",
+        "candidate_ids": []
+      },
+      "metadata": {
+        "used": true,
+        "provider": "gemini",
+        "role": "query_understanding",
+        "model": "gemini-3.5-flash-lite",
+        "attemptCount": 2,
+        "elapsedMs": 14728,
+        "timeoutSeconds": 30,
+        "usage": {
+          "promptTokenCount": 692,
+          "candidatesTokenCount": 124,
+          "totalTokenCount": 816
+        }
+      },
+      "rawPlan": {
+        "intent": "facts",
+        "target_type": "refrigerator",
+        "target_text": "整合式冰箱",
+        "reference_type": "object",
+        "reference_text": "接待廳",
+        "relation": "near",
+        "position": "none",
+        "fields": [
+          "dimensions",
+          "storage"
+        ],
+        "use_previous": false,
+        "clarification": "",
+        "operation": "new_task",
+        "candidate_ids": []
+      }
+    },
+    {
+      "question": "接待廳「四層抽屜模組」最下面那一層抽屜可以放得下鑄鐵鍋嗎？承重多少？",
+      "validatedPlan": null,
+      "metadata": {
+        "used": false,
+        "provider": "gemini",
+        "role": "query_understanding",
+        "reason": "planner_invalid_output",
+        "failureKind": "invalid_output",
+        "retryable": true
+      },
+      "rawPlan": {
+        "intent": "facts",
+        "target_type": "drawer",
+        "target_text": "四層抽屜模組",
+        "reference_type": "object",
+        "reference_text": "接待廳",
+        "relation": "none",
+        "position": "lower",
+        "fields": [
+          "loadLimit",
+          "suitableContents",
+          "dimensions"
+        ],
+        "use_previous": false,
+        "clarification": "",
+        "operation": "new_task",
+        "candidate_ids": []
+      },
+      "validationError": "Reference without relation"
+    }
+  ],
+  "facts": {
+    "REC-FR01": [
+      {
+        "field": "backgroundKnowledge",
+        "value": "底部踢腳板與頂部有隱形散熱風道；運轉噪音低於36dB；重型滑軌鉸鏈；櫃牆零縫隙融合。估價不含外覆門板。",
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "dimensions",
+        "value": {
+          "measurementText": "60×55×178 cm；歐規門片全嵌式",
+          "basis": "userConfirmedDescribedDimensions",
+          "measurementUnit": "cm",
+          "widthCm": 60.0,
+          "depthCm": 55.0,
+          "heightCm": 178.0
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "storage",
+        "value": {
+          "capacityText": "約260–280L；冷藏190L＋冷凍75L",
+          "capacityBasis": "userAttestedNotComputed",
+          "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      }
+    ],
+    "REC-C07": [
+      {
+        "field": "storage",
+        "value": {
+          "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+          "capacityBasis": "userAttestedNotComputed",
+          "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "dimensions",
+        "value": {
+          "measurementText": "30×60×218 cm；窄身側拉高櫃",
+          "basis": "userConfirmedDescribedDimensions",
+          "measurementUnit": "cm",
+          "widthCm": 30.0,
+          "depthCm": 60.0,
+          "heightCm": 218.0
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "backgroundKnowledge",
+        "value": "含德國Kesseböhmer聯動五金；拉門時乾貨與調味品滑出，兩側取物，利用深櫃空間。",
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      }
+    ],
+    "REC-C05-D04": [
+      {
+        "field": "dimensions",
+        "value": {
+          "measurementText": "內徑84×50×26 cm",
+          "basis": "userConfirmedInnerDimensions",
+          "measurementUnit": "cm",
+          "innerWidthCm": 84.0,
+          "innerDepthCm": 50.0,
+          "innerHeightCm": 26.0
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "backgroundKnowledge",
+        "value": "價格包含於REC-C05；重載滑軌及底部加強支撐桿；提供內容稱放4個Le Creuset鑄鐵鍋仍滑順。",
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      },
+      {
+        "field": "storage",
+        "value": {
+          "capacityText": "約110L；承重65–70kg；鑄鐵鍋、電鍋或成箱氣泡水",
+          "capacityBasis": "userAttestedNotComputed",
+          "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
+        },
+        "status": "confirmed",
+        "sourceId": "SRC-A-USER-RECEPTION-20261214"
+      }
+    ]
+  },
+  "note": "Fresh requests do not recover original failed model response; errors may vary between calls."
+}

@@ -1,0 +1,7 @@
+{
+  "01-core.ttl": "cd8e50033a9afecb441958c31beabc305c4706cceded75e2897154b7eb4c6ef3",
+  "02-building-equipment.ttl": "fa8d424d4442a8bf575bf3b55fb0de0773e40910d817398286811ee66b3fbcbb",
+  "03-terminology.ttl": "7c9613912b245d7213b5a6cfd6f41971fc2102e48fc8158107867bae5865d75c",
+  "04-legal.ttl": "d436b2ced4d3a9ac1441ff9cec1fc1bcd3dbcdb520dcb470fd1ddcdd4ae73e95",
+  "05-alignments.ttl": "d7c99601986ff4c46993d0b7dc64febc8c0644c2ed28a320cf4ebe4d8cbe2cfa"
+}

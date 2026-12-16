@@ -11,24 +11,7 @@ import { useTranslations } from "next-intl";
 import type { AppLocale } from "@/i18n/routing";
 import type { ToolHousingOption } from "@/lib/agent/tools/schemas";
 
-function pickLocalizedText(
-  value: ToolHousingOption["title"],
-  locale: AppLocale,
-) {
-  if (typeof value === "string") {
-    return value;
-  }
-
-  const order = locale === "zh-TW" ? ["zh-TW", "en"] : ["en", "zh-TW"];
-  for (const key of order) {
-    const text = value[key];
-    if (text) {
-      return text;
-    }
-  }
-
-  return Object.values(value)[0] ?? "";
-}
+import { pickLocalizedText } from "./localized-text";
 
 function formatPrice(
   price: ToolHousingOption["price"],
@@ -39,14 +22,16 @@ function formatPrice(
     return null;
   }
 
-  const formatted = new Intl.NumberFormat(
-    locale === "zh-TW" ? "zh-TW" : "en-US",
-    {
-      style: "currency",
-      currency: price.currency || "TWD",
-      maximumFractionDigits: 0,
-    },
-  ).format(price.amount);
+  const currency = price.currency || "TWD";
+  // zh-TW formats TWD as a bare "$", which reads as USD; en-US gives NT$.
+  const formatLocale =
+    locale === "zh-TW" && currency !== "TWD" ? "zh-TW" : "en-US";
+
+  const formatted = new Intl.NumberFormat(formatLocale, {
+    style: "currency",
+    currency,
+    maximumFractionDigits: 0,
+  }).format(price.amount);
 
   return price.period === "month" ? `${formatted} ${perMonthLabel}` : formatted;
 }

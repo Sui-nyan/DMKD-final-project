@@ -1,0 +1,130 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix taya: <https://example.org/taya/ontology/> .
+
+taya:02-building-equipment a owl:Ontology ;
+    dcterms:title "建築空間與廚具領域模組"@zh-Hant ;
+    owl:versionInfo "1.0.0" .
+
+taya:CabinetUnit a owl:Class ;
+    rdfs:label "櫃體辨識單元"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"@zh-Hant .
+
+taya:DisplayObject a owl:Class ;
+    rdfs:label "實體擺設"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "位於實拍空間中的擺設；不包含影片中的物件。"@zh-Hant .
+
+taya:Drawer a owl:Class ;
+    rdfs:label "抽屜"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"@zh-Hant .
+
+taya:Fixture a owl:Class ;
+    rdfs:label "固定配備"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "水槽、水龍頭等實體配備。"@zh-Hant .
+
+taya:Furniture a owl:Class ;
+    rdfs:label "家具"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "實際桌椅等家具。"@zh-Hant .
+
+taya:Installation a owl:Class ;
+    rdfs:label "安裝過程"@zh-Hant ;
+    rdfs:subClassOf taya:Event ;
+    skos:definition "將設備安裝至特定位置的過程。"@zh-Hant .
+
+taya:Light a owl:Class ;
+    rdfs:label "燈具"@zh-Hant ;
+    rdfs:subClassOf taya:Equipment ;
+    skos:definition "實際照明設備。"@zh-Hant .
+
+taya:Maintenance a owl:Class ;
+    rdfs:label "維修過程"@zh-Hant ;
+    rdfs:subClassOf taya:Event ;
+    skos:definition "針對設備執行維修或保養的過程。"@zh-Hant .
+
+taya:Oven a owl:Class ;
+    rdfs:label "烤箱"@zh-Hant ;
+    rdfs:subClassOf taya:Appliance ;
+    skos:definition "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"@zh-Hant .
+
+taya:Panel a owl:Class ;
+    rdfs:label "面板"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "用途可能尚未確認的實體面板，不自動推定為櫃門。"@zh-Hant .
+
+taya:PhysicalSurface a owl:Class ;
+    rdfs:label "實體表面或表面部件"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"@zh-Hant .
+
+taya:Refrigerator a owl:Class ;
+    rdfs:label "冰箱"@zh-Hant ;
+    rdfs:subClassOf taya:Appliance ;
+    skos:definition "冰箱類型；個別設備以穩定 ID 識別。"@zh-Hant .
+
+taya:RoomSpace a owl:Class ;
+    rdfs:label "實際室內空間"@zh-Hant ;
+    rdfs:subClassOf taya:BuildingZone ;
+    skos:definition "經辨識的實際室內空間；一個空間可被多個場景拍到。"@zh-Hant .
+
+taya:Sign a owl:Class ;
+    rdfs:label "實體標示"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "實拍場景中的實體字樣或標示，不包含疊加媒體。"@zh-Hant .
+
+taya:SpatialAssertion a owl:Class ;
+    rdfs:label "有參考方向的位置說明"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "記錄左右等視角相依關係；不直接當成全域幾何事實。"@zh-Hant .
+
+taya:SurfaceRegion a owl:Class ;
+    rdfs:label "檯面辨識區段"@zh-Hant ;
+    rdfs:subClassOf taya:ViewRegion ;
+    skos:definition "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"@zh-Hant .
+
+taya:adoptsDesign a owl:ObjectProperty ;
+    rdfs:label "採用設計"@zh-Hant ;
+    rdfs:domain taya:PhysicalObject ;
+    rdfs:range taya:DesignSpecification .
+
+taya:hasDesignPrinciple a owl:ObjectProperty ;
+    rdfs:label "採用設計理念"@zh-Hant ;
+    rdfs:domain taya:DesignSpecification ;
+    rdfs:range taya:DesignPrinciple .
+
+taya:performedOn a owl:ObjectProperty ;
+    rdfs:label "作用於設備"@zh-Hant ;
+    rdfs:domain taya:Event ;
+    rdfs:range taya:PhysicalObject .
+
+taya:BuildingZone a owl:Class ;
+    rdfs:label "實際建築區域"@zh-Hant ;
+    rdfs:subClassOf taya:SpatialRegion ;
+    skos:definition "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"@zh-Hant .
+
+taya:DesignPrinciple a owl:Class ;
+    rdfs:label "設計理念"@zh-Hant ;
+    rdfs:subClassOf taya:InformationContent ;
+    skos:definition "可被品牌或設計方案引用的設計原則內容；須有來源。"@zh-Hant .
+
+taya:Appliance a owl:Class ;
+    rdfs:label "家電"@zh-Hant ;
+    rdfs:subClassOf taya:Equipment ;
+    skos:definition "具有特定使用功能的家電設備。"@zh-Hant .
+
+taya:DesignSpecification a owl:Class ;
+    rdfs:label "設計說明"@zh-Hant ;
+    rdfs:subClassOf taya:Document ;
+    skos:definition "描述具體設計及理由的文件內容。"@zh-Hant .
+
+taya:Equipment a owl:Class ;
+    rdfs:label "設備"@zh-Hant ;
+    rdfs:subClassOf taya:PhysicalObject ;
+    skos:definition "空間中可獨立辨識的實體設備。"@zh-Hant .
+

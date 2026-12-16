@@ -1,0 +1,633 @@
+@prefix kg: <https://example.org/taya-reception/> .
+
+kg:SRC-VISUAL a kg:Source ;
+  kg:label "接待廳全景人工視覺盤點" ;
+  kg:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  kg:note "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> .
+
+kg:SRC-USER a kg:Source ;
+  kg:label "使用者確認的媒體與物件對應" ;
+  kg:note "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" ;
+  kg:source <https://example.org/taya-reception/SRC-USER> .
+
+kg:SRC-MODEL a kg:Source ;
+  kg:label "建模與辨識規則" ;
+  kg:note "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REC-SCENE01 a kg:Scene ;
+  kg:label "接待廳" ;
+  kg:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:note "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" .
+
+kg:REC-Z01 a kg:Zone ;
+  kg:label "灰色櫃牆辨識區" ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> ;
+  kg:note "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" .
+
+kg:REC-Z02 a kg:Zone ;
+  kg:label "前景島台辨識區" ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REC-Z03 a kg:Zone ;
+  kg:label "後方接待與桌椅可見區" ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REC-FR01 a kg:Appliance ;
+  kg:label "檯面左側整合式冰箱" ;
+  kg:anchor "灰色櫃牆檯面左側" ;
+  kg:aliases "冰箱" ;
+  kg:aliases "整合式冰箱" ;
+  kg:aliases "左側高櫃" ;
+  kg:status "userConfirmed" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-USER> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:hasUsageVideo <https://example.org/taya-reception/REC-V01> ;
+  kg:note "不因外觀為灰色門板而歸為一般置物櫃。" .
+
+kg:REC-C01 a kg:CabinetUnit ;
+  kg:label "檯面上方靠冰箱上櫃單元" ;
+  kg:anchor "面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "上櫃" ;
+  kg:aliases "靠冰箱上櫃" ;
+  kg:status "boundaryProvisional" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" .
+
+kg:REC-C02 a kg:CabinetUnit ;
+  kg:label "檯面上方中央上櫃單元" ;
+  kg:anchor "面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "上櫃" ;
+  kg:aliases "中央上櫃" ;
+  kg:status "boundaryProvisional" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" .
+
+kg:REC-C03 a kg:CabinetUnit ;
+  kg:label "檯面上方靠烤箱上櫃單元" ;
+  kg:anchor "面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "上櫃" ;
+  kg:aliases "靠烤箱上櫃" ;
+  kg:status "boundaryProvisional" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" .
+
+kg:REC-C04 a kg:CabinetUnit ;
+  kg:label "檯面下方左側櫃模組" ;
+  kg:anchor "靠冰箱的下櫃模組" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "下櫃" ;
+  kg:aliases "左側下櫃" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> .
+
+kg:REC-C05 a kg:CabinetUnit ;
+  kg:label "檯面下方右側四層抽屜模組" ;
+  kg:anchor "靠烤箱的下櫃模組" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "抽屜櫃" ;
+  kg:aliases "四層抽屜櫃" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:note "四片可見抽屜面板；容量與開啟機構未確認。" .
+
+kg:REC-C07 a kg:CabinetUnit ;
+  kg:label "烤箱旁收納高櫃" ;
+  kg:anchor "烤箱右側窄高櫃" ;
+  kg:aliases "置物櫃" ;
+  kg:aliases "櫃子" ;
+  kg:aliases "高櫃" ;
+  kg:aliases "收納高櫃" ;
+  kg:aliases "拉籃櫃" ;
+  kg:status "userConfirmed" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-USER> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:hasUsageVideo <https://example.org/taya-reception/REC-V02> .
+
+kg:REC-C04-D01 a kg:Drawer ;
+  kg:label "左側下櫃上方淺抽" ;
+  kg:anchor "REC-C04 上方" ;
+  kg:aliases "抽屜" ;
+  kg:aliases "淺抽" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C04> .
+
+kg:REC-C04-P01 a kg:Panel ;
+  kg:label "左側下櫃下方大面板" ;
+  kg:anchor "REC-C04 下方" ;
+  kg:aliases "下方面板" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C04> ;
+  kg:note "尚不能確認是門、抽面或其他面板。" .
+
+kg:REC-C05-D01 a kg:Drawer ;
+  kg:label "右側抽屜櫃第1層抽屜" ;
+  kg:anchor "REC-C05 由上到下第1層" ;
+  kg:aliases "抽屜" ;
+  kg:aliases "第1層抽屜" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C05> ;
+  kg:order 1 .
+
+kg:REC-C05-D02 a kg:Drawer ;
+  kg:label "右側抽屜櫃第2層抽屜" ;
+  kg:anchor "REC-C05 由上到下第2層" ;
+  kg:aliases "抽屜" ;
+  kg:aliases "第2層抽屜" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C05> ;
+  kg:order 2 .
+
+kg:REC-C05-D03 a kg:Drawer ;
+  kg:label "右側抽屜櫃第3層抽屜" ;
+  kg:anchor "REC-C05 由上到下第3層" ;
+  kg:aliases "抽屜" ;
+  kg:aliases "第3層抽屜" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C05> ;
+  kg:order 3 .
+
+kg:REC-C05-D04 a kg:Drawer ;
+  kg:label "右側抽屜櫃第4層抽屜" ;
+  kg:anchor "REC-C05 由上到下第4層" ;
+  kg:aliases "抽屜" ;
+  kg:aliases "第4層抽屜" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:partOf <https://example.org/taya-reception/REC-C05> ;
+  kg:order 4 .
+
+kg:REC-E01 a kg:Appliance ;
+  kg:label "嵌入式烤箱" ;
+  kg:anchor "櫃牆工作檯面右側，收納高櫃左側" ;
+  kg:aliases "烤箱" ;
+  kg:aliases "嵌入式烤箱" ;
+  kg:aliases "原稱烤箱嵌櫃" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> ;
+  kg:note "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" .
+
+kg:REC-E02 a kg:Appliance ;
+  kg:label "黑色玻璃爐面" ;
+  kg:anchor "島台靠金屬鍋的一端" ;
+  kg:aliases "爐子" ;
+  kg:aliases "爐面" ;
+  kg:aliases "爐具" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z02> ;
+  kg:note "未確認為電磁爐或其他加熱技術。" .
+
+kg:REC-E03 a kg:Fixture ;
+  kg:label "黑色單槽水槽" ;
+  kg:anchor "島台靠高彈簧式水龍頭的一端" ;
+  kg:aliases "水槽" ;
+  kg:aliases "洗碗槽" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z02> .
+
+kg:REC-E04 a kg:Fixture ;
+  kg:label "高彈簧式水龍頭" ;
+  kg:anchor "黑色水槽旁" ;
+  kg:aliases "水龍頭" ;
+  kg:aliases "龍頭" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z02> .
+
+kg:REC-S01 a kg:Surface ;
+  kg:label "島台檯面" ;
+  kg:anchor "連接水槽區與爐面區的白底深色紋路檯面" ;
+  kg:aliases "檯面" ;
+  kg:aliases "島台檯面" ;
+  kg:aliases "水槽端檯面" ;
+  kg:aliases "爐面端檯面" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z02> ;
+  kg:note "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" .
+
+kg:REC-S03 a kg:Surface ;
+  kg:label "櫃牆工作檯面" ;
+  kg:anchor "三個上櫃下方" ;
+  kg:aliases "櫃牆工作檯面" ;
+  kg:aliases "檯面" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> .
+
+kg:REC-S04 a kg:Surface ;
+  kg:label "櫃牆背板" ;
+  kg:anchor "櫃牆工作檯面後方" ;
+  kg:aliases "櫃牆背板" ;
+  kg:aliases "背板" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z01> .
+
+kg:REC-F01 a kg:Furniture ;
+  kg:label "接待檯" ;
+  kg:anchor "Beckermann 字樣附近的紋路立面" ;
+  kg:aliases "接待台" ;
+  kg:aliases "接待檯" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z03> .
+
+kg:REC-F02 a kg:Furniture ;
+  kg:label "後方桌子" ;
+  kg:anchor "冰箱使用影片後方可見的實體桌面" ;
+  kg:aliases "桌子" ;
+  kg:aliases "桌面" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:zone <https://example.org/taya-reception/REC-Z03> .
+
+kg:REC-O01 a kg:DisplayObject ;
+  kg:label "有蓋金屬鍋" ;
+  kg:anchor "爐面上" ;
+  kg:aliases "鍋子" ;
+  kg:aliases "鍋" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-E02> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O02 a kg:DisplayObject ;
+  kg:label "白色壺形花器" ;
+  kg:anchor "島台中段" ;
+  kg:aliases "花瓶" ;
+  kg:aliases "花器" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S01> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O03 a kg:DisplayObject ;
+  kg:label "插花擺飾" ;
+  kg:anchor "白色花器內" ;
+  kg:aliases "花" ;
+  kg:aliases "插花" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-O02> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O04 a kg:DisplayObject ;
+  kg:label "透明圓筒容器" ;
+  kg:anchor "白色花器旁" ;
+  kg:aliases "透明容器" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S01> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O06 a kg:DisplayObject ;
+  kg:label "BOSCH 服務資訊立牌" ;
+  kg:anchor "島台上靠花器" ;
+  kg:aliases "立牌" ;
+  kg:aliases "服務資訊牌" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S01> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O08 a kg:DisplayObject ;
+  kg:label "白色研缽狀器皿" ;
+  kg:anchor "櫃牆檯面書籍旁" ;
+  kg:aliases "白色器皿" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S03> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O09 a kg:DisplayObject ;
+  kg:label "紅白資訊展示牌一" ;
+  kg:anchor "櫃牆檯面中央，靠冰箱側" ;
+  kg:aliases "資訊牌" ;
+  kg:aliases "展示牌" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S03> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O10 a kg:DisplayObject ;
+  kg:label "紅白資訊展示牌二" ;
+  kg:anchor "櫃牆檯面中央，靠烤箱側" ;
+  kg:aliases "資訊牌" ;
+  kg:aliases "展示牌" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S03> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O11 a kg:DisplayObject ;
+  kg:label "藍白資訊展示牌" ;
+  kg:anchor "櫃牆檯面右側" ;
+  kg:aliases "資訊牌" ;
+  kg:aliases "展示牌" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S03> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-O12 a kg:DisplayObject ;
+  kg:label "金屬色裝飾物" ;
+  kg:anchor "藍白資訊牌旁" ;
+  kg:aliases "裝飾物" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:placedOn <https://example.org/taya-reception/REC-S03> ;
+  kg:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+kg:REC-B01 a kg:Sign ;
+  kg:label "Beckermann 品牌字樣" ;
+  kg:anchor "接待檯後方白色立面" ;
+  kg:aliases "品牌字樣" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" .
+
+kg:REC-B05 a kg:Sign ;
+  kg:label "出口指示燈" ;
+  kg:anchor "天花附近" ;
+  kg:aliases "出口燈" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" .
+
+kg:REC-B07 a kg:Surface ;
+  kg:label "地坪" ;
+  kg:anchor "場景地面" ;
+  kg:aliases "地板" ;
+  kg:aliases "地坪" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" .
+
+kg:REC-B08 a kg:Light ;
+  kg:label "透明裝飾吊燈" ;
+  kg:anchor "島台上方天花" ;
+  kg:aliases "吊燈" ;
+  kg:aliases "燈" ;
+  kg:status "visuallyObserved" ;
+  kg:visibleIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" .
+
+kg:PENDING-C08 a kg:InventoryTask ;
+  kg:label "水槽島台下部" ;
+  kg:note "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-C09 a kg:InventoryTask ;
+  kg:label "後方淺色櫃組" ;
+  kg:note "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-F03 a kg:InventoryTask ;
+  kg:label "後方座椅" ;
+  kg:note "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-O05 a kg:InventoryTask ;
+  kg:label "實體有蓋透明展示罐" ;
+  kg:note "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-O07 a kg:InventoryTask ;
+  kg:label "櫃牆檯面書籍" ;
+  kg:note "須逐本近照辨識，尚不提供虛構的單本 ID。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-B02 a kg:InventoryTask ;
+  kg:label "玻璃窗與入口構件" ;
+  kg:note "逐扇／逐片邊界、開啟方式及入口門分類待確認。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-B03 a kg:InventoryTask ;
+  kg:label "上櫃下方條形照明" ;
+  kg:note "各段應逐一定位，不能當成同一盞燈。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-B04 a kg:InventoryTask ;
+  kg:label "天花其他照明" ;
+  kg:note "逐盞定位與總數待確認。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:PENDING-B06 a kg:InventoryTask ;
+  kg:label "天花長條格柵" ;
+  kg:note "逐段定位與用途待確認。" ;
+  kg:status "needsReview" ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:scene <https://example.org/taya-reception/REC-SCENE01> .
+
+kg:REC-V01 a kg:Video ;
+  kg:label "整合式冰箱使用影片" ;
+  kg:about <https://example.org/taya-reception/REC-FR01> ;
+  kg:displayedIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:anchor "面向櫃牆，冰箱左側" ;
+  kg:source <https://example.org/taya-reception/SRC-USER> ;
+  kg:status "userConfirmed" ;
+  kg:note "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" .
+
+kg:REC-V02 a kg:Video ;
+  kg:label "收納高櫃使用影片" ;
+  kg:about <https://example.org/taya-reception/REC-C07> ;
+  kg:displayedIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:anchor "面向櫃牆，收納高櫃右側" ;
+  kg:source <https://example.org/taya-reception/SRC-USER> ;
+  kg:status "userConfirmed" ;
+  kg:note "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" .
+
+kg:REC-M01 a kg:Image ;
+  kg:label "大雅廚具聯繫方式照片" ;
+  kg:displayedIn <https://example.org/taya-reception/REC-SCENE01> ;
+  kg:source <https://example.org/taya-reception/SRC-USER> ;
+  kg:status "userConfirmed" ;
+  kg:anchor "接待檯附近照片熱點" ;
+  kg:note "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" .
+
+kg:LEGACY-C06 a kg:RetiredIdentifier ;
+  kg:label "舊盤點 REC-C06" ;
+  kg:legacyId "REC-C06" ;
+  kg:replacedBy <https://example.org/taya-reception/REC-E01> ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> ;
+  kg:note "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" .
+
+kg:LEGACY-S02 a kg:RetiredIdentifier ;
+  kg:label "舊盤點 REC-S02" ;
+  kg:legacyId "REC-S02" ;
+  kg:replacedBy <https://example.org/taya-reception/REC-S01> ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REC-S01-Z1 a kg:SurfaceRegion ;
+  kg:label "島台檯面水槽區" ;
+  kg:partOf <https://example.org/taya-reception/REC-S01> ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REC-S01-Z2 a kg:SurfaceRegion ;
+  kg:label "島台檯面爐面區" ;
+  kg:partOf <https://example.org/taya-reception/REC-S01> ;
+  kg:source <https://example.org/taya-reception/SRC-MODEL> .
+
+kg:REL-01 a kg:SpatialAssertion ;
+  kg:label "REC-FR01 leftOf REC-C01" ;
+  kg:subject <https://example.org/taya-reception/REC-FR01> ;
+  kg:predicate "leftOf" ;
+  kg:object <https://example.org/taya-reception/REC-C01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-02 a kg:SpatialAssertion ;
+  kg:label "REC-C01 leftOf REC-C02" ;
+  kg:subject <https://example.org/taya-reception/REC-C01> ;
+  kg:predicate "leftOf" ;
+  kg:object <https://example.org/taya-reception/REC-C02> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-03 a kg:SpatialAssertion ;
+  kg:label "REC-C02 leftOf REC-C03" ;
+  kg:subject <https://example.org/taya-reception/REC-C02> ;
+  kg:predicate "leftOf" ;
+  kg:object <https://example.org/taya-reception/REC-C03> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-04 a kg:SpatialAssertion ;
+  kg:label "REC-C03 leftOf REC-E01" ;
+  kg:subject <https://example.org/taya-reception/REC-C03> ;
+  kg:predicate "leftOf" ;
+  kg:object <https://example.org/taya-reception/REC-E01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-05 a kg:SpatialAssertion ;
+  kg:label "REC-E01 leftOf REC-C07" ;
+  kg:subject <https://example.org/taya-reception/REC-E01> ;
+  kg:predicate "leftOf" ;
+  kg:object <https://example.org/taya-reception/REC-C07> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-06 a kg:SpatialAssertion ;
+  kg:label "REC-E03 installedAt REC-S01-Z1" ;
+  kg:subject <https://example.org/taya-reception/REC-E03> ;
+  kg:predicate "installedAt" ;
+  kg:object <https://example.org/taya-reception/REC-S01-Z1> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-07 a kg:SpatialAssertion ;
+  kg:label "REC-E02 installedAt REC-S01-Z2" ;
+  kg:subject <https://example.org/taya-reception/REC-E02> ;
+  kg:predicate "installedAt" ;
+  kg:object <https://example.org/taya-reception/REC-S01-Z2> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-08 a kg:SpatialAssertion ;
+  kg:label "REC-E04 adjacentTo REC-E03" ;
+  kg:subject <https://example.org/taya-reception/REC-E04> ;
+  kg:predicate "adjacentTo" ;
+  kg:object <https://example.org/taya-reception/REC-E03> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-09 a kg:SpatialAssertion ;
+  kg:label "REC-S03 below REC-C01" ;
+  kg:subject <https://example.org/taya-reception/REC-S03> ;
+  kg:predicate "below" ;
+  kg:object <https://example.org/taya-reception/REC-C01> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-10 a kg:SpatialAssertion ;
+  kg:label "REC-S03 below REC-C02" ;
+  kg:subject <https://example.org/taya-reception/REC-S03> ;
+  kg:predicate "below" ;
+  kg:object <https://example.org/taya-reception/REC-C02> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+kg:REL-11 a kg:SpatialAssertion ;
+  kg:label "REC-S03 below REC-C03" ;
+  kg:subject <https://example.org/taya-reception/REC-S03> ;
+  kg:predicate "below" ;
+  kg:object <https://example.org/taya-reception/REC-C03> ;
+  kg:source <https://example.org/taya-reception/SRC-VISUAL> ;
+  kg:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .

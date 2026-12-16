@@ -1,0 +1,4 @@
+{
+  "folders": [{"name": "大雅 KG｜目前整合版本", "path": "."}],
+  "settings": {"files.encoding": "utf8", "python.analysis.extraPaths": ["./house-a-domain", "../.kg-deps"]}
+}

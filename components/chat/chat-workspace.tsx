@@ -1,61 +1,75 @@
 "use client";
 
-import { useChat } from "@ai-sdk/react";
-import Alert from "@mui/material/Alert";
-import Button from "@mui/material/Button";
+import { useEffect, useState, useSyncExternalStore } from "react";
 import Paper from "@mui/material/Paper";
-import Stack from "@mui/material/Stack";
-import Typography from "@mui/material/Typography";
-import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
+import { withLocalePath } from "@/lib/kg/showrooms";
 
-import { ChatComposer } from "./chat-composer";
-import { ChatHeader } from "./chat-header";
-import { MessageList } from "./message-list";
+import { ChatConversation, type ChatLocation } from "./chat-conversation";
+import {
+  createChatId,
+  getActiveChatId,
+  isValidChatId,
+  setActiveChatId,
+} from "./chat-persistence";
 
 export type ChatWorkspaceProps = {
   locale: AppLocale;
+  initialChatId?: string;
 };
 
-export function ChatWorkspace({ locale }: ChatWorkspaceProps) {
-  const t = useTranslations("Chat");
-  const {
-    messages,
-    sendMessage,
-    status,
-    error,
-    regenerate,
-    stop,
-    clearError,
-    setMessages,
-  } = useChat();
+const subscribeHydration = () => () => {};
+const getClientSnapshot = () => true;
+const getServerSnapshot = () => false;
 
-  const isBusy = status === "submitted" || status === "streaming";
+const DISCOVERY_LOCATION: ChatLocation = { surface: "discovery" };
 
-  const handleSend = (text: string) => {
-    const trimmed = text.trim();
-    if (!trimmed || isBusy) {
-      return;
+export function ChatWorkspace(props: ChatWorkspaceProps) {
+  const hydrated = useSyncExternalStore(
+    subscribeHydration,
+    getClientSnapshot,
+    getServerSnapshot,
+  );
+
+  if (!hydrated) {
+    return (
+      <Paper
+        variant="outlined"
+        sx={{
+          flex: 1,
+          minHeight: 0,
+          borderRadius: 4,
+          boxShadow: 1,
+          p: 3,
+        }}
+        aria-busy="true"
+      />
+    );
+  }
+
+  return <ChatWorkspaceClient {...props} />;
+}
+
+function ChatWorkspaceClient({ locale, initialChatId }: ChatWorkspaceProps) {
+  const [chatId, setChatId] = useState(() => {
+    if (isValidChatId(initialChatId)) {
+      return initialChatId;
     }
+    return getActiveChatId() ?? createChatId();
+  });
 
-    void sendMessage({ text: trimmed }, { body: { locale } });
-  };
+  useEffect(() => {
+    setActiveChatId(chatId);
+  }, [chatId]);
 
-  const handleNewConversation = () => {
-    if (isBusy) {
-      stop();
-    }
-
-    clearError();
-    setMessages([]);
-  };
-
-  const handleRetry = () => {
-    clearError();
-    // Regenerate starts a new request, so the locale must be sent again.
-    void regenerate({ body: { locale } });
-  };
+  useEffect(() => {
+    window.history.replaceState(
+      null,
+      "",
+      withLocalePath(locale, `/chat?chat=${encodeURIComponent(chatId)}`),
+    );
+  }, [chatId, locale]);
 
   return (
     <Paper
@@ -70,40 +84,12 @@ export function ChatWorkspace({ locale }: ChatWorkspaceProps) {
         boxShadow: 1,
       }}
     >
-      <ChatHeader onNewConversation={handleNewConversation} />
-
-      <MessageList
-        messages={messages}
-        status={status}
+      <ChatConversation
+        chatId={chatId}
         locale={locale}
-        onSuggestion={handleSend}
+        location={DISCOVERY_LOCATION}
+        onNewConversation={() => setChatId(createChatId())}
       />
-
-      {error && (
-        <Alert
-          severity="error"
-          action={
-            <Button color="inherit" size="small" onClick={handleRetry}>
-              {t("errors.retry")}
-            </Button>
-          }
-          sx={{
-            flexShrink: 0,
-            borderTop: 1,
-            borderColor: "divider",
-            borderRadius: 0,
-          }}
-        >
-          <Stack spacing={0.25}>
-            <Typography variant="body2" sx={{ fontWeight: 600 }}>
-              {t("errors.title")}
-            </Typography>
-            <Typography variant="caption">{t("errors.body")}</Typography>
-          </Stack>
-        </Alert>
-      )}
-
-      <ChatComposer isBusy={isBusy} onSend={handleSend} onStop={stop} />
     </Paper>
   );
 }

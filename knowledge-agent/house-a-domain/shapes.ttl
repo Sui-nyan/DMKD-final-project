@@ -1,0 +1,77 @@
+@prefix dom: <https://example.org/taya/domain/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dom:AssertionSource a sh:NodeShape ;
+    sh:property [ sh:class dom:Source ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:assertionSource ] ;
+    sh:targetClass dom:KnowledgeAssertion .
+
+dom:AssertionStatus a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:knowledgeStatus ] ;
+    sh:targetClass dom:KnowledgeAssertion .
+
+dom:AssertionValue a sh:NodeShape ;
+    sh:property [ sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:valueJson ] ;
+    sh:targetClass dom:KnowledgeAssertion .
+
+dom:MarkerHouse a sh:NodeShape ;
+    sh:property [ sh:class dom:House ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:inHouse ] ;
+    sh:targetClass dom:ObjectMarker .
+
+dom:MediaSeparate a sh:NodeShape ;
+    sh:not [ sh:class dom:ObjectMarker ] ;
+    sh:property [ sh:maxCount 0 ;
+            sh:path dom:observedObject ] ;
+    sh:targetClass dom:Media .
+
+dom:ObservationObject a sh:NodeShape ;
+    sh:property [ sh:class dom:ObjectMarker ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:observedObject ] ;
+    sh:targetClass dom:Observation .
+
+dom:ObservationScene a sh:NodeShape ;
+    sh:property [ sh:class dom:Scene ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:observedInScene ] ;
+    sh:targetClass dom:Observation .
+
+dom:PointSpace a sh:NodeShape ;
+    sh:property [ sh:class dom:SpaceRecord ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:capturesSpace ] ;
+    sh:targetClass dom:CapturePoint .
+
+dom:ProfileAssertions a sh:NodeShape ;
+    sh:property [ sh:class dom:KnowledgeAssertion ;
+            sh:minCount 1 ;
+            sh:path dom:hasAssertion ] ;
+    sh:targetClass dom:KnowledgeProfile .
+
+dom:ScenePoint a sh:NodeShape ;
+    sh:property [ sh:class dom:CapturePoint ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:hasCapturePoint ] ;
+    sh:targetClass dom:Scene .
+
+dom:SpacePoint a sh:NodeShape ;
+    sh:property [ sh:class dom:CapturePoint ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:hasCapturePoint ] ;
+    sh:targetClass dom:SpaceRecord .
+

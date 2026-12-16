@@ -1,6 +1,16 @@
-import type { HousingOption, HousingQuery } from "@/lib/housing/port";
+import type {
+  HousingOption,
+  HousingQuery,
+  TourMarker,
+  TourPanorama,
+} from "@/lib/housing/port";
 
-import type { SearchHousingInput, ToolHousingOption } from "./schemas";
+import type {
+  SearchHousingInput,
+  ToolHousingOption,
+  ToolTourMarker,
+  ToolTourPanoramaSummary,
+} from "./schemas";
 
 /**
  * The only place where the model-facing schema meets the provider contract.
@@ -29,5 +39,31 @@ export function toToolHousingOption(option: HousingOption): ToolHousingOption {
     summary: option.summary,
     tourUrl: option.tourUrl,
     attributes: option.attributes,
+  };
+}
+
+/** Panorama ids are the only way into the scene tools, so keep them short. */
+export function toTourPanoramaSummary(
+  panorama: TourPanorama,
+): ToolTourPanoramaSummary {
+  return {
+    id: panorama.id,
+    name: panorama.name,
+    markerCount: panorama.markers.length,
+  };
+}
+
+/** Flatten a marker together with its panorama so a result stands on its own. */
+export function toTourMarker(
+  marker: TourMarker,
+  panorama: TourPanorama,
+): ToolTourMarker {
+  return {
+    id: marker.id,
+    name: marker.name,
+    panoramaId: panorama.id,
+    panoramaName: panorama.name,
+    category: marker.category,
+    description: marker.description,
   };
 }

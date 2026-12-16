@@ -1,0 +1,4 @@
+PREFIX taya: <https://example.org/taya/ontology/>
+PREFIX rec: <https://example.org/taya-reception/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+SELECT DISTINCT ?object ?label WHERE { ?object taya:usesConcept taya:TERM-CABINET ; rdfs:label ?label . } ORDER BY ?object

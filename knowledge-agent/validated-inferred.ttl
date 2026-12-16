@@ -1,0 +1,3987 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ns1: <https://example.org/taya-reception/> .
+@prefix ns2: <https://example.org/taya/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+dcterms:alternative owl:sameAs dcterms:alternative .
+
+dcterms:identifier owl:sameAs dcterms:identifier .
+
+dcterms:title owl:sameAs dcterms:title .
+
+rdf:HTML a rdfs:Datatype ;
+    owl:sameAs rdf:HTML .
+
+rdf:PlainLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:PlainLiteral .
+
+rdf:XMLLiteral a rdfs:Datatype ;
+    owl:sameAs rdf:XMLLiteral .
+
+rdf:first owl:sameAs rdf:first .
+
+rdf:langString a rdfs:Datatype ;
+    owl:sameAs rdf:langString .
+
+rdf:rest owl:sameAs rdf:rest .
+
+rdf:type owl:sameAs rdf:type .
+
+rdfs:Literal a rdfs:Datatype ;
+    owl:sameAs rdfs:Literal .
+
+rdfs:comment a owl:AnnotationProperty ;
+    owl:sameAs rdfs:comment .
+
+rdfs:domain owl:sameAs rdfs:domain .
+
+rdfs:isDefinedBy a owl:AnnotationProperty ;
+    owl:sameAs rdfs:isDefinedBy .
+
+rdfs:label a owl:AnnotationProperty ;
+    owl:sameAs rdfs:label .
+
+rdfs:range owl:sameAs rdfs:range .
+
+rdfs:seeAlso a owl:AnnotationProperty ;
+    owl:sameAs rdfs:seeAlso .
+
+rdfs:subClassOf owl:sameAs rdfs:subClassOf .
+
+rdfs:subPropertyOf owl:sameAs rdfs:subPropertyOf .
+
+xsd:NCName a rdfs:Datatype ;
+    owl:sameAs xsd:NCName .
+
+xsd:NMTOKEN a rdfs:Datatype ;
+    owl:sameAs xsd:NMTOKEN .
+
+xsd:Name a rdfs:Datatype ;
+    owl:sameAs xsd:Name .
+
+xsd:anyURI a rdfs:Datatype ;
+    owl:sameAs xsd:anyURI .
+
+xsd:base64Binary a rdfs:Datatype ;
+    owl:sameAs xsd:base64Binary .
+
+xsd:boolean a rdfs:Datatype ;
+    owl:sameAs xsd:boolean .
+
+xsd:byte a rdfs:Datatype ;
+    owl:sameAs xsd:byte .
+
+xsd:dateTime a rdfs:Datatype ;
+    owl:sameAs xsd:dateTime .
+
+xsd:dateTimeStamp a rdfs:Datatype ;
+    owl:sameAs xsd:dateTimeStamp .
+
+xsd:double a rdfs:Datatype ;
+    owl:sameAs xsd:double .
+
+xsd:float a rdfs:Datatype ;
+    owl:sameAs xsd:float .
+
+xsd:hexBinary a rdfs:Datatype ;
+    owl:sameAs xsd:hexBinary .
+
+xsd:int a rdfs:Datatype ;
+    owl:sameAs xsd:int .
+
+xsd:language a rdfs:Datatype ;
+    owl:sameAs xsd:language .
+
+xsd:long a rdfs:Datatype ;
+    owl:sameAs xsd:long .
+
+xsd:negativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:negativeInteger .
+
+xsd:nonNegativeInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonNegativeInteger .
+
+xsd:nonPositiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:nonPositiveInteger .
+
+xsd:normalizedString a rdfs:Datatype ;
+    owl:sameAs xsd:normalizedString .
+
+xsd:positiveInteger a rdfs:Datatype ;
+    owl:sameAs xsd:positiveInteger .
+
+xsd:short a rdfs:Datatype ;
+    owl:sameAs xsd:short .
+
+xsd:time a rdfs:Datatype ;
+    owl:sameAs xsd:time .
+
+xsd:token a rdfs:Datatype ;
+    owl:sameAs xsd:token .
+
+xsd:unsignedByte a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedByte .
+
+xsd:unsignedInt a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedInt .
+
+xsd:unsignedLong a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedLong .
+
+xsd:unsignedShort a rdfs:Datatype ;
+    owl:sameAs xsd:unsignedShort .
+
+owl:backwardCompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:backwardCompatibleWith .
+
+owl:deprecated a owl:AnnotationProperty ;
+    owl:sameAs owl:deprecated .
+
+owl:equivalentClass owl:sameAs owl:equivalentClass .
+
+owl:equivalentProperty owl:sameAs owl:equivalentProperty .
+
+owl:incompatibleWith a owl:AnnotationProperty ;
+    owl:sameAs owl:incompatibleWith .
+
+owl:inverseOf owl:sameAs owl:inverseOf .
+
+owl:members owl:sameAs owl:members .
+
+owl:priorVersion a owl:AnnotationProperty ;
+    owl:sameAs owl:priorVersion .
+
+owl:sameAs owl:sameAs owl:sameAs .
+
+owl:versionInfo a owl:AnnotationProperty ;
+    owl:sameAs owl:versionInfo .
+
+skos:altLabel owl:sameAs skos:altLabel .
+
+skos:definition owl:sameAs skos:definition .
+
+skos:prefLabel owl:sameAs skos:prefLabel .
+
+ns1:LEGACY-C06 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:RetiredIdentifier,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    rdfs:label "舊盤點 REC-C06"@zh-Hant ;
+    rdfs:comment "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" ;
+    owl:sameAs ns1:LEGACY-C06 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "舊盤點 REC-C06" ;
+    ns1:legacyId "REC-C06" ;
+    ns1:note "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" ;
+    ns1:replacedBy ns1:REC-E01 ;
+    ns1:source ns1:SRC-MODEL ;
+    ns2:canonicalObject ns1:REC-E01 ;
+    ns2:legacyIdentifier "REC-C06" .
+
+ns1:LEGACY-S02 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:RetiredIdentifier,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    rdfs:label "舊盤點 REC-S02"@zh-Hant ;
+    owl:sameAs ns1:LEGACY-S02 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "舊盤點 REC-S02" ;
+    ns1:legacyId "REC-S02" ;
+    ns1:replacedBy ns1:REC-S01 ;
+    ns1:source ns1:SRC-MODEL ;
+    ns2:canonicalObject ns1:REC-S01 ;
+    ns2:legacyIdentifier "REC-S02" .
+
+ns1:PENDING-B02 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "玻璃窗與入口構件"@zh-Hant ;
+    rdfs:comment "逐扇／逐片邊界、開啟方式及入口門分類待確認。" ;
+    owl:sameAs ns1:PENDING-B02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "玻璃窗與入口構件" ;
+    ns1:note "逐扇／逐片邊界、開啟方式及入口門分類待確認。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-B03 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "上櫃下方條形照明"@zh-Hant ;
+    rdfs:comment "各段應逐一定位，不能當成同一盞燈。" ;
+    owl:sameAs ns1:PENDING-B03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "上櫃下方條形照明" ;
+    ns1:note "各段應逐一定位，不能當成同一盞燈。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-B04 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "天花其他照明"@zh-Hant ;
+    rdfs:comment "逐盞定位與總數待確認。" ;
+    owl:sameAs ns1:PENDING-B04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "天花其他照明" ;
+    ns1:note "逐盞定位與總數待確認。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-B06 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "天花長條格柵"@zh-Hant ;
+    rdfs:comment "逐段定位與用途待確認。" ;
+    owl:sameAs ns1:PENDING-B06 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "天花長條格柵" ;
+    ns1:note "逐段定位與用途待確認。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-C08 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "水槽島台下部"@zh-Hant ;
+    rdfs:comment "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" ;
+    owl:sameAs ns1:PENDING-C08 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "水槽島台下部" ;
+    ns1:note "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-C09 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "後方淺色櫃組"@zh-Hant ;
+    rdfs:comment "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" ;
+    owl:sameAs ns1:PENDING-C09 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "後方淺色櫃組" ;
+    ns1:note "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-F03 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "後方座椅"@zh-Hant ;
+    rdfs:comment "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" ;
+    owl:sameAs ns1:PENDING-F03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "後方座椅" ;
+    ns1:note "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-O05 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "實體有蓋透明展示罐"@zh-Hant ;
+    rdfs:comment "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" ;
+    owl:sameAs ns1:PENDING-O05 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "實體有蓋透明展示罐" ;
+    ns1:note "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:PENDING-O07 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:InventoryTask,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    rdfs:label "櫃牆檯面書籍"@zh-Hant ;
+    rdfs:comment "須逐本近照辨識，尚不提供虛構的單本 ID。" ;
+    owl:sameAs ns1:PENDING-O07 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "櫃牆檯面書籍" ;
+    ns1:note "須逐本近照辨識，尚不提供虛構的單本 ID。" ;
+    ns1:scene ns1:REC-SCENE01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "needsReview" .
+
+ns1:REC-B01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Sign,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:Sign ;
+    rdfs:label "Beckermann 品牌字樣"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    owl:sameAs ns1:REC-B01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "品牌字樣" ;
+    ns1:anchor "接待檯後方白色立面" ;
+    ns1:label "Beckermann 品牌字樣" ;
+    ns1:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-B05 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Sign,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:Sign ;
+    rdfs:label "出口指示燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    owl:sameAs ns1:REC-B05 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "出口燈" ;
+    ns1:anchor "天花附近" ;
+    ns1:label "出口指示燈" ;
+    ns1:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-B07 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Surface,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    rdfs:label "地坪"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    owl:sameAs ns1:REC-B07 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "地坪",
+        "地板" ;
+    ns1:anchor "場景地面" ;
+    ns1:label "地坪" ;
+    ns1:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-B08 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Light,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Light,
+        ns2:PhysicalObject ;
+    rdfs:label "透明裝飾吊燈"@zh-Hant ;
+    rdfs:comment "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    owl:sameAs ns1:REC-B08 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "吊燈",
+        "燈" ;
+    ns1:anchor "島台上方天花" ;
+    ns1:label "透明裝飾吊燈" ;
+    ns1:note "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-F01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Furniture,
+        ns2:Entity,
+        ns2:Furniture,
+        ns2:PhysicalObject ;
+    rdfs:label "接待檯"@zh-Hant ;
+    owl:sameAs ns1:REC-F01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "接待台",
+        "接待檯" ;
+    ns1:anchor "Beckermann 字樣附近的紋路立面" ;
+    ns1:label "接待檯" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z03 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-F02 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Furniture,
+        ns2:Entity,
+        ns2:Furniture,
+        ns2:PhysicalObject ;
+    rdfs:label "後方桌子"@zh-Hant ;
+    owl:sameAs ns1:REC-F02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "桌子",
+        "桌面" ;
+    ns1:anchor "冰箱使用影片後方可見的實體桌面" ;
+    ns1:label "後方桌子" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z03 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-M01 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Image,
+        ns2:Entity,
+        ns2:ImageContent,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    rdfs:label "大雅廚具聯繫方式照片"@zh-Hant ;
+    rdfs:comment "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" ;
+    owl:sameAs ns1:REC-M01 ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:anchor "接待檯附近照片熱點" ;
+    ns1:displayedIn ns1:REC-SCENE01 ;
+    ns1:label "大雅廚具聯繫方式照片" ;
+    ns1:note "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" ;
+    ns1:source ns1:SRC-USER ;
+    ns1:status "userConfirmed" ;
+    ns2:displayedIn ns1:REC-SCENE01 .
+
+ns1:REC-O01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "有蓋金屬鍋"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "鍋",
+        "鍋子" ;
+    ns1:anchor "爐面上" ;
+    ns1:label "有蓋金屬鍋" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-E02 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O03 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "插花擺飾"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "插花",
+        "花" ;
+    ns1:anchor "白色花器內" ;
+    ns1:label "插花擺飾" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-O02 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O04 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "透明圓筒容器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "透明容器" ;
+    ns1:anchor "白色花器旁" ;
+    ns1:label "透明圓筒容器" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O06 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "BOSCH 服務資訊立牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O06 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "服務資訊牌",
+        "立牌" ;
+    ns1:anchor "島台上靠花器" ;
+    ns1:label "BOSCH 服務資訊立牌" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O08 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "白色研缽狀器皿"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O08 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "白色器皿" ;
+    ns1:anchor "櫃牆檯面書籍旁" ;
+    ns1:label "白色研缽狀器皿" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S03 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O09 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "紅白資訊展示牌一"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O09 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "展示牌",
+        "資訊牌" ;
+    ns1:anchor "櫃牆檯面中央，靠冰箱側" ;
+    ns1:label "紅白資訊展示牌一" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S03 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O10 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "紅白資訊展示牌二"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O10 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "展示牌",
+        "資訊牌" ;
+    ns1:anchor "櫃牆檯面中央，靠烤箱側" ;
+    ns1:label "紅白資訊展示牌二" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S03 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O11 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "藍白資訊展示牌"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O11 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "展示牌",
+        "資訊牌" ;
+    ns1:anchor "櫃牆檯面右側" ;
+    ns1:label "藍白資訊展示牌" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S03 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O12 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "金屬色裝飾物"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O12 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "裝飾物" ;
+    ns1:anchor "藍白資訊牌旁" ;
+    ns1:label "金屬色裝飾物" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S03 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-S04 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Surface,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    rdfs:label "櫃牆背板"@zh-Hant ;
+    owl:sameAs ns1:REC-S04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "櫃牆背板",
+        "背板" ;
+    ns1:anchor "櫃牆工作檯面後方" ;
+    ns1:label "櫃牆背板" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REL-01 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-FR01 leftOf REC-C01"@zh-Hant ;
+    owl:sameAs ns1:REL-01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-FR01 leftOf REC-C01" ;
+    ns1:object ns1:REC-C01 ;
+    ns1:predicate "leftOf" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-FR01 .
+
+ns1:REL-02 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-C01 leftOf REC-C02"@zh-Hant ;
+    owl:sameAs ns1:REL-02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-C01 leftOf REC-C02" ;
+    ns1:object ns1:REC-C02 ;
+    ns1:predicate "leftOf" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-C01 .
+
+ns1:REL-03 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-C02 leftOf REC-C03"@zh-Hant ;
+    owl:sameAs ns1:REL-03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-C02 leftOf REC-C03" ;
+    ns1:object ns1:REC-C03 ;
+    ns1:predicate "leftOf" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-C02 .
+
+ns1:REL-04 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-C03 leftOf REC-E01"@zh-Hant ;
+    owl:sameAs ns1:REL-04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-C03 leftOf REC-E01" ;
+    ns1:object ns1:REC-E01 ;
+    ns1:predicate "leftOf" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-C03 .
+
+ns1:REL-05 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-E01 leftOf REC-C07"@zh-Hant ;
+    owl:sameAs ns1:REL-05 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-E01 leftOf REC-C07" ;
+    ns1:object ns1:REC-C07 ;
+    ns1:predicate "leftOf" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-E01 .
+
+ns1:REL-06 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-E03 installedAt REC-S01-Z1"@zh-Hant ;
+    owl:sameAs ns1:REL-06 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-E03 installedAt REC-S01-Z1" ;
+    ns1:object ns1:REC-S01-Z1 ;
+    ns1:predicate "installedAt" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-E03 .
+
+ns1:REL-07 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-E02 installedAt REC-S01-Z2"@zh-Hant ;
+    owl:sameAs ns1:REL-07 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-E02 installedAt REC-S01-Z2" ;
+    ns1:object ns1:REC-S01-Z2 ;
+    ns1:predicate "installedAt" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-E02 .
+
+ns1:REL-08 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-E04 adjacentTo REC-E03"@zh-Hant ;
+    owl:sameAs ns1:REL-08 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-E04 adjacentTo REC-E03" ;
+    ns1:object ns1:REC-E03 ;
+    ns1:predicate "adjacentTo" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-E04 .
+
+ns1:REL-09 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-S03 below REC-C01"@zh-Hant ;
+    owl:sameAs ns1:REL-09 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-S03 below REC-C01" ;
+    ns1:object ns1:REC-C01 ;
+    ns1:predicate "below" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-S03 .
+
+ns1:REL-10 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-S03 below REC-C02"@zh-Hant ;
+    owl:sameAs ns1:REL-10 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-S03 below REC-C02" ;
+    ns1:object ns1:REC-C02 ;
+    ns1:predicate "below" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-S03 .
+
+ns1:REL-11 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SpatialAssertion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    rdfs:label "REC-S03 below REC-C03"@zh-Hant ;
+    owl:sameAs ns1:REL-11 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "REC-S03 below REC-C03" ;
+    ns1:object ns1:REC-C03 ;
+    ns1:predicate "below" ;
+    ns1:referenceFrame "面向灰色櫃牆；不是使用者目前鏡頭的左右。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:subject ns1:REC-S03 .
+
+ns1:about rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:about ;
+    owl:sameAs ns1:about .
+
+ns1:aliases owl:sameAs ns1:aliases .
+
+ns1:anchor owl:sameAs ns1:anchor .
+
+ns1:displayedIn rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:subPropertyOf ns2:displayedIn ;
+    owl:sameAs ns1:displayedIn .
+
+ns1:hasUsageVideo rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    rdfs:subPropertyOf ns2:hasInstructionVideo ;
+    owl:sameAs ns1:hasUsageVideo .
+
+ns1:label owl:sameAs ns1:label .
+
+ns1:legacyId owl:sameAs ns1:legacyId .
+
+ns1:note owl:sameAs ns1:note .
+
+ns1:object owl:sameAs ns1:object .
+
+ns1:order owl:sameAs ns1:order .
+
+ns1:partOf rdfs:domain owl:Thing,
+        ns2:Entity ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:directPartOf,
+        ns2:partOf ;
+    owl:sameAs ns1:partOf .
+
+ns1:placedOn owl:sameAs ns1:placedOn .
+
+ns1:predicate owl:sameAs ns1:predicate .
+
+ns1:referenceFrame owl:sameAs ns1:referenceFrame .
+
+ns1:replacedBy rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:canonicalObject ;
+    owl:sameAs ns1:replacedBy .
+
+ns1:scene owl:sameAs ns1:scene .
+
+ns1:source owl:sameAs ns1:source .
+
+ns1:status owl:sameAs ns1:status .
+
+ns1:subject owl:sameAs ns1:subject .
+
+ns1:url owl:sameAs ns1:url .
+
+ns1:visibleIn rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:subPropertyOf ns2:visibleIn ;
+    owl:sameAs ns1:visibleIn .
+
+ns1:zone owl:sameAs ns1:zone .
+
+ns2:01-core a owl:Ontology ;
+    dcterms:title "通用基礎核心：物件、資訊、空間、事件與部分"@zh-Hant ;
+    owl:sameAs ns2:01-core ;
+    owl:versionInfo "1.0.0" .
+
+ns2:02-building-equipment a owl:Ontology ;
+    dcterms:title "建築空間與廚具領域模組"@zh-Hant ;
+    owl:sameAs ns2:02-building-equipment ;
+    owl:versionInfo "1.0.0" .
+
+ns2:03-terminology a owl:Ontology ;
+    dcterms:title "術語模組：詞與概念分開"@zh-Hant ;
+    owl:sameAs ns2:03-terminology ;
+    owl:versionInfo "1.0.0" .
+
+ns2:04-legal a owl:Ontology ;
+    dcterms:title "法律領域框架：不含具體法律判斷"@zh-Hant ;
+    rdfs:seeAlso <https://github.com/RinkeHoekstra/lkif-core> ;
+    owl:sameAs ns2:04-legal ;
+    owl:versionInfo "1.0.0" .
+
+ns2:05-alignments a owl:Ontology ;
+    dcterms:title "外部本體對應：部分引用而非整套相容宣告"@zh-Hant ;
+    rdfs:comment "只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"@zh-Hant ;
+    owl:sameAs ns2:05-alignments ;
+    owl:versionInfo "1.0.0" .
+
+ns2:06-reception-bridge a owl:Ontology ;
+    dcterms:title "接待廳既有資料對應"@zh-Hant ;
+    owl:sameAs ns2:06-reception-bridge ;
+    owl:versionInfo "1.0.0" .
+
+ns2:denotesClass a owl:AnnotationProperty ;
+    rdfs:label "術語對應類別"@zh-Hant ;
+    owl:sameAs ns2:denotesClass .
+
+<http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document> owl:sameAs <http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document> .
+
+<http://www.estrellaproject.org/lkif-core/norm.owl#Norm> owl:sameAs <http://www.estrellaproject.org/lkif-core/norm.owl#Norm> .
+
+() owl:sameAs () .
+
+owl:AllDisjointClasses owl:sameAs owl:AllDisjointClasses .
+
+owl:TransitiveProperty owl:sameAs owl:TransitiveProperty .
+
+prov:wasAttributedTo owl:sameAs prov:wasAttributedTo .
+
+prov:wasDerivedFrom owl:sameAs prov:wasDerivedFrom .
+
+ns1:Image rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:ImageContent,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    owl:sameAs ns1:Image .
+
+ns1:Light rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Light,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Light .
+
+ns1:Panel rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Panel,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Panel .
+
+ns1:REC-C04-D01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Drawer,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "左側下櫃上方淺抽"@zh-Hant ;
+    owl:sameAs ns1:REC-C04-D01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "抽屜",
+        "淺抽" ;
+    ns1:anchor "REC-C04 上方" ;
+    ns1:label "左側下櫃上方淺抽" ;
+    ns1:partOf ns1:REC-C04 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C04 ;
+    ns2:partOf ns1:REC-C04 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C04-P01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Panel,
+        ns2:Entity,
+        ns2:Panel,
+        ns2:PhysicalObject ;
+    rdfs:label "左側下櫃下方大面板"@zh-Hant ;
+    rdfs:comment "尚不能確認是門、抽面或其他面板。" ;
+    owl:sameAs ns1:REC-C04-P01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "下方面板" ;
+    ns1:anchor "REC-C04 下方" ;
+    ns1:label "左側下櫃下方大面板" ;
+    ns1:note "尚不能確認是門、抽面或其他面板。" ;
+    ns1:partOf ns1:REC-C04 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C04 ;
+    ns2:partOf ns1:REC-C04 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C05-D01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Drawer,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "右側抽屜櫃第1層抽屜"@zh-Hant ;
+    owl:sameAs ns1:REC-C05-D01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "抽屜",
+        "第1層抽屜" ;
+    ns1:anchor "REC-C05 由上到下第1層" ;
+    ns1:label "右側抽屜櫃第1層抽屜" ;
+    ns1:order 1 ;
+    ns1:partOf ns1:REC-C05 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C05 ;
+    ns2:partOf ns1:REC-C05 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C05-D02 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Drawer,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "右側抽屜櫃第2層抽屜"@zh-Hant ;
+    owl:sameAs ns1:REC-C05-D02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "抽屜",
+        "第2層抽屜" ;
+    ns1:anchor "REC-C05 由上到下第2層" ;
+    ns1:label "右側抽屜櫃第2層抽屜" ;
+    ns1:order 2 ;
+    ns1:partOf ns1:REC-C05 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C05 ;
+    ns2:partOf ns1:REC-C05 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C05-D03 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Drawer,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "右側抽屜櫃第3層抽屜"@zh-Hant ;
+    owl:sameAs ns1:REC-C05-D03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "抽屜",
+        "第3層抽屜" ;
+    ns1:anchor "REC-C05 由上到下第3層" ;
+    ns1:label "右側抽屜櫃第3層抽屜" ;
+    ns1:order 3 ;
+    ns1:partOf ns1:REC-C05 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C05 ;
+    ns2:partOf ns1:REC-C05 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C05-D04 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Drawer,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "右側抽屜櫃第4層抽屜"@zh-Hant ;
+    owl:sameAs ns1:REC-C05-D04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "抽屜",
+        "第4層抽屜" ;
+    ns1:anchor "REC-C05 由上到下第4層" ;
+    ns1:label "右側抽屜櫃第4層抽屜" ;
+    ns1:order 4 ;
+    ns1:partOf ns1:REC-C05 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:directPartOf ns1:REC-C05 ;
+    ns2:partOf ns1:REC-C05 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-E04 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Fixture,
+        ns2:Entity,
+        ns2:Fixture,
+        ns2:PhysicalObject ;
+    rdfs:label "高彈簧式水龍頭"@zh-Hant ;
+    owl:sameAs ns1:REC-E04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "水龍頭",
+        "龍頭" ;
+    ns1:anchor "黑色水槽旁" ;
+    ns1:label "高彈簧式水龍頭" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z02 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-O02 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:DisplayObject,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "白色壺形花器"@zh-Hant ;
+    rdfs:comment "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    owl:sameAs ns1:REC-O02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "花器",
+        "花瓶" ;
+    ns1:anchor "島台中段" ;
+    ns1:label "白色壺形花器" ;
+    ns1:note "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" ;
+    ns1:placedOn ns1:REC-S01 ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:Scene rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    owl:sameAs ns1:Scene .
+
+ns2:TERM-OVEN a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        skos:Concept,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:TerminologyConcept ;
+    owl:sameAs ns2:TERM-OVEN ;
+    skos:altLabel "嵌入式烤箱"@zh-Hant ;
+    skos:definition "此專案以烤箱指設備本體，不包含整組周圍櫃體。"@zh-Hant ;
+    skos:prefLabel "烤箱"@zh-Hant ;
+    ns2:denotesClass ns2:Oven .
+
+ns2:TERM-REFRIGERATOR a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        skos:Concept,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:TerminologyConcept ;
+    owl:sameAs ns2:TERM-REFRIGERATOR ;
+    skos:altLabel "冷藏設備"@zh-Hant ;
+    skos:definition "冰箱類別的術語；類別不等於本場景特定的一台。"@zh-Hant ;
+    skos:prefLabel "冰箱"@zh-Hant ;
+    ns2:denotesClass ns2:Refrigerator .
+
+<https://github.com/RinkeHoekstra/lkif-core> owl:sameAs <https://github.com/RinkeHoekstra/lkif-core> .
+
+1 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 1 .
+
+2 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 2 .
+
+3 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 3 .
+
+4 a xsd:decimal,
+        xsd:integer ;
+    owl:sameAs 4 .
+
+"BOSCH 服務資訊立牌" owl:sameAs "BOSCH 服務資訊立牌" .
+
+"Beckermann 品牌字樣" owl:sameAs "Beckermann 品牌字樣" .
+
+"Beckermann 字樣附近的紋路立面" owl:sameAs "Beckermann 字樣附近的紋路立面" .
+
+"REC-C01 leftOf REC-C02" owl:sameAs "REC-C01 leftOf REC-C02" .
+
+"REC-C02 leftOf REC-C03" owl:sameAs "REC-C02 leftOf REC-C03" .
+
+"REC-C03 leftOf REC-E01" owl:sameAs "REC-C03 leftOf REC-E01" .
+
+"REC-C04 上方" owl:sameAs "REC-C04 上方" .
+
+"REC-C04 下方" owl:sameAs "REC-C04 下方" .
+
+"REC-C05 由上到下第1層" owl:sameAs "REC-C05 由上到下第1層" .
+
+"REC-C05 由上到下第2層" owl:sameAs "REC-C05 由上到下第2層" .
+
+"REC-C05 由上到下第3層" owl:sameAs "REC-C05 由上到下第3層" .
+
+"REC-C05 由上到下第4層" owl:sameAs "REC-C05 由上到下第4層" .
+
+"REC-C06：已撤回的重複盤點編號" owl:sameAs "REC-C06：已撤回的重複盤點編號" .
+
+"REC-E01" owl:sameAs "REC-E01" .
+
+"REC-E01 leftOf REC-C07" owl:sameAs "REC-E01 leftOf REC-C07" .
+
+"REC-E02 installedAt REC-S01-Z2" owl:sameAs "REC-E02 installedAt REC-S01-Z2" .
+
+"REC-E03 installedAt REC-S01-Z1" owl:sameAs "REC-E03 installedAt REC-S01-Z1" .
+
+"REC-E04 adjacentTo REC-E03" owl:sameAs "REC-E04 adjacentTo REC-E03" .
+
+"REC-FR01 leftOf REC-C01" owl:sameAs "REC-FR01 leftOf REC-C01" .
+
+"REC-S03 below REC-C01" owl:sameAs "REC-S03 below REC-C01" .
+
+"REC-S03 below REC-C02" owl:sameAs "REC-S03 below REC-C02" .
+
+"REC-S03 below REC-C03" owl:sameAs "REC-S03 below REC-C03" .
+
+"adjacentTo" owl:sameAs "adjacentTo" .
+
+"三個上櫃下方" owl:sameAs "三個上櫃下方" .
+
+"上櫃下方條形照明" owl:sameAs "上櫃下方條形照明" .
+
+"下方面板" owl:sameAs "下方面板" .
+
+"下櫃" owl:sameAs "下櫃" .
+
+"中央上櫃" owl:sameAs "中央上櫃" .
+
+"使用者確認的媒體與物件對應" owl:sameAs "使用者確認的媒體與物件對應" .
+
+"冰箱" owl:sameAs "冰箱" .
+
+"冰箱使用影片後方可見的實體桌面" owl:sameAs "冰箱使用影片後方可見的實體桌面" .
+
+"出口指示燈" owl:sameAs "出口指示燈" .
+
+"出口燈" owl:sameAs "出口燈" .
+
+"前景島台辨識區" owl:sameAs "前景島台辨識區" .
+
+"原稱烤箱嵌櫃" owl:sameAs "原稱烤箱嵌櫃" .
+
+"右側抽屜櫃第1層抽屜" owl:sameAs "右側抽屜櫃第1層抽屜" .
+
+"右側抽屜櫃第2層抽屜" owl:sameAs "右側抽屜櫃第2層抽屜" .
+
+"右側抽屜櫃第3層抽屜" owl:sameAs "右側抽屜櫃第3層抽屜" .
+
+"右側抽屜櫃第4層抽屜" owl:sameAs "右側抽屜櫃第4層抽屜" .
+
+"吊燈" owl:sameAs "吊燈" .
+
+"品牌字樣" owl:sameAs "品牌字樣" .
+
+"四層抽屜櫃" owl:sameAs "四層抽屜櫃" .
+
+"地板" owl:sameAs "地板" .
+
+"場景地面" owl:sameAs "場景地面" .
+
+"大雅廚具聯繫方式照片" owl:sameAs "大雅廚具聯繫方式照片" .
+
+"天花其他照明" owl:sameAs "天花其他照明" .
+
+"天花長條格柵" owl:sameAs "天花長條格柵" .
+
+"天花附近" owl:sameAs "天花附近" .
+
+"實體有蓋透明展示罐" owl:sameAs "實體有蓋透明展示罐" .
+
+"島台上方天花" owl:sameAs "島台上方天花" .
+
+"島台上靠花器" owl:sameAs "島台上靠花器" .
+
+"島台中段" owl:sameAs "島台中段" .
+
+"島台檯面水槽區" owl:sameAs "島台檯面水槽區" .
+
+"島台檯面爐面區" owl:sameAs "島台檯面爐面區" .
+
+"島台靠金屬鍋的一端" owl:sameAs "島台靠金屬鍋的一端" .
+
+"島台靠高彈簧式水龍頭的一端" owl:sameAs "島台靠高彈簧式水龍頭的一端" .
+
+"左側下櫃" owl:sameAs "左側下櫃" .
+
+"左側下櫃上方淺抽" owl:sameAs "左側下櫃上方淺抽" .
+
+"左側下櫃下方大面板" owl:sameAs "左側下櫃下方大面板" .
+
+"左側高櫃" owl:sameAs "左側高櫃" .
+
+"建模與辨識規則" owl:sameAs "建模與辨識規則" .
+
+"後方座椅" owl:sameAs "後方座椅" .
+
+"後方接待與桌椅可見區" owl:sameAs "後方接待與桌椅可見區" .
+
+"後方桌子" owl:sameAs "後方桌子" .
+
+"後方淺色櫃組" owl:sameAs "後方淺色櫃組" .
+
+"抽屜櫃" owl:sameAs "抽屜櫃" .
+
+"拉籃櫃" owl:sameAs "拉籃櫃" .
+
+"接待台" owl:sameAs "接待台" .
+
+"接待廳" owl:sameAs "接待廳" .
+
+"接待廳全景人工視覺盤點" owl:sameAs "接待廳全景人工視覺盤點" .
+
+"接待檯後方白色立面" owl:sameAs "接待檯後方白色立面" .
+
+"接待檯附近照片熱點" owl:sameAs "接待檯附近照片熱點" .
+
+"插花" owl:sameAs "插花" .
+
+"插花擺飾" owl:sameAs "插花擺飾" .
+
+"收納高櫃" owl:sameAs "收納高櫃" .
+
+"收納高櫃使用影片" owl:sameAs "收納高櫃使用影片" .
+
+"整合式冰箱" owl:sameAs "整合式冰箱" .
+
+"整合式冰箱使用影片" owl:sameAs "整合式冰箱使用影片" .
+
+"有蓋金屬鍋" owl:sameAs "有蓋金屬鍋" .
+
+"服務資訊牌" owl:sameAs "服務資訊牌" .
+
+"桌子" owl:sameAs "桌子" .
+
+"桌面" owl:sameAs "桌面" .
+
+"檯面上方中央上櫃單元" owl:sameAs "檯面上方中央上櫃單元" .
+
+"檯面上方靠冰箱上櫃單元" owl:sameAs "檯面上方靠冰箱上櫃單元" .
+
+"檯面上方靠烤箱上櫃單元" owl:sameAs "檯面上方靠烤箱上櫃單元" .
+
+"檯面下方右側四層抽屜模組" owl:sameAs "檯面下方右側四層抽屜模組" .
+
+"檯面下方左側櫃模組" owl:sameAs "檯面下方左側櫃模組" .
+
+"檯面左側整合式冰箱" owl:sameAs "檯面左側整合式冰箱" .
+
+"櫃牆工作檯面右側，收納高櫃左側" owl:sameAs "櫃牆工作檯面右側，收納高櫃左側" .
+
+"櫃牆工作檯面後方" owl:sameAs "櫃牆工作檯面後方" .
+
+"櫃牆檯面中央，靠冰箱側" owl:sameAs "櫃牆檯面中央，靠冰箱側" .
+
+"櫃牆檯面中央，靠烤箱側" owl:sameAs "櫃牆檯面中央，靠烤箱側" .
+
+"櫃牆檯面右側" owl:sameAs "櫃牆檯面右側" .
+
+"櫃牆檯面書籍" owl:sameAs "櫃牆檯面書籍" .
+
+"櫃牆檯面書籍旁" owl:sameAs "櫃牆檯面書籍旁" .
+
+"水槽" owl:sameAs "水槽" .
+
+"水槽島台下部" owl:sameAs "水槽島台下部" .
+
+"水槽端檯面" owl:sameAs "水槽端檯面" .
+
+"水龍頭" owl:sameAs "水龍頭" .
+
+"洗碗槽" owl:sameAs "洗碗槽" .
+
+"淺抽" owl:sameAs "淺抽" .
+
+"灰色櫃牆檯面左側" owl:sameAs "灰色櫃牆檯面左側" .
+
+"灰色櫃牆辨識區" owl:sameAs "灰色櫃牆辨識區" .
+
+"烤箱" owl:sameAs "烤箱" .
+
+"烤箱右側窄高櫃" owl:sameAs "烤箱右側窄高櫃" .
+
+"烤箱旁收納高櫃" owl:sameAs "烤箱旁收納高櫃" .
+
+"燈" owl:sameAs "燈" .
+
+"爐具" owl:sameAs "爐具" .
+
+"爐子" owl:sameAs "爐子" .
+
+"爐面" owl:sameAs "爐面" .
+
+"爐面上" owl:sameAs "爐面上" .
+
+"爐面端檯面" owl:sameAs "爐面端檯面" .
+
+"玻璃窗與入口構件" owl:sameAs "玻璃窗與入口構件" .
+
+"白色器皿" owl:sameAs "白色器皿" .
+
+"白色壺形花器" owl:sameAs "白色壺形花器" .
+
+"白色研缽狀器皿" owl:sameAs "白色研缽狀器皿" .
+
+"白色花器內" owl:sameAs "白色花器內" .
+
+"白色花器旁" owl:sameAs "白色花器旁" .
+
+"立牌" owl:sameAs "立牌" .
+
+"第1層抽屜" owl:sameAs "第1層抽屜" .
+
+"第2層抽屜" owl:sameAs "第2層抽屜" .
+
+"第3層抽屜" owl:sameAs "第3層抽屜" .
+
+"第4層抽屜" owl:sameAs "第4層抽屜" .
+
+"紅白資訊展示牌一" owl:sameAs "紅白資訊展示牌一" .
+
+"紅白資訊展示牌二" owl:sameAs "紅白資訊展示牌二" .
+
+"背板" owl:sameAs "背板" .
+
+"舊盤點 REC-C06" owl:sameAs "舊盤點 REC-C06" .
+
+"舊盤點 REC-S02" owl:sameAs "舊盤點 REC-S02" .
+
+"花" owl:sameAs "花" .
+
+"花器" owl:sameAs "花器" .
+
+"花瓶" owl:sameAs "花瓶" .
+
+"藍白資訊展示牌" owl:sameAs "藍白資訊展示牌" .
+
+"藍白資訊牌旁" owl:sameAs "藍白資訊牌旁" .
+
+"裝飾物" owl:sameAs "裝飾物" .
+
+"透明圓筒容器" owl:sameAs "透明圓筒容器" .
+
+"透明容器" owl:sameAs "透明容器" .
+
+"透明裝飾吊燈" owl:sameAs "透明裝飾吊燈" .
+
+"連接水槽區與爐面區的白底深色紋路檯面" owl:sameAs "連接水槽區與爐面區的白底深色紋路檯面" .
+
+"金屬色裝飾物" owl:sameAs "金屬色裝飾物" .
+
+"鍋" owl:sameAs "鍋" .
+
+"鍋子" owl:sameAs "鍋子" .
+
+"靠冰箱上櫃" owl:sameAs "靠冰箱上櫃" .
+
+"靠冰箱的下櫃模組" owl:sameAs "靠冰箱的下櫃模組" .
+
+"靠烤箱上櫃" owl:sameAs "靠烤箱上櫃" .
+
+"靠烤箱的下櫃模組" owl:sameAs "靠烤箱的下櫃模組" .
+
+"面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列" owl:sameAs "面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列" .
+
+"面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列" owl:sameAs "面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列" .
+
+"面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列" owl:sameAs "面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列" .
+
+"面向櫃牆，冰箱左側" owl:sameAs "面向櫃牆，冰箱左側" .
+
+"面向櫃牆，收納高櫃右側" owl:sameAs "面向櫃牆，收納高櫃右側" .
+
+"高彈簧式水龍頭" owl:sameAs "高彈簧式水龍頭" .
+
+"高櫃" owl:sameAs "高櫃" .
+
+"黑色單槽水槽" owl:sameAs "黑色單槽水槽" .
+
+"黑色水槽旁" owl:sameAs "黑色水槽旁" .
+
+"黑色玻璃爐面" owl:sameAs "黑色玻璃爐面" .
+
+"龍頭" owl:sameAs "龍頭" .
+
+"BOSCH 服務資訊立牌"@zh-Hant owl:sameAs "BOSCH 服務資訊立牌"@zh-Hant .
+
+"Beckermann 品牌字樣"@zh-Hant owl:sameAs "Beckermann 品牌字樣"@zh-Hant .
+
+"REC-C01 leftOf REC-C02"@zh-Hant owl:sameAs "REC-C01 leftOf REC-C02"@zh-Hant .
+
+"REC-C02 leftOf REC-C03"@zh-Hant owl:sameAs "REC-C02 leftOf REC-C03"@zh-Hant .
+
+"REC-C03 leftOf REC-E01"@zh-Hant owl:sameAs "REC-C03 leftOf REC-E01"@zh-Hant .
+
+"REC-E01 leftOf REC-C07"@zh-Hant owl:sameAs "REC-E01 leftOf REC-C07"@zh-Hant .
+
+"REC-E02 installedAt REC-S01-Z2"@zh-Hant owl:sameAs "REC-E02 installedAt REC-S01-Z2"@zh-Hant .
+
+"REC-E03 installedAt REC-S01-Z1"@zh-Hant owl:sameAs "REC-E03 installedAt REC-S01-Z1"@zh-Hant .
+
+"REC-E04 adjacentTo REC-E03"@zh-Hant owl:sameAs "REC-E04 adjacentTo REC-E03"@zh-Hant .
+
+"REC-FR01 leftOf REC-C01"@zh-Hant owl:sameAs "REC-FR01 leftOf REC-C01"@zh-Hant .
+
+"REC-S03 below REC-C01"@zh-Hant owl:sameAs "REC-S03 below REC-C01"@zh-Hant .
+
+"REC-S03 below REC-C02"@zh-Hant owl:sameAs "REC-S03 below REC-C02"@zh-Hant .
+
+"REC-S03 below REC-C03"@zh-Hant owl:sameAs "REC-S03 below REC-C03"@zh-Hant .
+
+"一個全景拍攝或展示場景的資訊表示，不等同實際空間。"@zh-Hant owl:sameAs "一個全景拍攝或展示場景的資訊表示，不等同實際空間。"@zh-Hant .
+
+"上櫃下方條形照明"@zh-Hant owl:sameAs "上櫃下方條形照明"@zh-Hant .
+
+"事件或過程"@zh-Hant owl:sameAs "事件或過程"@zh-Hant .
+
+"位於實拍空間中的擺設；不包含影片中的物件。"@zh-Hant owl:sameAs "位於實拍空間中的擺設；不包含影片中的物件。"@zh-Hant .
+
+"位置參考方向"@zh-Hant owl:sameAs "位置參考方向"@zh-Hant .
+
+"作用於設備"@zh-Hant owl:sameAs "作用於設備"@zh-Hant .
+
+"使用者確認的媒體與物件對應"@zh-Hant owl:sameAs "使用者確認的媒體與物件對應"@zh-Hant .
+
+"使用術語概念"@zh-Hant owl:sameAs "使用術語概念"@zh-Hant .
+
+"供使用者觀看的資訊內容，不是展示空間的實體設備。"@zh-Hant owl:sameAs "供使用者觀看的資訊內容，不是展示空間的實體設備。"@zh-Hant .
+
+"內容關於"@zh-Hant owl:sameAs "內容關於"@zh-Hant .
+
+"具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"@zh-Hant owl:sameAs "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"@zh-Hant .
+
+"具有特定使用功能的家電設備。"@zh-Hant owl:sameAs "具有特定使用功能的家電設備。"@zh-Hant .
+
+"具有空間範圍的區域；名稱或全景照片本身不是該區域。"@zh-Hant owl:sameAs "具有空間範圍的區域；名稱或全景照片本身不是該區域。"@zh-Hant .
+
+"具有證據"@zh-Hant owl:sameAs "具有證據"@zh-Hant .
+
+"具有適用條件的規範內容；不得把未審核文字當成無條件推論。"@zh-Hant owl:sameAs "具有適用條件的規範內容；不得把未審核文字當成無條件推論。"@zh-Hant .
+
+"冰箱類別的術語；類別不等於本場景特定的一台。"@zh-Hant owl:sameAs "冰箱類別的術語；類別不等於本場景特定的一台。"@zh-Hant .
+
+"冰箱類型；個別設備以穩定 ID 識別。"@zh-Hant owl:sameAs "冰箱類型；個別設備以穩定 ID 識別。"@zh-Hant .
+
+"冷藏設備"@zh-Hant owl:sameAs "冷藏設備"@zh-Hant .
+
+"出口指示燈"@zh-Hant owl:sameAs "出口指示燈"@zh-Hant .
+
+"前景島台辨識區"@zh-Hant owl:sameAs "前景島台辨識區"@zh-Hant .
+
+"包含部分"@zh-Hant owl:sameAs "包含部分"@zh-Hant .
+
+"只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"@zh-Hant owl:sameAs "只引用外部 IRI，未 owl:imports 全量 BFO、IAO、BOT 或 LKIF；本地驗證範圍不包含其完整公理閉包。Space 與 BFO spatial region 的等價性未宣告。"@zh-Hant .
+
+"可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"@zh-Hant owl:sameAs "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"@zh-Hant .
+
+"可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"@zh-Hant owl:sameAs "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"@zh-Hant .
+
+"可被品牌或設計方案引用的設計原則內容；須有來源。"@zh-Hant owl:sameAs "可被品牌或設計方案引用的設計原則內容；須有來源。"@zh-Hant .
+
+"可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"@zh-Hant owl:sameAs "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"@zh-Hant .
+
+"右側抽屜櫃第1層抽屜"@zh-Hant owl:sameAs "右側抽屜櫃第1層抽屜"@zh-Hant .
+
+"右側抽屜櫃第2層抽屜"@zh-Hant owl:sameAs "右側抽屜櫃第2層抽屜"@zh-Hant .
+
+"右側抽屜櫃第3層抽屜"@zh-Hant owl:sameAs "右側抽屜櫃第3層抽屜"@zh-Hant .
+
+"右側抽屜櫃第4層抽屜"@zh-Hant owl:sameAs "右側抽屜櫃第4層抽屜"@zh-Hant .
+
+"同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"@zh-Hant owl:sameAs "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"@zh-Hant .
+
+"品牌公司、管理組織等行動者。"@zh-Hant owl:sameAs "品牌公司、管理組織等行動者。"@zh-Hant .
+
+"固定配備"@zh-Hant owl:sameAs "固定配備"@zh-Hant .
+
+"圖片內容"@zh-Hant owl:sameAs "圖片內容"@zh-Hant .
+
+"圖片形式的資訊內容。"@zh-Hant owl:sameAs "圖片形式的資訊內容。"@zh-Hant .
+
+"在場景中可見"@zh-Hant owl:sameAs "在場景中可見"@zh-Hant .
+
+"在場景展示媒體"@zh-Hant owl:sameAs "在場景展示媒體"@zh-Hant .
+
+"在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"@zh-Hant owl:sameAs "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"@zh-Hant .
+
+"地坪"@zh-Hant owl:sameAs "地坪"@zh-Hant .
+
+"外部本體對應：部分引用而非整套相容宣告"@zh-Hant owl:sameAs "外部本體對應：部分引用而非整套相容宣告"@zh-Hant .
+
+"大雅廚具聯繫方式照片"@zh-Hant owl:sameAs "大雅廚具聯繫方式照片"@zh-Hant .
+
+"天花其他照明"@zh-Hant owl:sameAs "天花其他照明"@zh-Hant .
+
+"天花長條格柵"@zh-Hant owl:sameAs "天花長條格柵"@zh-Hant .
+
+"契約"@zh-Hant owl:sameAs "契約"@zh-Hant .
+
+"契約當事人"@zh-Hant owl:sameAs "契約當事人"@zh-Hant .
+
+"媒體內容"@zh-Hant owl:sameAs "媒體內容"@zh-Hant .
+
+"安裝過程"@zh-Hant owl:sameAs "安裝過程"@zh-Hant .
+
+"家具"@zh-Hant owl:sameAs "家具"@zh-Hant .
+
+"家電"@zh-Hant owl:sameAs "家電"@zh-Hant .
+
+"實拍場景中的實體字樣或標示，不包含疊加媒體。"@zh-Hant owl:sameAs "實拍場景中的實體字樣或標示，不包含疊加媒體。"@zh-Hant .
+
+"實際位於"@zh-Hant owl:sameAs "實際位於"@zh-Hant .
+
+"實際室內空間"@zh-Hant owl:sameAs "實際室內空間"@zh-Hant .
+
+"實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"@zh-Hant owl:sameAs "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"@zh-Hant .
+
+"實際建築區域"@zh-Hant owl:sameAs "實際建築區域"@zh-Hant .
+
+"實際桌椅等家具。"@zh-Hant owl:sameAs "實際桌椅等家具。"@zh-Hant .
+
+"實際照明設備。"@zh-Hant owl:sameAs "實際照明設備。"@zh-Hant .
+
+"實體"@zh-Hant owl:sameAs "實體"@zh-Hant .
+
+"實體擺設"@zh-Hant owl:sameAs "實體擺設"@zh-Hant .
+
+"實體有蓋透明展示罐"@zh-Hant owl:sameAs "實體有蓋透明展示罐"@zh-Hant .
+
+"實體標示"@zh-Hant owl:sameAs "實體標示"@zh-Hant .
+
+"實體表面或表面部件"@zh-Hant owl:sameAs "實體表面或表面部件"@zh-Hant .
+
+"審核狀態"@zh-Hant owl:sameAs "審核狀態"@zh-Hant .
+
+"將設備安裝至特定位置的過程。"@zh-Hant owl:sameAs "將設備安裝至特定位置的過程。"@zh-Hant .
+
+"對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"@zh-Hant owl:sameAs "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"@zh-Hant .
+
+"對活動或資訊負責的人、組織或其他行動者。"@zh-Hant owl:sameAs "對活動或資訊負責的人、組織或其他行動者。"@zh-Hant .
+
+"尚待辨識或補證據的盤點工作，不作為已確認物件。"@zh-Hant owl:sameAs "尚待辨識或補證據的盤點工作，不作為已確認物件。"@zh-Hant .
+
+"島台檯面"@zh-Hant owl:sameAs "島台檯面"@zh-Hant .
+
+"島台檯面水槽區"@zh-Hant owl:sameAs "島台檯面水槽區"@zh-Hant .
+
+"島台檯面爐面區"@zh-Hant owl:sameAs "島台檯面爐面區"@zh-Hant .
+
+"左側下櫃上方淺抽"@zh-Hant owl:sameAs "左側下櫃上方淺抽"@zh-Hant .
+
+"左側下櫃下方大面板"@zh-Hant owl:sameAs "左側下櫃下方大面板"@zh-Hant .
+
+"建模與辨識規則"@zh-Hant owl:sameAs "建模與辨識規則"@zh-Hant .
+
+"建築空間與廚具領域模組"@zh-Hant owl:sameAs "建築空間與廚具領域模組"@zh-Hant .
+
+"影片內容"@zh-Hant owl:sameAs "影片內容"@zh-Hant .
+
+"影片形式的資訊內容；可介紹設備、流程或其他事物。"@zh-Hant owl:sameAs "影片形式的資訊內容；可介紹設備、流程或其他事物。"@zh-Hant .
+
+"待盤點紀錄"@zh-Hant owl:sameAs "待盤點紀錄"@zh-Hant .
+
+"後方座椅"@zh-Hant owl:sameAs "後方座椅"@zh-Hant .
+
+"後方接待與桌椅可見區"@zh-Hant owl:sameAs "後方接待與桌椅可見區"@zh-Hant .
+
+"後方桌子"@zh-Hant owl:sameAs "後方桌子"@zh-Hant .
+
+"後方淺色櫃組"@zh-Hant owl:sameAs "後方淺色櫃組"@zh-Hant .
+
+"抽屜"@zh-Hant owl:sameAs "抽屜"@zh-Hant .
+
+"拍攝場景"@zh-Hant owl:sameAs "拍攝場景"@zh-Hant .
+
+"拍攝或呈現空間"@zh-Hant owl:sameAs "拍攝或呈現空間"@zh-Hant .
+
+"採用設計"@zh-Hant owl:sameAs "採用設計"@zh-Hant .
+
+"採用設計理念"@zh-Hant owl:sameAs "採用設計理念"@zh-Hant .
+
+"接待廳"@zh-Hant owl:sameAs "接待廳"@zh-Hant .
+
+"接待廳全景人工視覺盤點"@zh-Hant owl:sameAs "接待廳全景人工視覺盤點"@zh-Hant .
+
+"接待廳既有資料對應"@zh-Hant owl:sameAs "接待廳既有資料對應"@zh-Hant .
+
+"接待檯"@zh-Hant owl:sameAs "接待檯"@zh-Hant .
+
+"描述具體設計及理由的文件內容。"@zh-Hant owl:sameAs "描述具體設計及理由的文件內容。"@zh-Hant .
+
+"插花擺飾"@zh-Hant owl:sameAs "插花擺飾"@zh-Hant .
+
+"收納櫃"@zh-Hant owl:sameAs "收納櫃"@zh-Hant .
+
+"收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"@zh-Hant owl:sameAs "收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"@zh-Hant .
+
+"收納高櫃使用影片"@zh-Hant owl:sameAs "收納高櫃使用影片"@zh-Hant .
+
+"整合式冰箱使用影片"@zh-Hant owl:sameAs "整合式冰箱使用影片"@zh-Hant .
+
+"文件內容"@zh-Hant owl:sameAs "文件內容"@zh-Hant .
+
+"文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"@zh-Hant owl:sameAs "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"@zh-Hant .
+
+"文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"@zh-Hant owl:sameAs "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"@zh-Hant .
+
+"文件表達的允許行為內容；不因畫面可見或物件存在就成立。"@zh-Hant owl:sameAs "文件表達的允許行為內容；不因畫面可見或物件存在就成立。"@zh-Hant .
+
+"文件表達的禁止行為內容；須保留適用條件與來源。"@zh-Hant owl:sameAs "文件表達的禁止行為內容；須保留適用條件與來源。"@zh-Hant .
+
+"是…的一部分"@zh-Hant owl:sameAs "是…的一部分"@zh-Hant .
+
+"有來源的說法"@zh-Hant owl:sameAs "有來源的說法"@zh-Hant .
+
+"有參考方向的位置說明"@zh-Hant owl:sameAs "有參考方向的位置說明"@zh-Hant .
+
+"有操作說明影片"@zh-Hant owl:sameAs "有操作說明影片"@zh-Hant .
+
+"有組織的資訊內容，例如手冊、報價文件或設計說明。"@zh-Hant owl:sameAs "有組織的資訊內容，例如手冊、報價文件或設計說明。"@zh-Hant .
+
+"有蓋金屬鍋"@zh-Hant owl:sameAs "有蓋金屬鍋"@zh-Hant .
+
+"本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"@zh-Hant owl:sameAs "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"@zh-Hant .
+
+"某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"@zh-Hant owl:sameAs "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"@zh-Hant .
+
+"條文版本"@zh-Hant owl:sameAs "條文版本"@zh-Hant .
+
+"條號"@zh-Hant owl:sameAs "條號"@zh-Hant .
+
+"檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"@zh-Hant owl:sameAs "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"@zh-Hant .
+
+"檯面上方中央上櫃單元"@zh-Hant owl:sameAs "檯面上方中央上櫃單元"@zh-Hant .
+
+"檯面上方靠冰箱上櫃單元"@zh-Hant owl:sameAs "檯面上方靠冰箱上櫃單元"@zh-Hant .
+
+"檯面上方靠烤箱上櫃單元"@zh-Hant owl:sameAs "檯面上方靠烤箱上櫃單元"@zh-Hant .
+
+"檯面下方右側四層抽屜模組"@zh-Hant owl:sameAs "檯面下方右側四層抽屜模組"@zh-Hant .
+
+"檯面下方左側櫃模組"@zh-Hant owl:sameAs "檯面下方左側櫃模組"@zh-Hant .
+
+"檯面左側整合式冰箱"@zh-Hant owl:sameAs "檯面左側整合式冰箱"@zh-Hant .
+
+"檯面辨識區段"@zh-Hant owl:sameAs "檯面辨識區段"@zh-Hant .
+
+"櫃牆工作檯面"@zh-Hant owl:sameAs "櫃牆工作檯面"@zh-Hant .
+
+"櫃牆檯面書籍"@zh-Hant owl:sameAs "櫃牆檯面書籍"@zh-Hant .
+
+"櫃牆背板"@zh-Hant owl:sameAs "櫃牆背板"@zh-Hant .
+
+"櫃體辨識單元"@zh-Hant owl:sameAs "櫃體辨識單元"@zh-Hant .
+
+"權利內容"@zh-Hant owl:sameAs "權利內容"@zh-Hant .
+
+"此專案以烤箱指設備本體，不包含整組周圍櫃體。"@zh-Hant owl:sameAs "此專案以烤箱指設備本體，不包含整組周圍櫃體。"@zh-Hant .
+
+"水槽、水龍頭等實體配備。"@zh-Hant owl:sameAs "水槽、水龍頭等實體配備。"@zh-Hant .
+
+"水槽島台下部"@zh-Hant owl:sameAs "水槽島台下部"@zh-Hant .
+
+"法域"@zh-Hant owl:sameAs "法域"@zh-Hant .
+
+"法律文件"@zh-Hant owl:sameAs "法律文件"@zh-Hant .
+
+"法律文件適用的司法管轄範圍之識別。"@zh-Hant owl:sameAs "法律文件適用的司法管轄範圍之識別。"@zh-Hant .
+
+"法律規範"@zh-Hant owl:sameAs "法律規範"@zh-Hant .
+
+"法律角色定義"@zh-Hant owl:sameAs "法律角色定義"@zh-Hant .
+
+"法律適用評估"@zh-Hant owl:sameAs "法律適用評估"@zh-Hant .
+
+"法律領域框架：不含具體法律判斷"@zh-Hant owl:sameAs "法律領域框架：不含具體法律判斷"@zh-Hant .
+
+"法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"@zh-Hant owl:sameAs "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"@zh-Hant .
+
+"法規版本"@zh-Hant owl:sameAs "法規版本"@zh-Hant .
+
+"灰色櫃牆辨識區"@zh-Hant owl:sameAs "灰色櫃牆辨識區"@zh-Hant .
+
+"為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"@zh-Hant owl:sameAs "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"@zh-Hant .
+
+"烤箱旁收納高櫃"@zh-Hant owl:sameAs "烤箱旁收納高櫃"@zh-Hant .
+
+"烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"@zh-Hant owl:sameAs "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"@zh-Hant .
+
+"燈具"@zh-Hant owl:sameAs "燈具"@zh-Hant .
+
+"物理物件"@zh-Hant owl:sameAs "物理物件"@zh-Hant .
+
+"特定法域、版本與效力狀態的法規文件。"@zh-Hant owl:sameAs "特定法域、版本與效力狀態的法規文件。"@zh-Hant .
+
+"特定當事人之間的約定文件內容。"@zh-Hant owl:sameAs "特定當事人之間的約定文件內容。"@zh-Hant .
+
+"玻璃窗與入口構件"@zh-Hant owl:sameAs "玻璃窗與入口構件"@zh-Hant .
+
+"生效起日"@zh-Hant owl:sameAs "生效起日"@zh-Hant .
+
+"生效迄日"@zh-Hant owl:sameAs "生效迄日"@zh-Hant .
+
+"用來支持說法的觀察、文件或確認紀錄。"@zh-Hant owl:sameAs "用來支持說法的觀察、文件或確認紀錄。"@zh-Hant .
+
+"用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"@zh-Hant owl:sameAs "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"@zh-Hant .
+
+"用途可能尚未確認的實體面板，不自動推定為櫃門。"@zh-Hant owl:sameAs "用途可能尚未確認的實體面板，不自動推定為櫃門。"@zh-Hant .
+
+"由…提出"@zh-Hant owl:sameAs "由…提出"@zh-Hant .
+
+"由文件支持"@zh-Hant owl:sameAs "由文件支持"@zh-Hant .
+
+"由證據支持"@zh-Hant owl:sameAs "由證據支持"@zh-Hant .
+
+"白色壺形花器"@zh-Hant owl:sameAs "白色壺形花器"@zh-Hant .
+
+"白色研缽狀器皿"@zh-Hant owl:sameAs "白色研缽狀器皿"@zh-Hant .
+
+"直接隸屬於"@zh-Hant owl:sameAs "直接隸屬於"@zh-Hant .
+
+"禁止內容"@zh-Hant owl:sameAs "禁止內容"@zh-Hant .
+
+"空間中可獨立辨識的實體設備。"@zh-Hant owl:sameAs "空間中可獨立辨識的實體設備。"@zh-Hant .
+
+"空間區域"@zh-Hant owl:sameAs "空間區域"@zh-Hant .
+
+"紅白資訊展示牌一"@zh-Hant owl:sameAs "紅白資訊展示牌一"@zh-Hant .
+
+"紅白資訊展示牌二"@zh-Hant owl:sameAs "紅白資訊展示牌二"@zh-Hant .
+
+"組織"@zh-Hant owl:sameAs "組織"@zh-Hant .
+
+"經辨識的實際室內空間；一個空間可被多個場景拍到。"@zh-Hant owl:sameAs "經辨識的實際室內空間；一個空間可被多個場景拍到。"@zh-Hant .
+
+"維修過程"@zh-Hant owl:sameAs "維修過程"@zh-Hant .
+
+"置物櫃"@zh-Hant owl:sameAs "置物櫃"@zh-Hant .
+
+"義務內容"@zh-Hant owl:sameAs "義務內容"@zh-Hant .
+
+"舊盤點 REC-C06"@zh-Hant owl:sameAs "舊盤點 REC-C06"@zh-Hant .
+
+"舊盤點 REC-S02"@zh-Hant owl:sameAs "舊盤點 REC-S02"@zh-Hant .
+
+"舊盤點編號"@zh-Hant owl:sameAs "舊盤點編號"@zh-Hant .
+
+"舊編號修訂紀錄"@zh-Hant owl:sameAs "舊編號修訂紀錄"@zh-Hant .
+
+"舊編號轉向物件"@zh-Hant owl:sameAs "舊編號轉向物件"@zh-Hant .
+
+"藍白資訊展示牌"@zh-Hant owl:sameAs "藍白資訊展示牌"@zh-Hant .
+
+"行動者"@zh-Hant owl:sameAs "行動者"@zh-Hant .
+
+"術語對應類別"@zh-Hant owl:sameAs "術語對應類別"@zh-Hant .
+
+"術語概念"@zh-Hant owl:sameAs "術語概念"@zh-Hant .
+
+"術語模組：詞與概念分開"@zh-Hant owl:sameAs "術語模組：詞與概念分開"@zh-Hant .
+
+"表達規範"@zh-Hant owl:sameAs "表達規範"@zh-Hant .
+
+"規範描述角色"@zh-Hant owl:sameAs "規範描述角色"@zh-Hant .
+
+"記錄左右等視角相依關係；不直接當成全域幾何事實。"@zh-Hant owl:sameAs "記錄左右等視角相依關係；不直接當成全域幾何事實。"@zh-Hant .
+
+"記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"@zh-Hant owl:sameAs "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"@zh-Hant .
+
+"設備"@zh-Hant owl:sameAs "設備"@zh-Hant .
+
+"設計理念"@zh-Hant owl:sameAs "設計理念"@zh-Hant .
+
+"設計說明"@zh-Hant owl:sameAs "設計說明"@zh-Hant .
+
+"許可內容"@zh-Hant owl:sameAs "許可內容"@zh-Hant .
+
+"評估依據條文"@zh-Hant owl:sameAs "評估依據條文"@zh-Hant .
+
+"說法內容"@zh-Hant owl:sameAs "說法內容"@zh-Hant .
+
+"說法所指對象"@zh-Hant owl:sameAs "說法所指對象"@zh-Hant .
+
+"證據紀錄"@zh-Hant owl:sameAs "證據紀錄"@zh-Hant .
+
+"資訊內容"@zh-Hant owl:sameAs "資訊內容"@zh-Hant .
+
+"辨識分區"@zh-Hant owl:sameAs "辨識分區"@zh-Hant .
+
+"透明圓筒容器"@zh-Hant owl:sameAs "透明圓筒容器"@zh-Hant .
+
+"透明裝飾吊燈"@zh-Hant owl:sameAs "透明裝飾吊燈"@zh-Hant .
+
+"通用基礎核心：物件、資訊、空間、事件與部分"@zh-Hant owl:sameAs "通用基礎核心：物件、資訊、空間、事件與部分"@zh-Hant .
+
+"適用條件"@zh-Hant owl:sameAs "適用條件"@zh-Hant .
+
+"適用法域"@zh-Hant owl:sameAs "適用法域"@zh-Hant .
+
+"金屬色裝飾物"@zh-Hant owl:sameAs "金屬色裝飾物"@zh-Hant .
+
+"針對特定個案、條文版本與條件提出的有來源評估。"@zh-Hant owl:sameAs "針對特定個案、條文版本與條件提出的有來源評估。"@zh-Hant .
+
+"針對設備執行維修或保養的過程。"@zh-Hant owl:sameAs "針對設備執行維修或保養的過程。"@zh-Hant .
+
+"隸屬法規版本"@zh-Hant owl:sameAs "隸屬法規版本"@zh-Hant .
+
+"隸屬特定法規版本的條文內容。"@zh-Hant owl:sameAs "隸屬特定法規版本的條文內容。"@zh-Hant .
+
+"面板"@zh-Hant owl:sameAs "面板"@zh-Hant .
+
+"高彈簧式水龍頭"@zh-Hant owl:sameAs "高彈簧式水龍頭"@zh-Hant .
+
+"黑色單槽水槽"@zh-Hant owl:sameAs "黑色單槽水槽"@zh-Hant .
+
+"黑色玻璃爐面"@zh-Hant owl:sameAs "黑色玻璃爐面"@zh-Hant .
+
+xsd:date a rdfs:Datatype ;
+    owl:sameAs xsd:date .
+
+owl:Nothing a owl:Class ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000003>,
+        <http://purl.obolibrary.org/obo/BFO_0000040>,
+        <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Nothing,
+        owl:Thing,
+        skos:Concept,
+        prov:Agent,
+        prov:Entity,
+        prov:Organization,
+        ns2:Agent,
+        ns2:Appliance,
+        ns2:BuildingZone,
+        ns2:CabinetUnit,
+        ns2:Claim,
+        ns2:Contract,
+        ns2:DesignPrinciple,
+        ns2:DesignSpecification,
+        ns2:DisplayObject,
+        ns2:Document,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Event,
+        ns2:EvidenceRecord,
+        ns2:Fixture,
+        ns2:Furniture,
+        ns2:ImageContent,
+        ns2:InformationContent,
+        ns2:Installation,
+        ns2:InventoryTask,
+        ns2:Jurisdiction,
+        ns2:LegalArticle,
+        ns2:LegalAssessment,
+        ns2:LegalDocument,
+        ns2:LegalNorm,
+        ns2:LegalRole,
+        ns2:Light,
+        ns2:Maintenance,
+        ns2:MediaContent,
+        ns2:ObligationSpecification,
+        ns2:Organization,
+        ns2:Oven,
+        ns2:Panel,
+        ns2:PermissionSpecification,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface,
+        ns2:ProhibitionSpecification,
+        ns2:Refrigerator,
+        ns2:RetiredIdentifierRecord,
+        ns2:RightSpecification,
+        ns2:RoomSpace,
+        ns2:Scene,
+        ns2:Sign,
+        ns2:SpatialAssertion,
+        ns2:SpatialRegion,
+        ns2:StatuteVersion,
+        ns2:SurfaceRegion,
+        ns2:TerminologyConcept,
+        ns2:VideoContent,
+        ns2:ViewRegion,
+        <https://w3id.org/bot#Space>,
+        <https://w3id.org/bot#Zone> ;
+    owl:equivalentClass owl:Nothing ;
+    owl:sameAs owl:Nothing .
+
+prov:Organization owl:sameAs prov:Organization .
+
+ns1:Fixture rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Fixture,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Fixture .
+
+ns1:Furniture rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Furniture,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Furniture .
+
+ns1:REC-E02 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Appliance,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject ;
+    rdfs:label "黑色玻璃爐面"@zh-Hant ;
+    rdfs:comment "未確認為電磁爐或其他加熱技術。" ;
+    owl:sameAs ns1:REC-E02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "爐具",
+        "爐子",
+        "爐面" ;
+    ns1:anchor "島台靠金屬鍋的一端" ;
+    ns1:label "黑色玻璃爐面" ;
+    ns1:note "未確認為電磁爐或其他加熱技術。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z02 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-E03 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Fixture,
+        ns2:Entity,
+        ns2:Fixture,
+        ns2:PhysicalObject ;
+    rdfs:label "黑色單槽水槽"@zh-Hant ;
+    owl:sameAs ns1:REC-E03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "水槽",
+        "洗碗槽" ;
+    ns1:anchor "島台靠高彈簧式水龍頭的一端" ;
+    ns1:label "黑色單槽水槽" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z02 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-S01-Z1 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SurfaceRegion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SurfaceRegion,
+        ns2:ViewRegion ;
+    rdfs:label "島台檯面水槽區"@zh-Hant ;
+    owl:sameAs ns1:REC-S01-Z1 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "島台檯面水槽區" ;
+    ns1:partOf ns1:REC-S01 ;
+    ns1:source ns1:SRC-MODEL ;
+    ns2:directPartOf ns1:REC-S01 ;
+    ns2:partOf ns1:REC-S01 .
+
+ns1:REC-S01-Z2 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:SurfaceRegion,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SurfaceRegion,
+        ns2:ViewRegion ;
+    rdfs:label "島台檯面爐面區"@zh-Hant ;
+    owl:sameAs ns1:REC-S01-Z2 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "島台檯面爐面區" ;
+    ns1:partOf ns1:REC-S01 ;
+    ns1:source ns1:SRC-MODEL ;
+    ns2:directPartOf ns1:REC-S01 ;
+    ns2:partOf ns1:REC-S01 .
+
+ns1:REC-V01 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Video,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    rdfs:label "整合式冰箱使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    owl:sameAs ns1:REC-V01 ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:about ns1:REC-FR01 ;
+    ns1:anchor "面向櫃牆，冰箱左側" ;
+    ns1:displayedIn ns1:REC-SCENE01 ;
+    ns1:label "整合式冰箱使用影片" ;
+    ns1:note "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    ns1:source ns1:SRC-USER ;
+    ns1:status "userConfirmed" ;
+    ns2:about ns1:REC-FR01 ;
+    ns2:displayedIn ns1:REC-SCENE01 .
+
+ns1:REC-V02 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Video,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    rdfs:label "收納高櫃使用影片"@zh-Hant ;
+    rdfs:comment "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    owl:sameAs ns1:REC-V02 ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:about ns1:REC-C07 ;
+    ns1:anchor "面向櫃牆，收納高櫃右側" ;
+    ns1:displayedIn ns1:REC-SCENE01 ;
+    ns1:label "收納高櫃使用影片" ;
+    ns1:note "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" ;
+    ns1:source ns1:SRC-USER ;
+    ns1:status "userConfirmed" ;
+    ns2:about ns1:REC-C07 ;
+    ns2:displayedIn ns1:REC-SCENE01 .
+
+ns1:REC-Z03 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Zone,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:ViewRegion ;
+    rdfs:label "後方接待與桌椅可見區"@zh-Hant ;
+    owl:sameAs ns1:REC-Z03 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "後方接待與桌椅可見區" ;
+    ns1:source ns1:SRC-MODEL .
+
+ns1:RetiredIdentifier rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    owl:sameAs ns1:RetiredIdentifier .
+
+ns1:Sign rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:Sign ;
+    owl:sameAs ns1:Sign .
+
+ns1:SurfaceRegion rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SurfaceRegion,
+        ns2:ViewRegion ;
+    owl:sameAs ns1:SurfaceRegion .
+
+ns1:Video rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    owl:sameAs ns1:Video .
+
+ns2:adoptsDesign a owl:ObjectProperty ;
+    rdfs:label "採用設計"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:DesignSpecification,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:subPropertyOf ns2:adoptsDesign ;
+    owl:equivalentProperty ns2:adoptsDesign ;
+    owl:sameAs ns2:adoptsDesign .
+
+ns2:applicabilityConditions a owl:DatatypeProperty ;
+    rdfs:label "適用條件"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:applicabilityConditions ;
+    owl:equivalentProperty ns2:applicabilityConditions ;
+    owl:sameAs ns2:applicabilityConditions .
+
+ns2:articleNumber a owl:DatatypeProperty ;
+    rdfs:label "條號"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalArticle ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:articleNumber ;
+    owl:equivalentProperty ns2:articleNumber ;
+    owl:sameAs ns2:articleNumber .
+
+ns2:articleOf a owl:ObjectProperty ;
+    rdfs:label "隸屬法規版本"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalArticle ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument,
+        ns2:StatuteVersion ;
+    rdfs:subPropertyOf ns2:articleOf,
+        ns2:directPartOf,
+        ns2:partOf ;
+    owl:equivalentProperty ns2:articleOf ;
+    owl:sameAs ns2:articleOf .
+
+ns2:assertedBy a owl:ObjectProperty ;
+    rdfs:label "由…提出"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range owl:Thing,
+        prov:Agent,
+        ns2:Agent,
+        ns2:Entity ;
+    rdfs:subPropertyOf prov:wasAttributedTo,
+        ns2:assertedBy ;
+    owl:equivalentProperty ns2:assertedBy ;
+    owl:sameAs ns2:assertedBy .
+
+ns2:assertionText a owl:DatatypeProperty ;
+    rdfs:label "說法內容"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:assertionText ;
+    owl:equivalentProperty ns2:assertionText ;
+    owl:sameAs ns2:assertionText .
+
+ns2:basedOnArticle a owl:ObjectProperty ;
+    rdfs:label "評估依據條文"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalAssessment ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalArticle ;
+    rdfs:subPropertyOf ns2:basedOnArticle ;
+    owl:equivalentProperty ns2:basedOnArticle ;
+    owl:sameAs ns2:basedOnArticle .
+
+ns2:claimAbout a owl:ObjectProperty ;
+    rdfs:label "說法所指對象"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:claimAbout ;
+    owl:equivalentProperty ns2:claimAbout ;
+    owl:sameAs ns2:claimAbout .
+
+ns2:depictsSpace a owl:ObjectProperty ;
+    rdfs:label "拍攝或呈現空間"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:range owl:Thing,
+        ns2:Entity,
+        ns2:SpatialRegion ;
+    rdfs:subPropertyOf ns2:depictsSpace ;
+    owl:equivalentProperty ns2:depictsSpace ;
+    owl:sameAs ns2:depictsSpace .
+
+ns2:describesRole a owl:ObjectProperty ;
+    rdfs:label "規範描述角色"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalRole ;
+    rdfs:subPropertyOf ns2:describesRole ;
+    owl:equivalentProperty ns2:describesRole ;
+    owl:sameAs ns2:describesRole .
+
+ns2:effectiveFrom a owl:DatatypeProperty ;
+    rdfs:label "生效起日"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf ns2:effectiveFrom ;
+    owl:equivalentProperty ns2:effectiveFrom ;
+    owl:sameAs ns2:effectiveFrom .
+
+ns2:effectiveUntil a owl:DatatypeProperty ;
+    rdfs:label "生效迄日"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    rdfs:range xsd:date ;
+    rdfs:subPropertyOf ns2:effectiveUntil ;
+    owl:equivalentProperty ns2:effectiveUntil ;
+    owl:sameAs ns2:effectiveUntil .
+
+ns2:expressesNorm a owl:ObjectProperty ;
+    rdfs:label "表達規範"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalArticle ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm ;
+    rdfs:subPropertyOf ns2:expressesNorm ;
+    owl:equivalentProperty ns2:expressesNorm ;
+    owl:sameAs ns2:expressesNorm .
+
+ns2:hasDesignPrinciple a owl:ObjectProperty ;
+    rdfs:label "採用設計理念"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:DesignSpecification,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:DesignPrinciple,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:subPropertyOf ns2:hasDesignPrinciple ;
+    owl:equivalentProperty ns2:hasDesignPrinciple ;
+    owl:sameAs ns2:hasDesignPrinciple .
+
+ns2:hasEvidence a owl:ObjectProperty ;
+    rdfs:label "具有證據"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    rdfs:subPropertyOf ns2:hasEvidence ;
+    owl:equivalentProperty ns2:hasEvidence ;
+    owl:sameAs ns2:hasEvidence .
+
+ns2:hasPart a owl:ObjectProperty ;
+    rdfs:label "包含部分"@zh-Hant ;
+    rdfs:domain owl:Thing,
+        ns2:Entity ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:hasPart ;
+    owl:equivalentProperty ns2:hasPart ;
+    owl:inverseOf ns2:partOf ;
+    owl:sameAs ns2:hasPart .
+
+ns2:hasParty a owl:ObjectProperty ;
+    rdfs:label "契約當事人"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Contract,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    rdfs:range owl:Thing,
+        prov:Agent,
+        ns2:Agent,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:hasParty ;
+    owl:equivalentProperty ns2:hasParty ;
+    owl:sameAs ns2:hasParty .
+
+ns2:inJurisdiction a owl:ObjectProperty ;
+    rdfs:label "適用法域"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Jurisdiction ;
+    rdfs:subPropertyOf ns2:inJurisdiction ;
+    owl:equivalentProperty ns2:inJurisdiction ;
+    owl:sameAs ns2:inJurisdiction .
+
+ns2:legacyIdentifier a owl:DatatypeProperty ;
+    rdfs:label "舊盤點編號"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:legacyIdentifier ;
+    owl:equivalentProperty ns2:legacyIdentifier ;
+    owl:sameAs ns2:legacyIdentifier .
+
+ns2:locatedIn a owl:ObjectProperty ;
+    rdfs:label "實際位於"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range owl:Thing,
+        ns2:Entity,
+        ns2:SpatialRegion ;
+    rdfs:subPropertyOf ns2:locatedIn ;
+    owl:equivalentProperty ns2:locatedIn ;
+    owl:sameAs ns2:locatedIn .
+
+ns2:performedOn a owl:ObjectProperty ;
+    rdfs:label "作用於設備"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000003>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Event ;
+    rdfs:range <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:subPropertyOf ns2:performedOn ;
+    owl:equivalentProperty ns2:performedOn ;
+    owl:sameAs ns2:performedOn .
+
+ns2:referenceFrame a owl:DatatypeProperty ;
+    rdfs:label "位置參考方向"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:referenceFrame ;
+    owl:equivalentProperty ns2:referenceFrame ;
+    owl:sameAs ns2:referenceFrame .
+
+ns2:reviewStatus a owl:DatatypeProperty ;
+    rdfs:label "審核狀態"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalAssessment ;
+    rdfs:range xsd:string ;
+    rdfs:subPropertyOf ns2:reviewStatus ;
+    owl:equivalentProperty ns2:reviewStatus ;
+    owl:sameAs ns2:reviewStatus .
+
+ns2:supportedBy a owl:ObjectProperty ;
+    rdfs:label "由證據支持"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    rdfs:subPropertyOf ns2:supportedBy ;
+    owl:equivalentProperty ns2:supportedBy ;
+    owl:sameAs ns2:supportedBy .
+
+ns2:supportedByDocument a owl:ObjectProperty ;
+    rdfs:label "由文件支持"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:subPropertyOf prov:wasDerivedFrom,
+        ns2:supportedByDocument ;
+    owl:equivalentProperty ns2:supportedByDocument ;
+    owl:sameAs ns2:supportedByDocument .
+
+ns2:usesConcept a owl:ObjectProperty ;
+    rdfs:label "使用術語概念"@zh-Hant ;
+    rdfs:domain owl:Thing,
+        ns2:Entity ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        skos:Concept,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:TerminologyConcept ;
+    rdfs:subPropertyOf ns2:usesConcept ;
+    owl:equivalentProperty ns2:usesConcept ;
+    owl:sameAs ns2:usesConcept .
+
+<https://w3id.org/bot#Space> owl:sameAs <https://w3id.org/bot#Space> .
+
+"REC-C06" a xsd:string ;
+    owl:sameAs "REC-C06" .
+
+"REC-S02" a xsd:string ;
+    owl:sameAs "REC-S02" .
+
+"https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" owl:sameAs "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" .
+
+"installedAt" owl:sameAs "installedAt" .
+
+"不因外觀為灰色門板而歸為一般置物櫃。" owl:sameAs "不因外觀為灰色門板而歸為一般置物櫃。" .
+
+"使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" owl:sameAs "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" .
+
+"依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" owl:sameAs "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" .
+
+"保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" owl:sameAs "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" .
+
+"修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" owl:sameAs "修正重複盤點，不使用 owl:sameAs 宣稱櫃箱與烤箱相同。" .
+
+"只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" owl:sameAs "只盤點全景實拍的罐子；影片中的罐子不計入。數量與逐件邊界待確認。" .
+
+"各段應逐一定位，不能當成同一盞燈。" owl:sameAs "各段應逐一定位，不能當成同一盞燈。" .
+
+"四片可見抽屜面板；容量與開啟機構未確認。" owl:sameAs "四片可見抽屜面板；容量與開啟機構未確認。" .
+
+"地坪" owl:sameAs "地坪" .
+
+"尚不能確認是門、抽面或其他面板。" owl:sameAs "尚不能確認是門、抽面或其他面板。" .
+
+"島台檯面" owl:sameAs "島台檯面" .
+
+"嵌入式烤箱" owl:sameAs "嵌入式烤箱" .
+
+"拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" owl:sameAs "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" .
+
+"接待檯" owl:sameAs "接待檯" .
+
+"撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" owl:sameAs "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" .
+
+"暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" owl:sameAs "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" .
+
+"未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" owl:sameAs "未確認是否為收納櫃、櫃數與門板邊界；撤回 REC-C08 已確認物件身分。" .
+
+"未確認為電磁爐或其他加熱技術。" owl:sameAs "未確認為電磁爐或其他加熱技術。" .
+
+"檯面" owl:sameAs "檯面" .
+
+"櫃牆工作檯面" owl:sameAs "櫃牆工作檯面" .
+
+"櫃牆背板" owl:sameAs "櫃牆背板" .
+
+"資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" owl:sameAs "資訊媒體，不是牆上的實體掛畫；也不表示所有設備皆由該廠商保固。" .
+
+"距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" owl:sameAs "距離與遮蔽限制，須跨場景辨識；不建立單一實體 REC-C09。" .
+
+"逐扇／逐片邊界、開啟方式及入口門分類待確認。" owl:sameAs "逐扇／逐片邊界、開啟方式及入口門分類待確認。" .
+
+"逐段定位與用途待確認。" owl:sameAs "逐段定位與用途待確認。" .
+
+"逐盞定位與總數待確認。" owl:sameAs "逐盞定位與總數待確認。" .
+
+"面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" owl:sameAs "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" .
+
+"須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" owl:sameAs "須逐張定位並確認跨場景同一性，不建立泛稱的單一椅子。" .
+
+"須逐本近照辨識，尚不提供虛構的單本 ID。" owl:sameAs "須逐本近照辨識，尚不提供虛構的單本 ID。" .
+
+"冰箱"@zh-Hant owl:sameAs "冰箱"@zh-Hant .
+
+"嵌入式烤箱"@zh-Hant owl:sameAs "嵌入式烤箱"@zh-Hant .
+
+"烤箱"@zh-Hant owl:sameAs "烤箱"@zh-Hant .
+
+ns1:Appliance rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Appliance .
+
+ns1:REC-C01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "檯面上方靠冰箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    owl:sameAs ns1:REC-C01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "上櫃",
+        "櫃子",
+        "置物櫃",
+        "靠冰箱上櫃" ;
+    ns1:anchor "面向櫃牆時三片門板中的第1片，由冰箱往烤箱排列" ;
+    ns1:label "檯面上方靠冰箱上櫃單元" ;
+    ns1:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "boundaryProvisional" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C02 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "檯面上方中央上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    owl:sameAs ns1:REC-C02 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "上櫃",
+        "中央上櫃",
+        "櫃子",
+        "置物櫃" ;
+    ns1:anchor "面向櫃牆時三片門板中的第2片，由冰箱往烤箱排列" ;
+    ns1:label "檯面上方中央上櫃單元" ;
+    ns1:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "boundaryProvisional" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C03 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "檯面上方靠烤箱上櫃單元"@zh-Hant ;
+    rdfs:comment "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    owl:sameAs ns1:REC-C03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "上櫃",
+        "櫃子",
+        "置物櫃",
+        "靠烤箱上櫃" ;
+    ns1:anchor "面向櫃牆時三片門板中的第3片，由冰箱往烤箱排列" ;
+    ns1:label "檯面上方靠烤箱上櫃單元" ;
+    ns1:note "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "boundaryProvisional" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-C07 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "烤箱旁收納高櫃"@zh-Hant ;
+    owl:sameAs ns1:REC-C07 ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:aliases "拉籃櫃",
+        "收納高櫃",
+        "櫃子",
+        "置物櫃",
+        "高櫃" ;
+    ns1:anchor "烤箱右側窄高櫃" ;
+    ns1:hasUsageVideo ns1:REC-V02 ;
+    ns1:label "烤箱旁收納高櫃" ;
+    ns1:source ns1:SRC-USER ;
+    ns1:status "userConfirmed" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:hasInstructionVideo ns1:REC-V02 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-FR01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Appliance,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject,
+        ns2:Refrigerator ;
+    rdfs:label "檯面左側整合式冰箱"@zh-Hant ;
+    rdfs:comment "不因外觀為灰色門板而歸為一般置物櫃。" ;
+    owl:sameAs ns1:REC-FR01 ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:aliases "冰箱",
+        "左側高櫃",
+        "整合式冰箱" ;
+    ns1:anchor "灰色櫃牆檯面左側" ;
+    ns1:hasUsageVideo ns1:REC-V01 ;
+    ns1:label "檯面左側整合式冰箱" ;
+    ns1:note "不因外觀為灰色門板而歸為一般置物櫃。" ;
+    ns1:source ns1:SRC-USER ;
+    ns1:status "userConfirmed" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:hasInstructionVideo ns1:REC-V01 ;
+    ns2:usesConcept ns2:TERM-REFRIGERATOR ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:Source rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    owl:sameAs ns1:Source .
+
+ns1:Zone rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:ViewRegion ;
+    owl:sameAs ns1:Zone .
+
+ns2:Installation a owl:Class ;
+    rdfs:label "安裝過程"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000003>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Event,
+        ns2:Installation ;
+    owl:equivalentClass ns2:Installation ;
+    owl:sameAs ns2:Installation ;
+    skos:definition "將設備安裝至特定位置的過程。"@zh-Hant .
+
+ns2:Maintenance a owl:Class ;
+    rdfs:label "維修過程"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000003>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Event,
+        ns2:Maintenance ;
+    owl:equivalentClass ns2:Maintenance ;
+    owl:sameAs ns2:Maintenance ;
+    skos:definition "針對設備執行維修或保養的過程。"@zh-Hant .
+
+ns2:ObligationSpecification a owl:Class ;
+    rdfs:label "義務內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm,
+        ns2:ObligationSpecification ;
+    owl:equivalentClass ns2:ObligationSpecification ;
+    owl:sameAs ns2:ObligationSpecification ;
+    skos:definition "文件所表達的義務規範內容，需核對條件、主體與法規或契約版本。"@zh-Hant .
+
+ns2:Organization a owl:Class ;
+    rdfs:label "組織"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        prov:Agent,
+        prov:Organization,
+        ns2:Agent,
+        ns2:Entity,
+        ns2:Organization ;
+    owl:equivalentClass ns2:Organization ;
+    owl:sameAs ns2:Organization ;
+    skos:definition "品牌公司、管理組織等行動者。"@zh-Hant .
+
+ns2:PermissionSpecification a owl:Class ;
+    rdfs:label "許可內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm,
+        ns2:PermissionSpecification ;
+    owl:equivalentClass ns2:PermissionSpecification ;
+    owl:sameAs ns2:PermissionSpecification ;
+    skos:definition "文件表達的允許行為內容；不因畫面可見或物件存在就成立。"@zh-Hant .
+
+ns2:ProhibitionSpecification a owl:Class ;
+    rdfs:label "禁止內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm,
+        ns2:ProhibitionSpecification ;
+    owl:equivalentClass ns2:ProhibitionSpecification ;
+    owl:sameAs ns2:ProhibitionSpecification ;
+    skos:definition "文件表達的禁止行為內容；須保留適用條件與來源。"@zh-Hant .
+
+ns2:RightSpecification a owl:Class ;
+    rdfs:label "權利內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm,
+        ns2:RightSpecification ;
+    owl:equivalentClass ns2:RightSpecification ;
+    owl:sameAs ns2:RightSpecification ;
+    skos:definition "文件所表達的權利規範內容，不直接宣告某人於個案確有該權利。"@zh-Hant .
+
+ns2:RoomSpace a owl:Class ;
+    rdfs:label "實際室內空間"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        ns2:BuildingZone,
+        ns2:Entity,
+        ns2:RoomSpace,
+        ns2:SpatialRegion,
+        <https://w3id.org/bot#Space>,
+        <https://w3id.org/bot#Zone> ;
+    owl:equivalentClass ns2:RoomSpace ;
+    owl:sameAs ns2:RoomSpace ;
+    skos:definition "經辨識的實際室內空間；一個空間可被多個場景拍到。"@zh-Hant .
+
+ns2:about a owl:ObjectProperty ;
+    rdfs:label "內容關於"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:about ;
+    owl:equivalentProperty ns2:about ;
+    owl:sameAs ns2:about .
+
+ns2:canonicalObject a owl:ObjectProperty ;
+    rdfs:label "舊編號轉向物件"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:canonicalObject ;
+    owl:equivalentProperty ns2:canonicalObject ;
+    owl:sameAs ns2:canonicalObject .
+
+ns2:displayedIn a owl:ObjectProperty ;
+    rdfs:label "在場景展示媒體"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:subPropertyOf ns2:displayedIn ;
+    owl:equivalentProperty ns2:displayedIn ;
+    owl:sameAs ns2:displayedIn .
+
+ns2:hasInstructionVideo a owl:ObjectProperty ;
+    rdfs:label "有操作說明影片"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    rdfs:subPropertyOf ns2:hasInstructionVideo ;
+    owl:equivalentProperty ns2:hasInstructionVideo ;
+    owl:sameAs ns2:hasInstructionVideo .
+
+ns2:visibleIn a owl:ObjectProperty ;
+    rdfs:label "在場景中可見"@zh-Hant ;
+    rdfs:domain <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:range <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:subPropertyOf ns2:visibleIn ;
+    owl:equivalentProperty ns2:visibleIn ;
+    owl:sameAs ns2:visibleIn .
+
+<https://w3id.org/bot#Zone> owl:sameAs <https://w3id.org/bot#Zone> .
+
+"below" owl:sameAs "below" .
+
+"boundaryProvisional" owl:sameAs "boundaryProvisional" .
+
+"上櫃" owl:sameAs "上櫃" .
+
+"展示牌" owl:sameAs "展示牌" .
+
+"資訊牌" owl:sameAs "資訊牌" .
+
+xsd:decimal a rdfs:Datatype ;
+    owl:sameAs xsd:decimal .
+
+xsd:integer a rdfs:Datatype ;
+    owl:sameAs xsd:integer .
+
+ns1:REC-E01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Appliance,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Oven,
+        ns2:PhysicalObject ;
+    rdfs:label "嵌入式烤箱"@zh-Hant ;
+    dcterms:alternative "REC-C06：已撤回的重複盤點編號" ;
+    dcterms:identifier "REC-E01" ;
+    rdfs:comment "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" ;
+    owl:sameAs ns1:REC-E01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "原稱烤箱嵌櫃",
+        "嵌入式烤箱",
+        "烤箱" ;
+    ns1:anchor "櫃牆工作檯面右側，收納高櫃左側" ;
+    ns1:label "嵌入式烤箱" ;
+    ns1:note "撤回 REC-C06 的重複盤點項；周圍櫃板只記為安裝環境，不宣稱烤箱與實體櫃箱相同。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:usesConcept ns2:TERM-OVEN ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:REC-Z02 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Zone,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:ViewRegion ;
+    rdfs:label "前景島台辨識區"@zh-Hant ;
+    owl:sameAs ns1:REC-Z02 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "前景島台辨識區" ;
+    ns1:source ns1:SRC-MODEL .
+
+ns1:Surface rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    owl:sameAs ns1:Surface .
+
+ns2:BuildingZone a owl:Class ;
+    rdfs:label "實際建築區域"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        ns2:BuildingZone,
+        ns2:Entity,
+        ns2:SpatialRegion,
+        <https://w3id.org/bot#Zone> ;
+    owl:equivalentClass ns2:BuildingZone ;
+    owl:sameAs ns2:BuildingZone ;
+    skos:definition "實際建築中的三維區域；不包括拍攝場景或任意畫面命名。"@zh-Hant .
+
+ns2:Contract a owl:Class ;
+    rdfs:label "契約"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Contract,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    owl:equivalentClass ns2:Contract ;
+    owl:sameAs ns2:Contract ;
+    skos:definition "特定當事人之間的約定文件內容。"@zh-Hant .
+
+ns2:DesignPrinciple a owl:Class ;
+    rdfs:label "設計理念"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:DesignPrinciple,
+        ns2:Entity,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:DesignPrinciple ;
+    owl:sameAs ns2:DesignPrinciple ;
+    skos:definition "可被品牌或設計方案引用的設計原則內容；須有來源。"@zh-Hant .
+
+ns2:Jurisdiction a owl:Class ;
+    rdfs:label "法域"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Jurisdiction ;
+    owl:equivalentClass ns2:Jurisdiction ;
+    owl:sameAs ns2:Jurisdiction ;
+    skos:definition "法律文件適用的司法管轄範圍之識別。"@zh-Hant .
+
+ns2:LegalRole a owl:Class ;
+    rdfs:label "法律角色定義"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalRole ;
+    owl:equivalentClass ns2:LegalRole ;
+    owl:sameAs ns2:LegalRole ;
+    skos:definition "對法律或契約角色的資訊性定義；與擔任角色的人及角色的實際成立分開。"@zh-Hant .
+
+ns2:StatuteVersion a owl:Class ;
+    rdfs:label "法規版本"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument,
+        ns2:StatuteVersion ;
+    owl:equivalentClass ns2:StatuteVersion ;
+    owl:sameAs ns2:StatuteVersion ;
+    skos:definition "特定法域、版本與效力狀態的法規文件。"@zh-Hant .
+
+ns2:directPartOf a owl:ObjectProperty ;
+    rdfs:label "直接隸屬於"@zh-Hant ;
+    rdfs:domain owl:Thing,
+        ns2:Entity ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:directPartOf,
+        ns2:partOf ;
+    owl:equivalentProperty ns2:directPartOf ;
+    owl:sameAs ns2:directPartOf .
+
+"原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" owl:sameAs "原始媒體 URL、平台媒體 ID、字幕及操作步驟尚未取得；不可據此編造操作指示。" .
+
+<http://purl.obolibrary.org/obo/BFO_0000003> owl:sameAs <http://purl.obolibrary.org/obo/BFO_0000003> .
+
+prov:Agent owl:sameAs prov:Agent .
+
+ns1:Drawer rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:Drawer .
+
+ns2:DesignSpecification a owl:Class ;
+    rdfs:label "設計說明"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:DesignSpecification,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:DesignSpecification ;
+    owl:sameAs ns2:DesignSpecification ;
+    skos:definition "描述具體設計及理由的文件內容。"@zh-Hant .
+
+ns2:ImageContent a owl:Class ;
+    rdfs:label "圖片內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:ImageContent,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    owl:equivalentClass ns2:ImageContent ;
+    owl:sameAs ns2:ImageContent ;
+    skos:definition "圖片形式的資訊內容。"@zh-Hant .
+
+ns2:LegalAssessment a owl:Class ;
+    rdfs:label "法律適用評估"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalAssessment ;
+    owl:equivalentClass ns2:LegalAssessment ;
+    owl:sameAs ns2:LegalAssessment ;
+    skos:definition "針對特定個案、條文版本與條件提出的有來源評估。"@zh-Hant .
+
+ns2:Light a owl:Class ;
+    rdfs:label "燈具"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Light,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Light ;
+    owl:sameAs ns2:Light ;
+    skos:definition "實際照明設備。"@zh-Hant .
+
+ns2:Oven a owl:Class ;
+    rdfs:label "烤箱"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:Oven,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Oven ;
+    owl:sameAs ns2:Oven ;
+    skos:definition "烤箱類型；周圍櫃箱不因此與烤箱具有同一性。"@zh-Hant .
+
+ns2:Panel a owl:Class ;
+    rdfs:label "面板"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Panel,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Panel ;
+    owl:sameAs ns2:Panel ;
+    skos:definition "用途可能尚未確認的實體面板，不自動推定為櫃門。"@zh-Hant .
+
+ns2:Refrigerator a owl:Class ;
+    rdfs:label "冰箱"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject,
+        ns2:Refrigerator ;
+    owl:equivalentClass ns2:Refrigerator ;
+    owl:sameAs ns2:Refrigerator ;
+    skos:definition "冰箱類型；個別設備以穩定 ID 識別。"@zh-Hant .
+
+"leftOf" owl:sameAs "leftOf" .
+
+"userConfirmed" owl:sameAs "userConfirmed" .
+
+"抽屜" owl:sameAs "抽屜" .
+
+owl:Ontology owl:sameAs owl:Ontology .
+
+skos:Concept owl:sameAs skos:Concept .
+
+ns1:CabinetUnit rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:CabinetUnit .
+
+ns1:REC-C04 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "檯面下方左側櫃模組"@zh-Hant ;
+    owl:sameAs ns1:REC-C04 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "下櫃",
+        "左側下櫃",
+        "櫃子",
+        "置物櫃" ;
+    ns1:anchor "靠冰箱的下櫃模組" ;
+    ns1:label "檯面下方左側櫃模組" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:hasPart ns1:REC-C04-D01,
+        ns1:REC-C04-P01 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns2:Agent a owl:Class ;
+    rdfs:label "行動者"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        prov:Agent,
+        ns2:Agent,
+        ns2:Entity ;
+    owl:equivalentClass ns2:Agent ;
+    owl:sameAs ns2:Agent ;
+    skos:definition "對活動或資訊負責的人、組織或其他行動者。"@zh-Hant .
+
+ns2:Fixture a owl:Class ;
+    rdfs:label "固定配備"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Fixture,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Fixture ;
+    owl:sameAs ns2:Fixture ;
+    skos:definition "水槽、水龍頭等實體配備。"@zh-Hant .
+
+ns2:Furniture a owl:Class ;
+    rdfs:label "家具"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Furniture,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Furniture ;
+    owl:sameAs ns2:Furniture ;
+    skos:definition "實際桌椅等家具。"@zh-Hant .
+
+ns2:Sign a owl:Class ;
+    rdfs:label "實體標示"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:Sign ;
+    owl:equivalentClass ns2:Sign ;
+    owl:sameAs ns2:Sign ;
+    skos:definition "實拍場景中的實體字樣或標示，不包含疊加媒體。"@zh-Hant .
+
+ns2:SurfaceRegion a owl:Class ;
+    rdfs:label "檯面辨識區段"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SurfaceRegion,
+        ns2:ViewRegion ;
+    owl:equivalentClass ns2:SurfaceRegion ;
+    owl:sameAs ns2:SurfaceRegion ;
+    skos:definition "同一檯面的水槽端、爐面端等辨識分區，不重複建立實體檯面。"@zh-Hant .
+
+ns2:TERM-CABINET a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        skos:Concept,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:TerminologyConcept ;
+    owl:sameAs ns2:TERM-CABINET ;
+    skos:altLabel "置物櫃"@zh-Hant ;
+    skos:definition "收納用櫃體的泛稱；需再確認個別物件，不保證所有高櫃都是收納櫃。"@zh-Hant ;
+    skos:prefLabel "收納櫃"@zh-Hant ;
+    ns2:denotesClass ns2:CabinetUnit .
+
+ns2:partOf a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "是…的一部分"@zh-Hant ;
+    rdfs:domain owl:Thing,
+        ns2:Entity ;
+    rdfs:range owl:Thing,
+        ns2:Entity ;
+    rdfs:subPropertyOf ns2:partOf ;
+    owl:equivalentProperty ns2:partOf ;
+    owl:sameAs ns2:partOf .
+
+"1.0.0" owl:sameAs "1.0.0" .
+
+"依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" owl:sameAs "依可見門板分界建立辨識單元；獨立櫃箱結構、內部配置及開啟方式待確認。" .
+
+"櫃子" owl:sameAs "櫃子" .
+
+"置物櫃" owl:sameAs "置物櫃" .
+
+ns2:Event a owl:Class ;
+    rdfs:label "事件或過程"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000003>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Event ;
+    owl:equivalentClass ns2:Event ;
+    owl:sameAs ns2:Event ;
+    skos:definition "在時間中發生的活動或變化，例如安裝與維修；影片內容不是事件本身。"@zh-Hant .
+
+ns2:LegalArticle a owl:Class ;
+    rdfs:label "條文版本"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalArticle ;
+    owl:equivalentClass ns2:LegalArticle ;
+    owl:sameAs ns2:LegalArticle ;
+    skos:definition "隸屬特定法規版本的條文內容。"@zh-Hant .
+
+ns2:TerminologyConcept a owl:Class ;
+    rdfs:label "術語概念"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        skos:Concept,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:TerminologyConcept ;
+    owl:equivalentClass ns2:TerminologyConcept ;
+    owl:sameAs ns2:TerminologyConcept ;
+    skos:definition "用於管理名稱、定義與相關術語；不是空間內的一件實體設備。"@zh-Hant .
+
+xsd:string a rdfs:Datatype ;
+    owl:sameAs xsd:string .
+
+owl:DatatypeProperty owl:sameAs owl:DatatypeProperty .
+
+ns1:REC-S03 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Surface,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    rdfs:label "櫃牆工作檯面"@zh-Hant ;
+    owl:sameAs ns1:REC-S03 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "檯面",
+        "櫃牆工作檯面" ;
+    ns1:anchor "三個上櫃下方" ;
+    ns1:label "櫃牆工作檯面" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns2:PhysicalSurface a owl:Class ;
+    rdfs:label "實體表面或表面部件"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    owl:equivalentClass ns2:PhysicalSurface ;
+    owl:sameAs ns2:PhysicalSurface ;
+    skos:definition "檯面、背板或地坪等實體表面部件；與抽象幾何區域區分。"@zh-Hant .
+
+ns2:SpatialRegion a owl:Class ;
+    rdfs:label "空間區域"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        ns2:Entity,
+        ns2:SpatialRegion ;
+    owl:equivalentClass ns2:SpatialRegion ;
+    owl:sameAs ns2:SpatialRegion ;
+    skos:definition "具有空間範圍的區域；名稱或全景照片本身不是該區域。"@zh-Hant .
+
+ns2:VideoContent a owl:Class ;
+    rdfs:label "影片內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent,
+        ns2:VideoContent ;
+    owl:equivalentClass ns2:VideoContent ;
+    owl:sameAs ns2:VideoContent ;
+    skos:definition "影片形式的資訊內容；可介紹設備、流程或其他事物。"@zh-Hant .
+
+"只記錄可見外觀與位置，不由標誌推定其他設備品牌。" owl:sameAs "只記錄可見外觀與位置，不由標誌推定其他設備品牌。" .
+
+ns1:InventoryTask rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    owl:sameAs ns1:InventoryTask .
+
+ns2:Appliance a owl:Class ;
+    rdfs:label "家電"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Appliance,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Appliance ;
+    owl:sameAs ns2:Appliance ;
+    skos:definition "具有特定使用功能的家電設備。"@zh-Hant .
+
+ns2:Drawer a owl:Class ;
+    rdfs:label "抽屜"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Drawer,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Drawer ;
+    owl:sameAs ns2:Drawer ;
+    skos:definition "可獨立辨識的抽屜部件，使用 directPartOf 指向櫃體。"@zh-Hant .
+
+ns2:EvidenceRecord a owl:Class ;
+    rdfs:label "證據紀錄"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:EvidenceRecord ;
+    owl:sameAs ns2:EvidenceRecord ;
+    skos:definition "用來支持說法的觀察、文件或確認紀錄。"@zh-Hant .
+
+ns2:RetiredIdentifierRecord a owl:Class ;
+    rdfs:label "舊編號修訂紀錄"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:RetiredIdentifierRecord ;
+    owl:equivalentClass ns2:RetiredIdentifierRecord ;
+    owl:sameAs ns2:RetiredIdentifierRecord ;
+    skos:definition "記錄舊盤點編號如何轉向正式 ID；不是第二個物理物件。"@zh-Hant .
+
+"needsReview" owl:sameAs "needsReview" .
+
+owl:AnnotationProperty owl:sameAs owl:AnnotationProperty .
+
+ns1:DisplayObject rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:sameAs ns1:DisplayObject .
+
+ns1:REC-Z01 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Zone,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:ViewRegion ;
+    rdfs:label "灰色櫃牆辨識區"@zh-Hant ;
+    rdfs:comment "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" ;
+    owl:sameAs ns1:REC-Z01 ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "灰色櫃牆辨識區" ;
+    ns1:note "面向灰色櫃牆，冰箱在左、烤箱在右；此為命名基準，不是使用者當下視角。" ;
+    ns1:source ns1:SRC-MODEL .
+
+ns2:LegalDocument a owl:Class ;
+    rdfs:label "法律文件"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Legal_Document> ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalDocument ;
+    owl:equivalentClass ns2:LegalDocument ;
+    owl:sameAs ns2:LegalDocument ;
+    skos:definition "法規、契約或其他法律文件內容；不表示其中說法自動適用所有個案。"@zh-Hant .
+
+ns2:LegalNorm a owl:Class ;
+    rdfs:label "法律規範"@zh-Hant ;
+    rdfs:seeAlso <http://www.estrellaproject.org/lkif-core/norm.owl#Norm> ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:LegalNorm ;
+    owl:equivalentClass ns2:LegalNorm ;
+    owl:sameAs ns2:LegalNorm ;
+    skos:definition "具有適用條件的規範內容；不得把未審核文字當成無條件推論。"@zh-Hant .
+
+ns2:Scene a owl:Class ;
+    rdfs:label "拍攝場景"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    owl:equivalentClass ns2:Scene ;
+    owl:sameAs ns2:Scene ;
+    skos:definition "一個全景拍攝或展示場景的資訊表示，不等同實際空間。"@zh-Hant .
+
+ns1:REC-S01 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:Surface,
+        ns2:Entity,
+        ns2:PhysicalObject,
+        ns2:PhysicalSurface ;
+    rdfs:label "島台檯面"@zh-Hant ;
+    rdfs:comment "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" ;
+    owl:sameAs ns1:REC-S01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "島台檯面",
+        "檯面",
+        "水槽端檯面",
+        "爐面端檯面" ;
+    ns1:anchor "連接水槽區與爐面區的白底深色紋路檯面" ;
+    ns1:label "島台檯面" ;
+    ns1:note "保留單一檯面 ID；兩端為同一物件的辨識區段。實際材料及接縫待確認。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z02 ;
+    ns2:hasPart ns1:REC-S01-Z1,
+        ns1:REC-S01-Z2 ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:SpatialAssertion rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    owl:sameAs ns1:SpatialAssertion .
+
+ns2:CabinetUnit a owl:Class ;
+    rdfs:label "櫃體辨識單元"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:CabinetUnit ;
+    owl:sameAs ns2:CabinetUnit ;
+    skos:definition "可被使用者指認的櫃體單元；依門板分界建立者保留暫定狀態。"@zh-Hant .
+
+ns2:Claim a owl:Class ;
+    rdfs:label "有來源的說法"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Claim,
+        ns2:Entity,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:Claim ;
+    owl:sameAs ns2:Claim ;
+    skos:definition "某個來源對特定對象提出的說法；不因被記錄就視為已驗證事實。"@zh-Hant .
+
+ns2:ViewRegion a owl:Class ;
+    rdfs:label "辨識分區"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:ViewRegion ;
+    owl:equivalentClass ns2:ViewRegion ;
+    owl:sameAs ns2:ViewRegion ;
+    skos:definition "為描述畫面與物件而設計的辨識分區，尚不宣稱為實測實體空間。"@zh-Hant .
+
+"面向灰色櫃牆；不是使用者目前鏡頭的左右。" owl:sameAs "面向灰色櫃牆；不是使用者目前鏡頭的左右。" .
+
+ns1:REC-C05 a <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns1:CabinetUnit,
+        ns2:CabinetUnit,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    rdfs:label "檯面下方右側四層抽屜模組"@zh-Hant ;
+    rdfs:comment "四片可見抽屜面板；容量與開啟機構未確認。" ;
+    owl:sameAs ns1:REC-C05 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:aliases "四層抽屜櫃",
+        "抽屜櫃",
+        "櫃子",
+        "置物櫃" ;
+    ns1:anchor "靠烤箱的下櫃模組" ;
+    ns1:label "檯面下方右側四層抽屜模組" ;
+    ns1:note "四片可見抽屜面板；容量與開啟機構未確認。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:status "visuallyObserved" ;
+    ns1:visibleIn ns1:REC-SCENE01 ;
+    ns1:zone ns1:REC-Z01 ;
+    ns2:hasPart ns1:REC-C05-D01,
+        ns1:REC-C05-D02,
+        ns1:REC-C05-D03,
+        ns1:REC-C05-D04 ;
+    ns2:usesConcept ns2:TERM-CABINET ;
+    ns2:visibleIn ns1:REC-SCENE01 .
+
+ns1:SRC-USER a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Source,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    rdfs:label "使用者確認的媒體與物件對應"@zh-Hant ;
+    rdfs:comment "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" ;
+    owl:sameAs ns1:SRC-USER ;
+    prov:wasDerivedFrom ns1:SRC-USER ;
+    ns1:label "使用者確認的媒體與物件對應" ;
+    ns1:note "使用者確認兩段影片分別介紹冰箱、收納高櫃，照片為展示資訊；確認撤回重複烤箱標記。" ;
+    ns1:source ns1:SRC-USER .
+
+ns2:Equipment a owl:Class ;
+    rdfs:label "設備"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:Equipment,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:Equipment ;
+    owl:sameAs ns2:Equipment ;
+    skos:definition "空間中可獨立辨識的實體設備。"@zh-Hant .
+
+ns2:InventoryTask a owl:Class ;
+    rdfs:label "待盤點紀錄"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:InventoryTask ;
+    owl:equivalentClass ns2:InventoryTask ;
+    owl:sameAs ns2:InventoryTask ;
+    skos:definition "尚待辨識或補證據的盤點工作，不作為已確認物件。"@zh-Hant .
+
+ns2:DisplayObject a owl:Class ;
+    rdfs:label "實體擺設"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:DisplayObject,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:DisplayObject ;
+    owl:sameAs ns2:DisplayObject ;
+    skos:definition "位於實拍空間中的擺設；不包含影片中的物件。"@zh-Hant .
+
+ns2:MediaContent a owl:Class ;
+    rdfs:label "媒體內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:MediaContent ;
+    owl:equivalentClass ns2:MediaContent ;
+    owl:sameAs ns2:MediaContent ;
+    skos:definition "供使用者觀看的資訊內容，不是展示空間的實體設備。"@zh-Hant .
+
+ns2:Document a owl:Class ;
+    rdfs:label "文件內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Document,
+        ns2:Entity,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:Document ;
+    owl:sameAs ns2:Document ;
+    skos:definition "有組織的資訊內容，例如手冊、報價文件或設計說明。"@zh-Hant .
+
+ns2:SpatialAssertion a owl:Class ;
+    rdfs:label "有參考方向的位置說明"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:SpatialAssertion ;
+    owl:equivalentClass ns2:SpatialAssertion ;
+    owl:sameAs ns2:SpatialAssertion ;
+    skos:definition "記錄左右等視角相依關係；不直接當成全域幾何事實。"@zh-Hant .
+
+ns1:SRC-MODEL a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Source,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    rdfs:label "建模與辨識規則"@zh-Hant ;
+    rdfs:comment "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" ;
+    owl:sameAs ns1:SRC-MODEL ;
+    prov:wasDerivedFrom ns1:SRC-MODEL ;
+    ns1:label "建模與辨識規則" ;
+    ns1:note "暫定分區、別名、包含關係和追問規則是建模設計，不代表現場量測。" ;
+    ns1:source ns1:SRC-MODEL .
+
+"名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" owl:sameAs "名稱依外觀暫定；未確認商品型號、用途或品牌歸屬。" .
+
+owl:ObjectProperty owl:sameAs owl:ObjectProperty .
+
+"visuallyObserved" owl:sameAs "visuallyObserved" .
+
+rdfs:Datatype owl:sameAs rdfs:Datatype .
+
+owl:Class owl:sameAs owl:Class .
+
+<http://purl.obolibrary.org/obo/BFO_0000040> owl:sameAs <http://purl.obolibrary.org/obo/BFO_0000040> .
+
+ns2:PhysicalObject a owl:Class ;
+    rdfs:label "物理物件"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000040>,
+        owl:Thing,
+        ns2:Entity,
+        ns2:PhysicalObject ;
+    owl:equivalentClass ns2:PhysicalObject ;
+    owl:sameAs ns2:PhysicalObject ;
+    skos:definition "具有物理存在的個別物件，例如一台冰箱；不包括介紹物件的資訊內容。"@zh-Hant .
+
+ns1:REC-SCENE01 a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Scene,
+        ns2:Entity,
+        ns2:InformationContent,
+        ns2:Scene ;
+    rdfs:label "接待廳"@zh-Hant ;
+    rdfs:comment "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" ;
+    owl:sameAs ns1:REC-SCENE01 ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "接待廳" ;
+    ns1:note "拍攝場景，不等同實體房間邊界；可看到遠處物件，不表示物件位於此區。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" .
+
+ns1:SRC-VISUAL a <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns1:Source,
+        ns2:Entity,
+        ns2:EvidenceRecord,
+        ns2:InformationContent ;
+    rdfs:label "接待廳全景人工視覺盤點"@zh-Hant ;
+    rdfs:comment "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" ;
+    owl:sameAs ns1:SRC-VISUAL ;
+    prov:wasDerivedFrom ns1:SRC-VISUAL ;
+    ns1:label "接待廳全景人工視覺盤點" ;
+    ns1:note "依本次對話中的全景巡看紀錄整理；不包含隱藏區域、實測尺寸或型號鑑定。" ;
+    ns1:source ns1:SRC-VISUAL ;
+    ns1:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" .
+
+<http://purl.obolibrary.org/obo/IAO_0000030> owl:sameAs <http://purl.obolibrary.org/obo/IAO_0000030> .
+
+prov:Entity owl:sameAs prov:Entity .
+
+ns2:InformationContent a owl:Class ;
+    rdfs:label "資訊內容"@zh-Hant ;
+    rdfs:subClassOf <http://purl.obolibrary.org/obo/IAO_0000030>,
+        owl:Thing,
+        prov:Entity,
+        ns2:Entity,
+        ns2:InformationContent ;
+    owl:equivalentClass ns2:InformationContent ;
+    owl:sameAs ns2:InformationContent ;
+    skos:definition "可被文件、圖片或影片承載的資訊；與其所描述的實體分開。"@zh-Hant .
+
+ns2:Entity a owl:Class ;
+    rdfs:label "實體"@zh-Hant ;
+    rdfs:subClassOf owl:Thing,
+        ns2:Entity ;
+    owl:equivalentClass ns2:Entity ;
+    owl:sameAs ns2:Entity ;
+    skos:definition "本專案可辨識並描述的對象；不等同資料庫中的每筆紀錄。"@zh-Hant .
+
+owl:Thing a owl:Class ;
+    rdfs:subClassOf owl:Thing ;
+    owl:equivalentClass owl:Thing ;
+    owl:sameAs owl:Thing .
+
+_:n4a2db9ceaef842b2baa02d2ed94c0e04b1 a owl:AllDisjointClasses ;
+    owl:members _:n4a2db9ceaef842b2baa02d2ed94c0e04b2 ;
+    owl:sameAs _:n4a2db9ceaef842b2baa02d2ed94c0e04b1 .
+
+_:n4a2db9ceaef842b2baa02d2ed94c0e04b2 rdf:first ns2:PhysicalObject ;
+    rdf:rest _:n4a2db9ceaef842b2baa02d2ed94c0e04b3 ;
+    owl:sameAs _:n4a2db9ceaef842b2baa02d2ed94c0e04b2 .
+
+_:n4a2db9ceaef842b2baa02d2ed94c0e04b3 rdf:first ns2:InformationContent ;
+    rdf:rest _:n4a2db9ceaef842b2baa02d2ed94c0e04b4 ;
+    owl:sameAs _:n4a2db9ceaef842b2baa02d2ed94c0e04b3 .
+
+_:n4a2db9ceaef842b2baa02d2ed94c0e04b4 rdf:first ns2:SpatialRegion ;
+    rdf:rest _:n4a2db9ceaef842b2baa02d2ed94c0e04b5 ;
+    owl:sameAs _:n4a2db9ceaef842b2baa02d2ed94c0e04b4 .
+
+_:n4a2db9ceaef842b2baa02d2ed94c0e04b5 rdf:first ns2:Event ;
+    rdf:rest () ;
+    owl:sameAs _:n4a2db9ceaef842b2baa02d2ed94c0e04b5 .
+

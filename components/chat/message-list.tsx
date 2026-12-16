@@ -10,7 +10,10 @@ import { keyframes } from "@mui/material/styles";
 import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
+import type { KgCandidate } from "@/lib/kg/port";
+import type { TourSlug } from "@/lib/kg/showrooms";
 
+import { messageHasKgResult } from "./kg-result-card";
 import { MessageBubble } from "./message-bubble";
 import { ToolResults } from "./tool-results";
 
@@ -23,7 +26,14 @@ export type MessageListProps = {
   messages: UIMessage[];
   status: ChatStatus;
   locale: AppLocale;
+  chatId: string;
+  tourSlug?: TourSlug;
+  mode?: "discovery" | "tour";
+  sceneLabel?: string;
+  activeSelectionTurnId: string | null;
+  isBusy: boolean;
   onSuggestion: (text: string) => void;
+  onSelectCandidate: (turnId: string, candidate: KgCandidate) => void;
 };
 
 function getMessageText(message: UIMessage) {
@@ -73,9 +83,29 @@ export function MessageList({
   messages,
   status,
   locale,
+  chatId,
+  tourSlug,
+  mode = "discovery",
+  sceneLabel,
+  activeSelectionTurnId,
+  isBusy,
   onSuggestion,
+  onSelectCandidate,
 }: MessageListProps) {
   const t = useTranslations("Chat");
+  const isTour = mode === "tour";
+  const greeting = isTour
+    ? sceneLabel
+      ? t("tourGreetingScene", { scene: sceneLabel })
+      : t("tourGreeting")
+    : t("greeting");
+  const suggestions = isTour
+    ? [t("tourSuggestions.space"), t("tourSuggestions.needs")]
+    : [
+        t("suggestions.buy"),
+        t("suggestions.budget"),
+        t("suggestions.family"),
+      ];
   const scrollRef = useRef<HTMLDivElement>(null);
   const shouldAutoScrollRef = useRef(true);
 
@@ -138,7 +168,7 @@ export function MessageList({
           sx={{ listStyle: "none", m: 0, p: 0 }}
         >
           <Box component="li" sx={{ display: "flex" }}>
-            <MessageBubble from="assistant">{t("greeting")}</MessageBubble>
+            <MessageBubble from="assistant">{greeting}</MessageBubble>
           </Box>
 
           {messages.length === 0 && (
@@ -153,24 +183,15 @@ export function MessageList({
                   spacing={1}
                   sx={{ flexWrap: "wrap" }}
                 >
-                  <Chip
-                    label={t("suggestions.buy")}
-                    variant="outlined"
-                    size="small"
-                    onClick={() => onSuggestion(t("suggestions.buy"))}
-                  />
-                  <Chip
-                    label={t("suggestions.budget")}
-                    variant="outlined"
-                    size="small"
-                    onClick={() => onSuggestion(t("suggestions.budget"))}
-                  />
-                  <Chip
-                    label={t("suggestions.family")}
-                    variant="outlined"
-                    size="small"
-                    onClick={() => onSuggestion(t("suggestions.family"))}
-                  />
+                  {suggestions.map((suggestion) => (
+                    <Chip
+                      key={suggestion}
+                      label={suggestion}
+                      variant="outlined"
+                      size="small"
+                      onClick={() => onSuggestion(suggestion)}
+                    />
+                  ))}
                 </Stack>
               </Stack>
             </Box>
@@ -179,6 +200,8 @@ export function MessageList({
           {messages.map((message) => {
             const text = getMessageText(message);
             const isUser = message.role === "user";
+            const hasKgResult =
+              !isUser && messageHasKgResult(message);
 
             if (!text && isUser) {
               return null;
@@ -195,12 +218,22 @@ export function MessageList({
                   alignItems: isUser ? "flex-end" : "flex-start",
                 }}
               >
-                {text && (
+                {text && !hasKgResult && (
                   <MessageBubble from={isUser ? "user" : "assistant"}>
                     {text}
                   </MessageBubble>
                 )}
-                {!isUser && <ToolResults message={message} locale={locale} />}
+                {!isUser && (
+                  <ToolResults
+                    message={message}
+                    locale={locale}
+                    chatId={chatId}
+                    tourSlug={tourSlug}
+                    activeSelectionTurnId={activeSelectionTurnId}
+                    isBusy={isBusy}
+                    onSelectCandidate={onSelectCandidate}
+                  />
+                )}
               </Stack>
             );
           })}

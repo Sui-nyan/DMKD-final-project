@@ -1,0 +1,10 @@
+{
+  "status": "processing_error",
+  "conversationId": "cccccccc-cccc-4ccc-8ccc-cccccccccccc",
+  "houseId": "HOUSE-A",
+  "sceneId": "A-SC01",
+  "publicationMode": "showroom",
+  "message": "問題解析輸出未通過檢查，已保留原問題；本輪尚未查詢KG。請重試。",
+  "retryable": true,
+  "failureStage": "understanding_validation"
+}

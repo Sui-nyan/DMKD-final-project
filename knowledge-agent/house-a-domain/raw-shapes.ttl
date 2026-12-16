@@ -1,0 +1,17 @@
+@prefix dom: <https://example.org/taya/domain/> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+
+dom:RawObservation a sh:NodeShape ;
+    sh:targetSubjectsOf dom:observedObject, dom:observedInScene ;
+    sh:class dom:Observation ;
+    sh:property [ sh:path dom:observedObject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dom:ObjectMarker ] ;
+    sh:property [ sh:path dom:observedInScene ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dom:Scene ] .
+dom:RawBinding a sh:NodeShape ;
+    sh:targetSubjectsOf dom:denotesPhysicalObject ; sh:class dom:ObjectMarker ;
+    sh:property [ sh:path dom:denotesPhysicalObject ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dom:PhysicalObject ] .
+dom:RawHouseReference a sh:NodeShape ;
+    sh:targetObjectsOf dom:inHouse ; sh:class dom:TourCollection .
+dom:RawAssertion a sh:NodeShape ;
+    sh:targetSubjectsOf dom:assertionSource ;
+    sh:or ( [ sh:class dom:KnowledgeAssertion ] [ sh:class dom:SalePolicy ] ) ;
+    sh:property [ sh:path dom:assertionSource ; sh:minCount 1 ; sh:maxCount 1 ; sh:class dom:Source ] .

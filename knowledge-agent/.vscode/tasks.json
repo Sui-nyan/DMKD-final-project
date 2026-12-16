@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "KG：啟動本機服務",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/START.ps1"
+      ],
+      "problemMatcher": []
+    },
+    {
+      "label": "KG：完整驗證與重建",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/VERIFY.ps1"
+      ],
+      "problemMatcher": [],
+      "group": {
+        "kind": "test",
+        "isDefault": true
+      }
+    },
+    {
+      "label": "KG：本機設定 Gemini",
+      "type": "shell",
+      "command": "powershell",
+      "args": [
+        "-NoProfile",
+        "-File",
+        "${workspaceFolder}/house-a-domain/SETUP-GEMINI.ps1"
+      ],
+      "problemMatcher": []
+    }
+  ]
+}
