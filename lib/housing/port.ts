@@ -25,17 +25,36 @@ export type HousingOption = {
   attributes?: Record<string, string | number | boolean>;
 };
 
-export type HousingQuery = {
+/** Criteria the recommendation contract can evaluate. Keep it small and explicit. */
+export const HOUSING_FEATURES = [
+  "parking",
+  "elevator",
+  "balcony",
+  "renovated",
+  "furnished",
+  "petFriendly",
+  "nearMrt",
+] as const;
+
+export type HousingFeature = (typeof HOUSING_FEATURES)[number];
+
+export type HousingCandidate = {
+  option: HousingOption;
   intent?: "buy" | "rent";
-  budgetMin?: number;
-  budgetMax?: number;
-  locations?: string[];
+  availability?: "available" | "unavailable" | "unknown";
+  /** `undefined` means the provider does not know; `false` is a known miss. */
+  features?: Partial<Record<HousingFeature, boolean>>;
+};
+
+export type HousingCandidateQuery = {
+  intent?: "buy" | "rent";
+  /** Hard cap for one retrieval call. Ranking happens in application code. */
   limit: number;
 };
 
-export type HousingSearchResult = {
-  items: HousingOption[];
-  total?: number;
+export type HousingCandidateResult = {
+  items: HousingCandidate[];
+  total: number;
 };
 
 export type TourRef = {
@@ -47,7 +66,12 @@ export type TourRef = {
 };
 
 export interface HousingProvider {
-  search(query: HousingQuery): Promise<HousingSearchResult>;
+  /**
+   * Return a bounded candidate set. The provider may filter by intent and
+   * explicit availability, but not by the customer's soft criteria: the ranker
+   * needs near matches too.
+   */
+  findCandidates(query: HousingCandidateQuery): Promise<HousingCandidateResult>;
   getDetails(id: string): Promise<HousingOption | null>;
   getTour(id: string): Promise<TourRef | null>;
 }

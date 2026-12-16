@@ -1,38 +1,92 @@
 import { z } from "zod";
 
-/**
- * Model-facing input contracts. Keep these deliberately small: the real KG
- * fields are not defined yet, so only a few stable filters are exposed here.
- * When the search shape changes, this file and `mappers.ts` are the only
- * pieces that need to move with it.
- */
-export const searchHousingInput = z.object({
+import { HOUSING_FEATURES } from "@/lib/housing/port";
+
+/** Model-facing input contracts. Criteria are explicit facts from the dialogue. */
+export const housingFeatureSchema = z.enum(HOUSING_FEATURES);
+
+export const recommendationBudgetSchema = z
+  .object({
+    min: z
+      .number()
+      .nonnegative()
+      .optional()
+      .describe("Minimum budget in New Taiwan dollars."),
+    max: z
+      .number()
+      .positive()
+      .optional()
+      .describe("Maximum budget in New Taiwan dollars."),
+    period: z
+      .enum(["month", "total"])
+      .describe(
+        "What the budget covers: monthly rent or the total purchase price. Ask the customer instead of guessing.",
+      ),
+  })
+  .refine(
+    (budget) => budget.min !== undefined || budget.max !== undefined,
+    { message: "budget needs a minimum or maximum" },
+  )
+  .refine(
+    (budget) =>
+      budget.min === undefined ||
+      budget.max === undefined ||
+      budget.min <= budget.max,
+    { message: "budget.min must not exceed budget.max" },
+  );
+
+export const recommendHousingInput = z.object({
   intent: z
     .enum(["buy", "rent"])
     .optional()
-    .describe("Whether the customer wants to buy or rent."),
-  budgetMin: z
-    .number()
-    .nonnegative()
+    .describe("Whether the customer wants to buy or rent, when stated."),
+  budget: recommendationBudgetSchema
     .optional()
-    .describe("Minimum budget in New Taiwan dollars."),
-  budgetMax: z
-    .number()
-    .positive()
-    .optional()
-    .describe("Maximum budget in New Taiwan dollars."),
+    .describe("Only a budget the customer actually stated."),
   locations: z
-    .array(z.string().min(1))
+    .array(z.string().trim().min(1).max(80))
     .max(5)
     .optional()
-    .describe("Preferred districts, neighbourhoods or MRT areas."),
+    .describe("Districts, neighbourhoods or MRT areas the customer stated."),
+  minBedrooms: z
+    .number()
+    .int()
+    .nonnegative()
+    .max(20)
+    .optional()
+    .describe("Minimum bedrooms the customer requires."),
+  minBathrooms: z
+    .number()
+    .int()
+    .nonnegative()
+    .max(20)
+    .optional()
+    .describe("Minimum bathrooms the customer requires."),
+  minAreaSquareFeet: z
+    .number()
+    .positive()
+    .max(100_000)
+    .optional()
+    .describe("Minimum floor area in square feet, when stated."),
+  mustHave: z
+    .array(housingFeatureSchema)
+    .max(HOUSING_FEATURES.length)
+    .optional()
+    .describe(
+      "Features the customer treats as mandatory. Never put guesses here.",
+    ),
+  prefer: z
+    .array(housingFeatureSchema)
+    .max(HOUSING_FEATURES.length)
+    .optional()
+    .describe("Nice-to-have features the customer mentioned."),
   limit: z
     .number()
     .int()
     .min(1)
-    .max(8)
-    .default(5)
-    .describe("Maximum number of options to return."),
+    .max(10)
+    .default(10)
+    .describe("Maximum number of exact matches to show."),
 });
 
 export const propertyIdInput = z.object({
@@ -40,7 +94,7 @@ export const propertyIdInput = z.object({
     .string()
     .min(1)
     .max(128)
-    .describe("Opaque id from a previous search_housing result."),
+    .describe("Opaque id from a previous recommend_housing result."),
 });
 
 export const tourSceneInput = z.object({
@@ -83,7 +137,7 @@ export const tourMarkerInput = tourSceneInput.extend({
     .describe("Marker id from a previous list_tour_markers or find_tour_marker result."),
 });
 
-export type SearchHousingInput = z.infer<typeof searchHousingInput>;
+export type RecommendHousingInput = z.infer<typeof recommendHousingInput>;
 
 /** Output shape shared by the tools and the chat UI. */
 export const localizedTextSchema = z.union([
@@ -111,6 +165,46 @@ export const toolHousingOptionSchema = z.object({
 
 export type ToolHousingOption = z.infer<typeof toolHousingOptionSchema>;
 
+export const recommendationReasonSchema = z.object({
+  code: z.enum([
+    "intent",
+    "budget",
+    "location",
+    "bedrooms",
+    "bathrooms",
+    "area",
+    "feature",
+  ]),
+  status: z.enum(["matched", "unmet", "unverified"]),
+  feature: housingFeatureSchema.optional(),
+  value: z.union([z.string(), z.number()]).optional(),
+});
+
+export type RecommendationReason = z.infer<
+  typeof recommendationReasonSchema
+>;
+
+export const recommendedHousingSchema = z.object({
+  tier: z.enum(["match", "near"]),
+  rank: z.number().int().positive(),
+  option: toolHousingOptionSchema,
+  reasons: z.array(recommendationReasonSchema).max(30),
+});
+
+export const recommendHousingOutputSchema = z.object({
+  available: z.boolean(),
+  items: z.array(recommendedHousingSchema),
+  totalEligible: z.number().int().nonnegative(),
+  totalNear: z.number().int().nonnegative(),
+  limited: z.boolean(),
+});
+
+export type RecommendHousingOutput = z.infer<
+  typeof recommendHousingOutputSchema
+>;
+export type RecommendedHousingOutput = z.infer<typeof recommendedHousingSchema>;
+
+/** Kept only so old tab-scoped transcripts can still render their cards. */
 export const searchHousingOutputSchema = z.object({
   items: z.array(toolHousingOptionSchema),
   total: z.number().optional(),

@@ -223,7 +223,7 @@ npm run build
 | `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required at request time for `/api/chat` |
 | `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
 | `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
-| `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixtures) or `neo4j` (not implemented yet) |
+| `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixture-backed recommendations) or `neo4j` (not implemented yet) |
 | `KG_PROVIDER` | `none` | Showroom KG backend: `none` or `service` (private Python KG answer service) |
 | `KG_SERVICE_URL` | — | Required when `KG_PROVIDER=service` in production (`http://kg:8765` in Compose; dev may use `http://localhost:8765`) |
 | `KG_MODE_DEFAULT` | `showroom` | Publication mode sent to Python: `showroom` or `formal` (server-only) |

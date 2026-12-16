@@ -9,7 +9,7 @@ import { createGetPropertyDetailsTool } from "./get-property-details";
 import { createGetPropertyTourTool } from "./get-property-tour";
 import { createGetTourMarkerTool } from "./get-tour-marker";
 import { createListTourMarkersTool } from "./list-tour-markers";
-import { createSearchHousingTool } from "./search-housing";
+import { createRecommendHousingTool } from "./recommend-housing";
 
 export type ChatToolDependencies = {
   housing?: HousingProvider;
@@ -34,7 +34,7 @@ export function createChatTools({
   const tools: ToolSet = {};
 
   if (housing) {
-    tools.search_housing = createSearchHousingTool(housing);
+    tools.recommend_housing = createRecommendHousingTool(housing);
     tools.get_property_details = createGetPropertyDetailsTool(housing);
     tools.get_property_tour = createGetPropertyTourTool(housing, tourScenes);
 

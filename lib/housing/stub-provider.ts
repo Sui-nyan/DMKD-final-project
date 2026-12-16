@@ -3,11 +3,14 @@ import path from "node:path";
 
 import { env } from "@/lib/env";
 
+import { HOUSING_FEATURES } from "./port";
 import type {
+  HousingCandidate,
+  HousingCandidateQuery,
+  HousingCandidateResult,
+  HousingFeature,
   HousingOption,
   HousingProvider,
-  HousingQuery,
-  HousingSearchResult,
   TourRef,
 } from "./port";
 
@@ -58,15 +61,19 @@ function loadFixture() {
   };
 }
 
-function matchesLocation(option: HousingOption, locations: string[]) {
-  if (locations.length === 0) {
-    return true;
+/**
+ * Force every supported feature through one place so a fixture attribute can
+ * never leak into the ranking contract as an arbitrary string.
+ */
+function knownFeatures(option: HousingOption) {
+  const features: Partial<Record<HousingFeature, boolean>> = {};
+  for (const feature of HOUSING_FEATURES) {
+    const value = option.attributes?.[feature];
+    if (typeof value === "boolean") {
+      features[feature] = value;
+    }
   }
-
-  const haystack = option.location?.toLowerCase() ?? "";
-  return locations.some((location) =>
-    haystack.includes(location.toLowerCase()),
-  );
+  return features;
 }
 
 /**
@@ -74,31 +81,24 @@ function matchesLocation(option: HousingOption, locations: string[]) {
  * the tool layer, prompt and UI can be built and tested end to end.
  */
 export class StubHousingProvider implements HousingProvider {
-  async search(query: HousingQuery): Promise<HousingSearchResult> {
-    const locations = query.locations ?? [];
+  async findCandidates({
+    intent,
+    limit,
+  }: HousingCandidateQuery): Promise<HousingCandidateResult> {
+    const all = loadFixture().options.map<HousingCandidate>((option) => ({
+      option,
+      intent: option.price?.period === "month" ? "rent" : "buy",
+      availability: "available",
+      features: knownFeatures(option),
+    }));
 
-    const items = loadFixture()
-      .options.filter((option) => {
-        if (!matchesLocation(option, locations)) {
-          return false;
-        }
-
-        const amount = option.price?.amount;
-        if (amount === undefined) {
-          return true;
-        }
-
-        if (query.budgetMin !== undefined && amount < query.budgetMin) {
-          return false;
-        }
-
-        if (query.budgetMax !== undefined && amount > query.budgetMax) {
-          return false;
-        }
-
-        return true;
-      })
-      .slice(0, query.limit);
+    const items = all
+      .filter(
+        (candidate) =>
+          (!intent || !candidate.intent || candidate.intent === intent) &&
+          candidate.availability !== "unavailable",
+      )
+      .slice(0, limit);
 
     return { items, total: items.length };
   }

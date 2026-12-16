@@ -37,21 +37,22 @@ test("bilingual prompt rules cover routing and answer authority", () => {
 
 test("composeSystemPrompt appends housing and KG policies independently", () => {
   const housingOnly = composeSystemPrompt("en", { toolsEnabled: true });
-  assert.match(housingOnly, /search_housing/);
+  assert.match(housingOnly, /recommend_housing/);
   assert.equal(housingOnly.includes("ask_showroom_kg"), false);
+  assert.equal(housingOnly.includes("search_housing"), false);
 
   const kgOnly = composeSystemPrompt("en", {
     toolsEnabled: false,
     kgEnabled: true,
   });
   assert.match(kgOnly, /ask_showroom_kg/);
-  assert.equal(kgOnly.includes("search_housing"), false);
+  assert.equal(kgOnly.includes("recommend_housing"), false);
 
   const both = composeSystemPrompt("zh-TW", {
     toolsEnabled: true,
     kgEnabled: true,
   });
-  assert.match(both, /search_housing/);
+  assert.match(both, /recommend_housing/);
   assert.match(both, /ask_showroom_kg/);
 });
 

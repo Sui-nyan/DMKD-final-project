@@ -6,7 +6,10 @@ import Typography from "@mui/material/Typography";
 import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
-import { searchHousingOutputSchema } from "@/lib/agent/tools/schemas";
+import {
+  recommendHousingOutputSchema,
+  searchHousingOutputSchema,
+} from "@/lib/agent/tools/schemas";
 import type { KgCandidate } from "@/lib/kg/port";
 import type { TourSlug } from "@/lib/kg/showrooms";
 
@@ -28,9 +31,9 @@ export type ToolResultsProps = {
 };
 
 /**
- * Renders successful search_housing outputs as property cards, tour tool
- * outputs and KG presentations as authoritative KG cards. Every payload is
- * validated at runtime so a provider change cannot crash the chat UI.
+ * Renders recommendation output and legacy search results as property cards,
+ * tour tool outputs and KG presentations as authoritative KG cards. Every
+ * payload is validated at runtime so a provider change cannot crash the chat UI.
  */
 export function ToolResults({
   message,
@@ -43,7 +46,29 @@ export function ToolResults({
 }: ToolResultsProps) {
   const t = useTranslations("Chat.tools");
 
-  const groups = message.parts.flatMap((part) => {
+  const recommendationGroups = message.parts.flatMap((part) => {
+    if (!isToolUIPart(part) || getToolName(part) !== "recommend_housing") {
+      return [];
+    }
+
+    if (part.state !== "output-available") {
+      return [];
+    }
+
+    const parsed = recommendHousingOutputSchema.safeParse(part.output);
+    if (
+      !parsed.success ||
+      !parsed.data.available ||
+      parsed.data.items.length === 0
+    ) {
+      return [];
+    }
+
+    return [{ key: part.toolCallId, result: parsed.data }];
+  });
+
+  // Old tab-scoped transcripts can still contain the removed search tool.
+  const legacyGroups = message.parts.flatMap((part) => {
     if (!isToolUIPart(part) || getToolName(part) !== "search_housing") {
       return [];
     }
@@ -63,13 +88,66 @@ export function ToolResults({
   const tourBlocks = getTourBlocks(message);
   const kgResults = extractKgPresentations(message);
 
-  if (groups.length === 0 && tourBlocks.length === 0 && kgResults.length === 0) {
+  if (
+    recommendationGroups.length === 0 &&
+    legacyGroups.length === 0 &&
+    tourBlocks.length === 0 &&
+    kgResults.length === 0
+  ) {
     return null;
   }
 
   return (
     <Stack spacing={1.5} sx={{ width: "100%" }}>
-      {groups.map((group) => (
+      {recommendationGroups.map(({ key, result }) => {
+        const matches = result.items.filter((item) => item.tier === "match");
+        const nearMatches = result.items.filter((item) => item.tier === "near");
+
+        return (
+          <Stack key={key} spacing={1}>
+            {matches.length > 0 && (
+              <Typography variant="caption" color="text.secondary">
+                {result.totalEligible > matches.length
+                  ? t("showingMatches", {
+                      shown: matches.length,
+                      total: result.totalEligible,
+                    })
+                  : t("bestMatchesLabel")}
+              </Typography>
+            )}
+            {matches.map((item) => (
+              <PropertyCard
+                key={item.option.id}
+                item={item.option}
+                locale={locale}
+                rank={item.rank}
+                reasons={item.reasons}
+              />
+            ))}
+
+            {nearMatches.length > 0 && (
+              <Typography
+                variant="caption"
+                color="text.secondary"
+                sx={{ pt: matches.length > 0 ? 0.5 : 0 }}
+              >
+                {t("nearMatchesLabel")}
+              </Typography>
+            )}
+            {nearMatches.map((item) => (
+              <PropertyCard
+                key={item.option.id}
+                item={item.option}
+                locale={locale}
+                rank={item.rank}
+                reasons={item.reasons}
+              />
+            ))}
+          </Stack>
+        );
+      })}
+
+      {legacyGroups.map((group) => (
         <Stack key={group.key} spacing={1}>
           <Typography variant="caption" color="text.secondary">
             {t("resultsLabel")}

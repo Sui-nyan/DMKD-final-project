@@ -8,7 +8,7 @@ import { propertyIdInput } from "./schemas";
 export function createGetPropertyDetailsTool(housing: HousingProvider) {
   return tool({
     description:
-      "Fetch more detail about one housing option that appeared in a previous search_housing result. Returns null when the id is unknown.",
+      "Fetch more detail about one housing option that appeared in a previous recommend_housing result. Returns null when the id is unknown.",
     inputSchema: propertyIdInput,
     execute: async ({ propertyId }) => {
       try {
