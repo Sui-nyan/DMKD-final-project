@@ -57,17 +57,22 @@ store used by the other project data:
 import gzip
 from pyoxigraph import NamedNode, RdfFormat, Store
 
-store = Store("path/to/existing-store")
+store = Store("knowledge-agent/house-a-domain/runtime/rdf-store")
+ontology = NamedNode("https://example.org/dmkd/osm/graph/ontology")
+data_graph = NamedNode("https://example.org/dmkd/osm/graph/data")
+store.clear_graph(ontology)
 store.load(path="osm/ontology/osm.ttl", format=RdfFormat.TURTLE,
-           to_graph=NamedNode("https://example.org/dmkd/osm/graph/ontology"))
+           to_graph=ontology)
+store.clear_graph(data_graph)
 with gzip.open("osm/data/out/osm.nq.gz", "rb") as data:
     store.load(input=data, format=RdfFormat.N_QUADS)
 ```
 
-Cross-graph joins are ordinary SPARQL joins. Either name each graph in the
-pattern or enable Oxigraph's union default graph. The existing KG query layer
-restricts visible graphs; it must allow the OSM graph before cross-dataset
-queries work through that layer.
+Rerun after `kg_store.py build` creates a fresh store. Cross-graph joins are
+ordinary SPARQL joins. Either name each graph in the pattern or enable
+Oxigraph's union default graph. The existing KG query layer allows the two OSM
+graphs as explicit `GRAPH` targets while keeping each query's default graph
+scoped to the selected house.
 
 Approximate distance uses arithmetic only, with fixed Taipei scales of about
 111 km and 101 km per latitude and longitude degree. Filtering or ranking on
