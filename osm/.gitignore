@@ -1,6 +1,4 @@
 *.osm.pbf
 .venv/
-# The root .gitignore ignores every `out/` (Next build output); the CSVs here
-# are the committed extract result.
-!data/out/
-!data/out/*.csv
+__pycache__/
+data/out/

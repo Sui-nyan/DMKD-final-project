@@ -100,9 +100,11 @@ Smallest complete diff; a one-liner that needs decoding is not small.
 ## osm/ (separate subproject)
 
 OpenStreetMap extract pipeline: `osm/scripts/extract_osm.py` (pyosmium) turns
-`osm/data/taiwan-261207.osm.pbf` into four point CSVs under `osm/data/out/`
-(places, coast, lines, areas). Not part of the Next build and not in the Docker
-context; the PBF is gitignored and the CSVs are committed. Nothing loads them
-yet — they are prepared for the RDF/SPARQL store. Run with
-`uv run --with osmium` from `osm/`; details, columns and limits in
+`osm/data/taiwan-261207.osm.pbf` into typed N-Quads in a dedicated named graph,
+using the generated ontology in `osm/ontology/osm.ttl`. Each feature has one
+representative point and its raw tags as JSON; no geometry or relations (osm groupings). Not
+part of the Next build or Docker context; the PBF and extracted N-Quads are
+gitignored. `osm/scripts/check_osm.py` loads both into a temporary Oxigraph
+store and runs integrity, subclass and cross-graph distance checks. Run with
+`uv run --with osmium --with pyoxigraph` from `osm/`; details in
 `osm/data/OSM.md`. Don't wire it into the app or run it as part of normal dev.
