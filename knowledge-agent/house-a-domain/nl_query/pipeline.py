@@ -5,6 +5,7 @@ from kg_store import HOUSES
 from publication import MODES
 from .capabilities import probe_domains
 from .intent import understand_question
+from .query_generation import run_query_stage
 from .reasoning import discover_schema
 from .schema_catalog import build_catalog, select_schema_slice
 
@@ -108,3 +109,53 @@ def analyze_question(question, locale='zh-TW', house='HOUSE-A', mode='showroom',
     result['status'] = 'ready_for_query'
     result['message'] = 'Intent and schema plans are ready for query generation.'
     return _finish(result, started)
+
+
+def answer_question(question, locale='zh-TW', house='HOUSE-A', mode='showroom',
+                    store=None, transport=None, allowed_domains=None):
+    """Run Relationship -> Reasoning -> Query generation/execution end to end."""
+    started = time.monotonic()
+    result = analyze_question(
+        question, locale=locale, house=house, mode=mode, store=store,
+        transport=transport, allowed_domains=allowed_domains)
+    result['planElapsedMs'] = result.get('elapsedMs')
+    if result['status'] != 'ready_for_query':
+        result['elapsedMs'] = round((time.monotonic() - started) * 1000)
+        return result
+    catalog = build_catalog(store=store, house=house, mode=mode)
+    schema_slice = select_schema_slice(catalog, result['intentPlan'], result['question'])
+    query_stage = run_query_stage(
+        result['question'], locale, result['intentPlan'], result['schemaPlan'],
+        schema_slice, catalog, house, mode, store=store, transport=transport)
+    result['stages']['query'] = {
+        'attempts': query_stage.pop('attempts', []),
+        'attemptCount': query_stage.get('attemptCount'),
+        'retryCount': query_stage.get('retryCount'),
+        'elapsedMs': query_stage.get('elapsedMs'),
+        'finalQuery': query_stage.get('finalQuery'),
+        'finalExplanation': query_stage.get('finalExplanation'),
+    }
+    for key in ('diagnostics',):
+        if key in query_stage:
+            result['stages']['query'][key] = query_stage[key]
+    if query_stage.get('status') == 'answered':
+        result['status'] = 'answered'
+        result['message'] = query_stage['message']
+        result['retryable'] = False
+        result['answer'] = query_stage['answer']
+        result['queryResult'] = query_stage['queryResult']
+    elif query_stage.get('status') == 'no_data':
+        result['status'] = 'no_data'
+        result['message'] = query_stage['message']
+        result['retryable'] = False
+        result['failureStage'] = 'query'
+        result['answer'] = query_stage['answer']
+        if 'diagnostics' in query_stage:
+            result['diagnostics'] = query_stage['diagnostics']
+    else:
+        result['status'] = query_stage['status']
+        result['message'] = query_stage['message']
+        result['retryable'] = query_stage.get('retryable', False)
+        result['failureStage'] = query_stage.get('failureStage', 'query')
+    result['elapsedMs'] = round((time.monotonic() - started) * 1000)
+    return result

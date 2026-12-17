@@ -138,27 +138,24 @@ def validate_query(query, allowed_graphs=()):
     return {'kind': kind, 'prefixes': prefixes, 'body': body, 'allowedGraphs': allowed}
 
 
-def run_query(query, domain, house=None, mode='formal', store=None, limit=MAX_ROWS):
-    domain_id = resolve_domain(domain)
-    definition = get_domain(domain_id)
+def run_on_graphs(query, graphs, house=None, store=None, limit=MAX_ROWS,
+                  require_listings_filter=False):
+    """Execute against an explicit, already-scoped graph allowlist."""
+    graph_list = list(dict.fromkeys(str(graph) for graph in graphs))
+    if not graph_list:
+        raise DomainUnavailableError('No allowed graphs were selected')
     if not isinstance(limit, int) or not 1 <= limit <= MAX_ROWS:
         raise QueryValidationError('limit must be between 1 and ' + str(MAX_ROWS))
-    graphs = domain_graph_iris(domain_id, house=house, mode=mode)
-    if not graphs:
-        limitation = definition.get('limitation') or 'Domain has no queryable graphs'
-        raise DomainUnavailableError(limitation)
-    if definition.get('houseScoped') and house is None:
-        raise QueryValidationError('House scope is required for domain: ' + domain_id)
-    info = validate_query(query, graphs)
-    if domain_id == 'listings':
-        required = required_house_filter(domain_id, house)
+    info = validate_query(query, graph_list)
+    if require_listings_filter:
+        required = required_house_filter('listings', house)
         if not _mentions_iri(info['body'], info['prefixes'], required['predicate']):
             raise QueryValidationError(
                 'Listings queries in a house scope must include an h:house filter')
         if not re.search(r'["\']' + re.escape(required['value']) + r'["\']', query):
             raise QueryValidationError(
                 'Listings house filter must use the current house scope value')
-    nodes = [NamedNode(graph) for graph in graphs]
+    nodes = [NamedNode(graph) for graph in graph_list]
     try:
         result = query_json(query, nodes, allowed=nodes, store=store)
     except SnapshotError:
@@ -174,8 +171,23 @@ def run_query(query, domain, house=None, mode='formal', store=None, limit=MAX_RO
     return {
         'query': query,
         'kind': info['kind'],
-        'domain': domain_id,
-        'graphs': graphs,
+        'graphs': graph_list,
         'result': result,
         'truncated': truncated,
     }
+
+
+def run_query(query, domain, house=None, mode='formal', store=None, limit=MAX_ROWS):
+    domain_id = resolve_domain(domain)
+    definition = get_domain(domain_id)
+    graphs = domain_graph_iris(domain_id, house=house, mode=mode)
+    if not graphs:
+        limitation = definition.get('limitation') or 'Domain has no queryable graphs'
+        raise DomainUnavailableError(limitation)
+    if definition.get('houseScoped') and house is None:
+        raise QueryValidationError('House scope is required for domain: ' + domain_id)
+    result = run_on_graphs(
+        query, graphs, house=house, store=store, limit=limit,
+        require_listings_filter=(domain_id == 'listings'))
+    result['domain'] = domain_id
+    return result

@@ -11,8 +11,9 @@ from structured_output import validated_request
 STAGE_TIMEOUT_ENV = {
     'relationship': 'NLQ_INTENT_TIMEOUT_SECONDS',
     'reasoning': 'NLQ_REASONING_TIMEOUT_SECONDS',
+    'query': 'NLQ_QUERY_TIMEOUT_SECONDS',
 }
-DEFAULT_TIMEOUT = {'relationship': 30, 'reasoning': 45}
+DEFAULT_TIMEOUT = {'relationship': 30, 'reasoning': 45, 'query': 30}
 
 
 def stage_timeout(stage):

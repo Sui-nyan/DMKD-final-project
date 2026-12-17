@@ -27,6 +27,7 @@ try {
     Run-Python @('validate_services.py')
     Run-Python @('validate_nl_query.py')
     Run-Python @('validate_nl_query_stages.py')
+    Run-Python @('validate_nl_query_stage3.py')
     Run-Python @('validate_release.py')
     Run-Python @('evaluate_holdout.py')
     Run-Python @('validate_http.py')
