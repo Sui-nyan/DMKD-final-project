@@ -109,10 +109,13 @@ def walk(value):
     elif isinstance(value,(list,tuple)) or hasattr(value,'asList'):
         for child in value: yield from walk(child)
 
-def query_json(query,graph):
+def query_json(query,graph,allowed=None,store=None):
     # Rust query iterators must be consumed and released in their creating thread.
-    allowed=[graph,*(NamedNode(g) for g in OSM_GRAPHS)]
-    result=reader().query(query,default_graph=[graph],named_graphs=allowed)
+    defaults=list(graph) if isinstance(graph,(list,tuple)) else [graph]
+    allowed_graphs=(list(allowed) if allowed is not None
+        else [*defaults,*(NamedNode(g) for g in OSM_GRAPHS)])
+    active=reader() if store is None else store
+    result=active.query(query,default_graph=defaults,named_graphs=allowed_graphs)
     try:payload=result.serialize(format=QueryResultsFormat.JSON)
     finally:del result
     return json.loads(payload)

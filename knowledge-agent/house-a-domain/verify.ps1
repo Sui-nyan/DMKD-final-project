@@ -25,6 +25,7 @@ try {
     Run-Python @('kg_store.py','build')
     Run-Python @('retrieval.py')
     Run-Python @('validate_services.py')
+    Run-Python @('validate_nl_query.py')
     Run-Python @('validate_release.py')
     Run-Python @('evaluate_holdout.py')
     Run-Python @('validate_http.py')
