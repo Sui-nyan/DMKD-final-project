@@ -24,7 +24,7 @@ python app.py --port 8765
 
 - GET /api/ask?q=尺寸&house=HOUSE-A&object=REC-F01：保留原辨識、追問與導航流程；物件知識值改由目前 RDF 主張經 SPARQL 讀取。
 - GET /api/kg/object?house=HOUSE-A&object=REC-F01：RDF 物件事實。
-- GET /sparql?house=HOUSE-A&query=SELECT...：只讀 SELECT/ASK，SPARQL JSON 結果；拒絕 UPDATE、FROM、SERVICE；最多回傳 500 列。預設圖與具名圖範圍都限制在所選房屋。
+- GET /sparql?house=HOUSE-A&query=SELECT...：只讀 SELECT/ASK，SPARQL JSON 結果；拒絕 UPDATE、FROM、SERVICE；最多回傳 500 列。預設圖限制在所選房屋；具名圖僅開放所選房屋與兩個共用 OSM 圖（需以 GRAPH 明確指名）。
 - GET /api/retrieve?q=尺寸&house=HOUSE-A&object=REC-F01：文字重疊、TF-IDF 向量餘弦與 SPARQL 物件上下文。
 
 服務僅綁定 localhost；尚未提供公開部署的認證、查詢成本控制與硬性查詢執行逾時。不要直接公開任意 SPARQL 端點。

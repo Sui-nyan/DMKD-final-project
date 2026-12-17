@@ -8,6 +8,7 @@ npm-debug.log*
 !.env.example
 data
 knowledge-agent
+osm
 tests
 *.log
 coverage

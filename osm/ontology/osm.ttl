@@ -1,0 +1,695 @@
+@prefix osm: <https://example.org/dmkd/osm/ontology/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+osm:ontology a owl:Ontology ;
+    rdfs:label "DMKD OpenStreetMap ontology" ;
+    owl:versionInfo "0.1.0" .
+
+osm:Amenity a owl:Class ;
+    rdfs:label "amenity" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:AreaFeature a owl:Class ;
+    rdfs:label "area feature" ;
+    rdfs:subClassOf osm:Feature .
+
+osm:Attraction a owl:Class ;
+    rdfs:label "attraction" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Bakery a owl:Class ;
+    rdfs:label "bakery" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Bank a owl:Class ;
+    rdfs:label "bank" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Bar a owl:Class ;
+    rdfs:label "bar" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Bench a owl:Class ;
+    rdfs:label "bench" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:BicycleParking a owl:Class ;
+    rdfs:label "bicycle parking" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:BicycleRental a owl:Class ;
+    rdfs:label "bicycle rental" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:BicycleShop a owl:Class ;
+    rdfs:label "bicycle shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:BookShop a owl:Class ;
+    rdfs:label "book shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Building a owl:Class ;
+    rdfs:label "building" ;
+    rdfs:subClassOf osm:AreaFeature .
+
+osm:BusStop a owl:Class ;
+    rdfs:label "bus stop" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:Butcher a owl:Class ;
+    rdfs:label "butcher" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Cafe a owl:Class ;
+    rdfs:label "cafe" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Campsite a owl:Class ;
+    rdfs:label "campsite" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Canal a owl:Class ;
+    rdfs:label "canal" ;
+    rdfs:subClassOf osm:Waterway .
+
+osm:CemeteryLand a owl:Class ;
+    rdfs:label "cemetery land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:Chemist a owl:Class ;
+    rdfs:label "chemist" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Cinema a owl:Class ;
+    rdfs:label "cinema" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Clinic a owl:Class ;
+    rdfs:label "clinic" ;
+    rdfs:subClassOf osm:Healthcare,
+        osm:Amenity .
+
+osm:ClothingShop a owl:Class ;
+    rdfs:label "clothing shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Coastline a owl:Class ;
+    rdfs:label "coastline" ;
+    rdfs:subClassOf osm:Feature .
+
+osm:CommercialLand a owl:Class ;
+    rdfs:label "commercial land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:CommunityCentre a owl:Class ;
+    rdfs:label "community centre" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:CompanyOffice a owl:Class ;
+    rdfs:label "company office" ;
+    rdfs:subClassOf osm:Office .
+
+osm:ConstructionSite a owl:Class ;
+    rdfs:label "construction site" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:ConvenienceStore a owl:Class ;
+    rdfs:label "convenience store" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:CoworkingSpace a owl:Class ;
+    rdfs:label "coworking space" ;
+    rdfs:subClassOf osm:Office .
+
+osm:Cycleway a owl:Class ;
+    rdfs:label "cycleway" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Dataset a owl:Class ;
+    rdfs:label "dataset" .
+
+osm:Dentist a owl:Class ;
+    rdfs:label "dentist" ;
+    rdfs:subClassOf osm:Healthcare .
+
+osm:DepartmentStore a owl:Class ;
+    rdfs:label "department store" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Ditch a owl:Class ;
+    rdfs:label "ditch" ;
+    rdfs:subClassOf osm:Waterway .
+
+osm:Doctor a owl:Class ;
+    rdfs:label "doctor" ;
+    rdfs:subClassOf osm:Healthcare .
+
+osm:DogPark a owl:Class ;
+    rdfs:label "dog park" ;
+    rdfs:subClassOf osm:Leisure,
+        osm:GreenSpace .
+
+osm:Drain a owl:Class ;
+    rdfs:label "drain" ;
+    rdfs:subClassOf osm:Waterway .
+
+osm:EducationalInstitution a owl:Class ;
+    rdfs:label "educational institution" ;
+    rdfs:subClassOf osm:Office .
+
+osm:ElectronicsShop a owl:Class ;
+    rdfs:label "electronics shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:EstateAgent a owl:Class ;
+    rdfs:label "estate agent" ;
+    rdfs:subClassOf osm:Office .
+
+osm:Farmland a owl:Class ;
+    rdfs:label "farmland" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:FastFood a owl:Class ;
+    rdfs:label "fast food" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Feature a owl:Class ;
+    rdfs:label "feature" .
+
+osm:FinancialOffice a owl:Class ;
+    rdfs:label "financial office" ;
+    rdfs:subClassOf osm:Office .
+
+osm:FitnessCentre a owl:Class ;
+    rdfs:label "fitness centre" ;
+    rdfs:subClassOf osm:Leisure .
+
+osm:Florist a owl:Class ;
+    rdfs:label "florist" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Footway a owl:Class ;
+    rdfs:label "footway" ;
+    rdfs:subClassOf osm:Road .
+
+osm:ForestLand a owl:Class ;
+    rdfs:label "forest land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:FuelStation a owl:Class ;
+    rdfs:label "fuel station" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:FurnitureShop a owl:Class ;
+    rdfs:label "furniture shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Gallery a owl:Class ;
+    rdfs:label "gallery" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Garden a owl:Class ;
+    rdfs:label "garden" ;
+    rdfs:subClassOf osm:Leisure,
+        osm:GreenSpace .
+
+osm:GovernmentOffice a owl:Class ;
+    rdfs:label "government office" ;
+    rdfs:subClassOf osm:Office .
+
+osm:GreenSpace a owl:Class ;
+    rdfs:label "green space" ;
+    rdfs:subClassOf osm:AreaFeature .
+
+osm:Greengrocer a owl:Class ;
+    rdfs:label "greengrocer" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:GuestHouse a owl:Class ;
+    rdfs:label "guest house" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Hairdresser a owl:Class ;
+    rdfs:label "hairdresser" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Halt a owl:Class ;
+    rdfs:label "halt" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:HardwareShop a owl:Class ;
+    rdfs:label "hardware shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Healthcare a owl:Class ;
+    rdfs:label "healthcare" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:Hospital a owl:Class ;
+    rdfs:label "hospital" ;
+    rdfs:subClassOf osm:Healthcare,
+        osm:Amenity .
+
+osm:Hostel a owl:Class ;
+    rdfs:label "hostel" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Hotel a owl:Class ;
+    rdfs:label "hotel" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:IndustrialLand a owl:Class ;
+    rdfs:label "industrial land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:InsuranceOffice a owl:Class ;
+    rdfs:label "insurance office" ;
+    rdfs:subClassOf osm:Office .
+
+osm:Kindergarten a owl:Class ;
+    rdfs:label "kindergarten" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:LandUse a owl:Class ;
+    rdfs:label "land use" ;
+    rdfs:subClassOf osm:AreaFeature .
+
+osm:Laundry a owl:Class ;
+    rdfs:label "laundry" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:LawyerOffice a owl:Class ;
+    rdfs:label "lawyer office" ;
+    rdfs:subClassOf osm:Office .
+
+osm:Leisure a owl:Class ;
+    rdfs:label "leisure" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:Library a owl:Class ;
+    rdfs:label "library" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:LightRail a owl:Class ;
+    rdfs:label "light rail" ;
+    rdfs:subClassOf osm:RailLine .
+
+osm:LivingStreet a owl:Class ;
+    rdfs:label "living street" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Marketplace a owl:Class ;
+    rdfs:label "marketplace" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:MilitaryLand a owl:Class ;
+    rdfs:label "military land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:Motel a owl:Class ;
+    rdfs:label "motel" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:Motorway a owl:Class ;
+    rdfs:label "motorway" ;
+    rdfs:subClassOf osm:Road .
+
+osm:MotorwayLink a owl:Class ;
+    rdfs:label "motorway link" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Museum a owl:Class ;
+    rdfs:label "museum" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:NarrowGaugeRail a owl:Class ;
+    rdfs:label "narrow gauge rail" ;
+    rdfs:subClassOf osm:RailLine .
+
+osm:Office a owl:Class ;
+    rdfs:label "office" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:Park a owl:Class ;
+    rdfs:label "park" ;
+    rdfs:subClassOf osm:Leisure,
+        osm:GreenSpace .
+
+osm:Parking a owl:Class ;
+    rdfs:label "parking" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Path a owl:Class ;
+    rdfs:label "path" ;
+    rdfs:subClassOf osm:Road .
+
+osm:PedestrianCrossing a owl:Class ;
+    rdfs:label "pedestrian crossing" ;
+    rdfs:subClassOf osm:StreetFurniture .
+
+osm:PedestrianStreet a owl:Class ;
+    rdfs:label "pedestrian street" ;
+    rdfs:subClassOf osm:Road .
+
+osm:PetShop a owl:Class ;
+    rdfs:label "pet shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Pharmacy a owl:Class ;
+    rdfs:label "pharmacy" ;
+    rdfs:subClassOf osm:Healthcare,
+        osm:Amenity .
+
+osm:Physiotherapist a owl:Class ;
+    rdfs:label "physiotherapist" ;
+    rdfs:subClassOf osm:Healthcare .
+
+osm:PlaceOfWorship a owl:Class ;
+    rdfs:label "place of worship" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Platform a owl:Class ;
+    rdfs:label "platform" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:Playground a owl:Class ;
+    rdfs:label "playground" ;
+    rdfs:subClassOf osm:Leisure,
+        osm:GreenSpace .
+
+osm:PointOfInterest a owl:Class ;
+    rdfs:label "point of interest" ;
+    rdfs:subClassOf osm:Feature .
+
+osm:PoliceStation a owl:Class ;
+    rdfs:label "police station" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:PostOffice a owl:Class ;
+    rdfs:label "post office" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:PrimaryLink a owl:Class ;
+    rdfs:label "primary link" ;
+    rdfs:subClassOf osm:Road .
+
+osm:PrimaryRoad a owl:Class ;
+    rdfs:label "primary road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Pub a owl:Class ;
+    rdfs:label "pub" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:PublicTransport a owl:Class ;
+    rdfs:label "public transport" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:PublicTransportStation a owl:Class ;
+    rdfs:label "public transport station" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:RailLine a owl:Class ;
+    rdfs:label "rail line" ;
+    rdfs:subClassOf osm:TransportFeature .
+
+osm:Railway a owl:Class ;
+    rdfs:label "railway" ;
+    rdfs:subClassOf osm:RailLine .
+
+osm:RailwayStation a owl:Class ;
+    rdfs:label "railway station" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:Recycling a owl:Class ;
+    rdfs:label "recycling" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:ReligiousLand a owl:Class ;
+    rdfs:label "religious land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:ResidentialLand a owl:Class ;
+    rdfs:label "residential land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:ResidentialRoad a owl:Class ;
+    rdfs:label "residential road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Restaurant a owl:Class ;
+    rdfs:label "restaurant" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:RetailLand a owl:Class ;
+    rdfs:label "retail land" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:River a owl:Class ;
+    rdfs:label "river" ;
+    rdfs:subClassOf osm:Waterway .
+
+osm:Road a owl:Class ;
+    rdfs:label "road" ;
+    rdfs:subClassOf osm:TransportFeature .
+
+osm:School a owl:Class ;
+    rdfs:label "school" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:SecondaryLink a owl:Class ;
+    rdfs:label "secondary link" ;
+    rdfs:subClassOf osm:Road .
+
+osm:SecondaryRoad a owl:Class ;
+    rdfs:label "secondary road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:ServiceRoad a owl:Class ;
+    rdfs:label "service road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Shelter a owl:Class ;
+    rdfs:label "shelter" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Shop a owl:Class ;
+    rdfs:label "shop" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:ShoppingCentre a owl:Class ;
+    rdfs:label "shopping centre" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:SportsCentre a owl:Class ;
+    rdfs:label "sports centre" ;
+    rdfs:subClassOf osm:Leisure .
+
+osm:SportsPitch a owl:Class ;
+    rdfs:label "sports pitch" ;
+    rdfs:subClassOf osm:Leisure,
+        osm:GreenSpace .
+
+osm:SportsShop a owl:Class ;
+    rdfs:label "sports shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Stadium a owl:Class ;
+    rdfs:label "stadium" ;
+    rdfs:subClassOf osm:Leisure .
+
+osm:Steps a owl:Class ;
+    rdfs:label "steps" ;
+    rdfs:subClassOf osm:Road .
+
+osm:StopPosition a owl:Class ;
+    rdfs:label "stop position" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:Stream a owl:Class ;
+    rdfs:label "stream" ;
+    rdfs:subClassOf osm:Waterway .
+
+osm:StreetFurniture a owl:Class ;
+    rdfs:label "street furniture" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:StreetLamp a owl:Class ;
+    rdfs:label "street lamp" ;
+    rdfs:subClassOf osm:StreetFurniture .
+
+osm:Subway a owl:Class ;
+    rdfs:label "subway" ;
+    rdfs:subClassOf osm:RailLine .
+
+osm:SubwayEntrance a owl:Class ;
+    rdfs:label "subway entrance" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:Supermarket a owl:Class ;
+    rdfs:label "supermarket" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:SwimmingPool a owl:Class ;
+    rdfs:label "swimming pool" ;
+    rdfs:subClassOf osm:Leisure .
+
+osm:TertiaryLink a owl:Class ;
+    rdfs:label "tertiary link" ;
+    rdfs:subClassOf osm:Road .
+
+osm:TertiaryRoad a owl:Class ;
+    rdfs:label "tertiary road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:Theatre a owl:Class ;
+    rdfs:label "theatre" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Toilets a owl:Class ;
+    rdfs:label "toilets" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Tourism a owl:Class ;
+    rdfs:label "tourism" ;
+    rdfs:subClassOf osm:PointOfInterest .
+
+osm:ToyShop a owl:Class ;
+    rdfs:label "toy shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:TrafficSignals a owl:Class ;
+    rdfs:label "traffic signals" ;
+    rdfs:subClassOf osm:StreetFurniture .
+
+osm:TramLine a owl:Class ;
+    rdfs:label "tram line" ;
+    rdfs:subClassOf osm:RailLine .
+
+osm:TramStop a owl:Class ;
+    rdfs:label "tram stop" ;
+    rdfs:subClassOf osm:PublicTransport .
+
+osm:TransportFeature a owl:Class ;
+    rdfs:label "transport feature" ;
+    rdfs:subClassOf osm:Feature .
+
+osm:TrunkLink a owl:Class ;
+    rdfs:label "trunk link" ;
+    rdfs:subClassOf osm:Road .
+
+osm:TrunkRoad a owl:Class ;
+    rdfs:label "trunk road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:UnclassifiedRoad a owl:Class ;
+    rdfs:label "unclassified road" ;
+    rdfs:subClassOf osm:Road .
+
+osm:VendingMachine a owl:Class ;
+    rdfs:label "vending machine" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:Viewpoint a owl:Class ;
+    rdfs:label "viewpoint" ;
+    rdfs:subClassOf osm:Tourism .
+
+osm:VillageGreen a owl:Class ;
+    rdfs:label "village green" ;
+    rdfs:subClassOf osm:LandUse .
+
+osm:WasteBasket a owl:Class ;
+    rdfs:label "waste basket" ;
+    rdfs:subClassOf osm:Amenity .
+
+osm:WaterBody a owl:Class ;
+    rdfs:label "water body" ;
+    rdfs:subClassOf osm:AreaFeature .
+
+osm:Waterway a owl:Class ;
+    rdfs:label "waterway" ;
+    rdfs:subClassOf osm:Feature .
+
+osm:Wetland a owl:Class ;
+    rdfs:label "wetland" ;
+    rdfs:subClassOf osm:GreenSpace .
+
+osm:WholesaleShop a owl:Class ;
+    rdfs:label "wholesale shop" ;
+    rdfs:subClassOf osm:Shop .
+
+osm:Woodland a owl:Class ;
+    rdfs:label "woodland" ;
+    rdfs:subClassOf osm:GreenSpace .
+
+osm:bridge a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range xsd:boolean .
+
+osm:buildingLevels a owl:DatatypeProperty ;
+    rdfs:domain osm:Building ;
+    rdfs:range xsd:integer .
+
+osm:extractBBox a owl:DatatypeProperty ;
+    rdfs:domain osm:Dataset ;
+    rdfs:range xsd:string .
+
+osm:generator a owl:DatatypeProperty ;
+    rdfs:domain osm:Dataset ;
+    rdfs:range xsd:string .
+
+osm:heightM a owl:DatatypeProperty ;
+    rdfs:domain osm:Building ;
+    rdfs:range xsd:double .
+
+osm:lanes a owl:DatatypeProperty ;
+    rdfs:domain osm:Road ;
+    rdfs:range xsd:integer .
+
+osm:latitude a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range xsd:double .
+
+osm:lit a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range xsd:boolean .
+
+osm:longitude a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range xsd:double .
+
+osm:maxSpeedKmh a owl:DatatypeProperty ;
+    rdfs:domain osm:Road ;
+    rdfs:range xsd:double .
+
+osm:sidewalk a owl:DatatypeProperty ;
+    rdfs:domain osm:Road ;
+    rdfs:range xsd:string .
+
+osm:snapshotDate a owl:DatatypeProperty ;
+    rdfs:domain osm:Dataset ;
+    rdfs:range xsd:date .
+
+osm:sourceFile a owl:DatatypeProperty ;
+    rdfs:domain osm:Dataset ;
+    rdfs:range xsd:string .
+
+osm:sourceSha256 a owl:DatatypeProperty ;
+    rdfs:domain osm:Dataset ;
+    rdfs:range xsd:string .
+
+osm:surface a owl:DatatypeProperty ;
+    rdfs:domain osm:Road ;
+    rdfs:range xsd:string .
+
+osm:tags a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range rdf:JSON .
+
+osm:tunnel a owl:DatatypeProperty ;
+    rdfs:domain osm:Feature ;
+    rdfs:range xsd:boolean .

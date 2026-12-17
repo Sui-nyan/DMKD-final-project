@@ -1,0 +1,4 @@
+*.osm.pbf
+.venv/
+__pycache__/
+data/out/

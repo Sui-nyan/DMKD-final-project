@@ -12,6 +12,7 @@ ROOT = Path(__file__).resolve().parent
 STORE = ROOT / 'runtime/rdf-store'
 BASE = 'https://example.org/taya/'
 HOUSES = {'HOUSE-A':'house-a', 'HOUSE-B':'house-b'}
+OSM_GRAPHS = ('https://example.org/dmkd/osm/graph/ontology','https://example.org/dmkd/osm/graph/data')
 _reader = None
 _reader_generation = None
 _reader_lock = threading.RLock()
@@ -106,7 +107,8 @@ def walk(value):
 
 def query_json(query,graph):
     # Rust query iterators must be consumed and released in their creating thread.
-    result=reader().query(query,default_graph=[graph],named_graphs=[graph])
+    allowed=[graph,*(NamedNode(g) for g in OSM_GRAPHS)]
+    result=reader().query(query,default_graph=[graph],named_graphs=allowed)
     try:payload=result.serialize(format=QueryResultsFormat.JSON)
     finally:del result
     return json.loads(payload)
@@ -121,7 +123,7 @@ def sparql(query,house,mode='formal'):
     if any(x in {'DatasetClause','ServiceGraphPattern'} for x in walk(tree)):
         raise ValueError('FROM and SERVICE are not permitted')
     graph=NamedNode(BASE+'graph/'+house+'/'+mode)
-    # Explicit GRAPH clauses also see only the selected house, never the entire store.
+    # Explicit GRAPH clauses see the selected house and shared OSM graphs, never other houses.
     result=query_json(query,graph)
     if 'results' in result:result['results']['bindings']=result['results']['bindings'][:500]
     return result

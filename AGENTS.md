@@ -97,9 +97,14 @@ Smallest complete diff; a one-liner that needs decoding is not small.
 - Never cut input validation, error handling that prevents data loss, or
   accessibility.
 
-## HomeMatch/ (separate subproject)
+## osm/ (separate subproject)
 
-Neo4j knowledge-graph datasets (`neihu/`, `daya/`) with Cypher imports, PowerShell
-Docker bootstrap and a static `preview.html`. Not part of the Next build; docs are
-Chinese in `HomeMatch/README.md`. Don't wire it into the app or run its scripts as
-part of normal dev.
+OpenStreetMap extract pipeline: `osm/scripts/extract_osm.py` (pyosmium) turns
+`osm/data/taiwan-261207.osm.pbf` into typed N-Quads in a dedicated named graph,
+using the generated ontology in `osm/ontology/osm.ttl`. Each feature has one
+representative point and its raw tags as JSON; no geometry or relations (osm groupings). Not
+part of the Next build or Docker context; the PBF and extracted N-Quads are
+gitignored. `osm/scripts/check_osm.py` loads both into a temporary Oxigraph
+store and runs integrity, subclass and cross-graph distance checks. Run with
+`uv run --with osmium --with pyoxigraph` from `osm/`; details in
+`osm/data/OSM.md`. Don't wire it into the app or run it as part of normal dev.
