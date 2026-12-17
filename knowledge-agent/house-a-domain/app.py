@@ -39,6 +39,7 @@ def _log_chat_result(request_id,body,result):
         houseId=body.get('houseId','HOUSE-A'),
         sceneId=body.get('sceneId'),
         mode=body.get('mode','showroom'),
+        engine=body.get('engine','kg'),
         useLlm=body.get('useLlm',True),
         latencyMs=result.get('latencyMs'),
         candidateCount=len(result.get('candidates') or []),
@@ -64,10 +65,16 @@ class Handler(BaseHTTPRequestHandler):
             length=int(self.headers.get('Content-Length','0'))
             if not 0<length<=16384:raise ValueError('Invalid request size')
             body=json.loads(self.rfile.read(length))
-            if not isinstance(body,dict) or set(body)-{'question','houseId','sceneId','objectId','conversationId','mode','useLlm'}:raise ValueError('Unknown request fields')
+            if not isinstance(body,dict) or set(body)-{'question','houseId','sceneId','objectId','conversationId','mode','useLlm','engine'}:raise ValueError('Unknown request fields')
             if 'useLlm' in body and type(body['useLlm']) is not bool:raise ValueError('useLlm must be boolean')
-            from rag import converse
-            result=converse(body.get('question'),body.get('houseId','HOUSE-A'),body.get('sceneId'),body.get('objectId'),body.get('conversationId'),body.get('mode','showroom'),body.get('useLlm',True),use_react=True)
+            engine=body.get('engine','kg')
+            if engine not in {'kg','vector'}:raise ValueError('engine must be kg or vector')
+            if engine=='vector':
+                from vector_rag import vector_chat
+                result=vector_chat(body.get('question'),body.get('houseId','HOUSE-A'),body.get('mode','showroom'),body.get('useLlm',True))
+            else:
+                from rag import converse
+                result=converse(body.get('question'),body.get('houseId','HOUSE-A'),body.get('sceneId'),body.get('objectId'),body.get('conversationId'),body.get('mode','showroom'),body.get('useLlm',True),use_react=True)
             _log_chat_result(request_id,body,result)
             self.send_json(result)
         except KgRequestError as e:

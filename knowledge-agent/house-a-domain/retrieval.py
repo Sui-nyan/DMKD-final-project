@@ -43,17 +43,13 @@ def build():
     INDEX.write_text(json.dumps({'method':'character/word TF-IDF cosine + lexical overlap','chunks':chunks},ensure_ascii=False),encoding='utf-8')
     print(json.dumps({'indexedChunks':len(chunks),'externalDocuments':sum(c['kind']=='document' for c in chunks)}))
 
-def retrieve(question,house,object_id=None,k=5,mode='showroom'):
-    from publication import decision,MODES
-    if mode not in MODES:raise ValueError('Invalid publication mode')
-    if house not in {'HOUSE-A','HOUSE-B'}:raise ValueError('Unknown house')
-    if not question or len(question)>2000:raise ValueError('Question length out of range')
-    if not INDEX.exists():raise ValueError('Document index not built; run retrieval.py')
-    chunks=[x for x in json.loads(INDEX.read_text(encoding='utf-8'))['chunks'] if x['houseId']==house and (not object_id or x.get('objectId')==object_id)]
+def visible(chunks,house,mode='showroom',object_id=None):
+    """Release-filter against live claims so stale or withheld data never reaches a prompt."""
+    from publication import decision
     from kg_store import profiles
     current={(r['objectId'],r['field']):r for r in profiles(house,object_id)}
     documents={d['id']:d for d in json.loads((ROOT/'data/documents.json').read_text('utf-8'))}
-    visible=[]
+    out=[]
     for chunk in chunks:
         if chunk['kind']=='knowledgeRecord':
             live=current.get((chunk['objectId'],chunk['locator']))
@@ -67,8 +63,17 @@ def retrieve(question,house,object_id=None,k=5,mode='showroom'):
             if not path.is_relative_to(ROOT.resolve()) or not path.exists():continue
             if __import__('hashlib').sha256(path.read_bytes()).hexdigest()!=chunk['documentSha256']:continue
             if not decision({**doc,'value':True},mode)[0]:continue
-        visible.append(chunk)
-    chunks=visible
+        out.append(chunk)
+    return out
+
+def retrieve(question,house,object_id=None,k=5,mode='showroom'):
+    from publication import MODES
+    if mode not in MODES:raise ValueError('Invalid publication mode')
+    if house not in {'HOUSE-A','HOUSE-B'}:raise ValueError('Unknown house')
+    if not question or len(question)>2000:raise ValueError('Question length out of range')
+    if not INDEX.exists():raise ValueError('Document index not built; run retrieval.py')
+    chunks=[x for x in json.loads(INDEX.read_text(encoding='utf-8'))['chunks'] if x['houseId']==house and (not object_id or x.get('objectId')==object_id)]
+    chunks=visible(chunks,house,mode,object_id)
     counters=[collections.Counter(tokens(x['text'])) for x in chunks]
     df=collections.Counter(t for c in counters for t in c)
     idf={t:math.log((1+len(chunks))/(1+f))+1 for t,f in df.items()}
