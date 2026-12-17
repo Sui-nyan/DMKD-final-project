@@ -16,12 +16,12 @@ GROUPS=[(['冰箱','冷藏'],{'Refrigerator'}),(['烤箱'],{'Oven'}),(['高櫃',
         (['抽屜'],{'Drawer'}),(['層板','層架'],{'Shelf'}),(['桌','接待台','接待桌','檯面'],{'Table','Furniture','Surface'}),
         (['椅'],{'Chair'}),(['沙發'],{'Sofa'}),(['水槽'],{'Sink'}),(['水龍頭'],{'Faucet'}),(['爐'],{'Cooktop'})]
 FIELD_INTENTS=[(['有多大','多大','尺寸','寬','深','高多少','多高','高度','長度','量過','大小'],['dimensions']),
- (['容量','收納','容納','容積','可放','放得下'],['storage']),(['價格','估價','價錢','多少錢','售價','預算'],['valuation']),
+ (['容量','多少公升','收納','容納','容積','可放','放得下'],['storage']),(['價格','估價','價錢','多少錢','售價','預算'],['valuation']),
  (['交付','隨屋','一起賣','包含','留下','附贈'],['sale']),(['使用','操作','怎麼開','怎麼用','說明','教學'],['usage']),
  (['保養','清潔'],['maintenance']),(['材質'],['material']),(['保固'],['warranty']),
  (['電源','供電','功率','電壓','插座'],['power']),(['用途','做什麼'],['purpose','classification'])]
 FIELD_INTENTS += [(['背景','理念','特色','鉸鏈','散熱','噪音','五金'],['backgroundKnowledge']), (['規格','照明','色溫','功率','流量','出水量','承重'],['technicalSpecification','storage'])]
-NAV_WORDS=['看不到','看不見','沒有看到','沒看到','找不到','在哪','哪裡','帶我','怎麼去','其他場景','導向']
+NAV_WORDS=['哪一個場景','哪個房間','哪一間','哪個空間','何處','哪邊','哪個場景','哪些場景','位置','前往','切換到','沒看見','沒有看見','看不到','看不見','沒有看到','沒看到','找不到','在哪','哪裡','帶我','怎麼去','其他場景','導向']
 
 # Metadata only: never log question text, answers, claim values, planner spans or keys.
 def _log(event,**fields):
@@ -60,9 +60,15 @@ def fields_for(question):
         if any(w in question for w in words):fields.extend(keys)
     return list(dict.fromkeys(fields))
 
+FIELD_INTENTS += [(['介紹','是什麼','有什麼用','擺設嗎'],['purpose','classification']),
+                  (['能帶走','可以帶走','擺設嗎'],['sale'])]
+
 def named_objects(question,objects):
     hits=[(len(name),o) for o in objects for name in [o['label'],*o.get('aliases',[])]
           if len(name)>=2 and name in question]
+    # Prefer a full label over a collision with another object's alias.
+    labels=[(n,o) for n,o in hits if n==len(o['label']) and o['label'] in question]
+    if labels and max(n for n,_ in labels)==max(n for n,_ in hits):hits=labels
     if not hits:return []
     longest=max(n for n,_ in hits)
     return list({o['id']:o for n,o in hits if n==longest}.values())
@@ -78,6 +84,13 @@ def candidates(question,house,scene,object_id,data,canonical,is_nav):
     objects=[o for o in data['objects'] if o['houseId']==house]
     explicit=[o for o in objects if re.search(r'(?<![A-Za-z0-9-])'+re.escape(o['id'])+r'(?![A-Za-z0-9-])',question)]
     if explicit:return explicit
+    exact=[o for o in objects if o['label'] in question]
+    if exact:
+        longest=max(len(o['label']) for o in exact)
+        exact=[o for o in exact if len(o['label'])==longest]
+        if object_id and any(o['id']==object_id for o in exact):
+            return [o for o in exact if o['id']==object_id]
+        if len(exact)==1:return exact
     spatial=explicit_spatial_constraint(question,data,house)
     if spatial:
         scoped=ground({'intent':'navigate' if is_nav else 'facts',**spatial},data,house,scene,canonical)
@@ -98,7 +111,12 @@ def candidates(question,house,scene,object_id,data,canonical,is_nav):
         _,kinds=max(matches,key=lambda x:(lookup_question.rfind(x[0])+len(x[0]),len(x[0])));found=[o for o in objects if o['kind'] in kinds]
         if object_id and any(o['id']==object_id for o in found):return [next(o for o in found if o['id']==object_id)]
     elif object_id:return [next(o for o in objects if o['id']==object_id)]
-    else:found=objects
+    elif relative:found=objects
+    else:
+        # Accept distinctive partial labels without fuzzy matching unknown nouns.
+        term=re.sub(r'^(?:請問|請|我想知道|想找|介紹一下|介紹|幫我找|帶我去看|帶我去|哪個場景有|哪些場景有|哪裡可以看到|哪裡有)+','',question.strip())
+        term=re.split(r'在哪|的位置|怎麼|有多|多大|多少錢|的尺寸|的容量|的價格|的用途|是什麼|[？?。]',term)[0].strip()
+        found=[o for o in objects if len(term)>=2 and any(term in name for name in [o['label'],*o.get('aliases',[])])]
     if scene and not is_nav:
         visible={o['objectId'] for o in data['observations'] if o['houseId']==house and o['sceneId']==scene}
         in_scene=[o for o in found if o['id'] in visible]
@@ -211,6 +229,8 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
             if spatial_constraint:found=[o for o in found if o['id']==object_id]
             else:found=[o for o in data['objects'] if o['id']==object_id and o['houseId']==house]
     else:
+        if not object_id and re.fullmatch(r'(?:那)?(?:它|這個|該物件)(?:又)?(?:在哪裡?|在哪邊|的位置)[呢嗎？?]*',question):
+            object_id=state.get('selected')
         if not object_id and not named_objects(question,data['objects']) and not any(w in question for words,_ in GROUPS for w in words) and is_followup(question):object_id=state.get('selected')
         is_nav=merged['intent']=='navigate' or bool(re.search(r'(?:沒有|怎麼沒|為什麼沒|為甚麼沒).*(?:烤箱|冰箱|櫃子|置物櫃)',question) and not fields_for(question))
         found=[] if planning_failed else candidates(question,house,scene,object_id,data,canonical,is_nav)
@@ -277,6 +297,9 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
          candidateCount=len(found),candidateIds=[o['id'] for o in found[:20]],candidateIdsTruncated=len(found)>20,
          resolutionStrategy=candidate_resolution.get('strategy'),resolutionReason=candidate_resolution.get('reason'),
          selectedId=candidate_resolution.get('selectedId'),alternativeIds=candidate_resolution.get('alternativeIds'))
+    if len(found)>50:
+        state['pending']=None
+        return finish({'status':'clarify_question','message':'符合的物件超過 50 個，請補充物件名稱、顏色或編號。'})
     if len(found)>1 and requested_fields and not is_nav:
         from react_agent import ToolSession
         tools=ToolSession(question,house,scene,mode,data,found,requested_fields,canonical,plan)
@@ -310,7 +333,7 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     obj=found[0];state['selected']=obj['id']
     base['object']=option(obj,data)
     if is_nav:
-        result=navigate(data,question,house,scene,canonical,obj['id'],force=True)
+        result=navigate(data,obj['id'],house,scene,canonical,obj['id'],force=True)
         if result and result.get('status')=='scene_navigation':
             aliases=[o['id'] for o in data['objects'] if o['houseId']==house and canonical[o['id']]==canonical[obj['id']]]
             prefix=BASE+HOUSES[house]+'/'
@@ -320,6 +343,19 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
             if any(r['sceneId'] not in allowed for r in result['routes']):raise ValueError('Navigation lacks scoped RDF observation evidence')
             citations=[{'id':r['obs']['value'].removeprefix(prefix),'houseId':house,'objectId':obj['id'],'kind':'observation','sceneId':r['scene']['value'].removeprefix(prefix)} for r in rows]
             trace('navigation','查驗同屋場景觀察紀錄',{'backend':'SPARQL','observationIds':[c['id'] for c in citations],'destinationSceneIds':sorted(allowed),'physicalWalkingRouteConfirmed':False})
+            # Join published facts and verified observations for the same object.
+            if requested_fields:
+                records={r['field']:r for r in profiles(house,obj['id'])}
+                facts=[]
+                for field in requested_fields:
+                    row=records.get(field)
+                    if row and decision(row,mode)[0]:
+                        facts.append(statement(row))
+                        citations.append({'id':row['assertionId'],'houseId':house,
+                            'objectId':obj['id'],'kind':'claim','field':field,
+                            'sourceId':row['sourceId'],'text':facts[-1]})
+                prefix='依本展示屋目前設定：' if mode=='showroom' else '已確認的資料：'
+                result['message']+='\n'+(prefix+'\n'+'\n'.join(facts) if facts else '目前沒有可確認的規格資料。')
             return finish({**result,'citations':citations})
         return finish(result or {'status':'not_found','message':'尚無可查證的同屋場景觀測。'})
     if any(w in question for w in ['能效','能源效率','耗電']):
@@ -374,7 +410,7 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     trace('selection','選取回答證據',{'offeredEvidenceIds':[e['id'] for e in evidence],'requiredEvidenceIds':required,'selectedEvidenceIds':chosen,'geminiUsed':bool(generation.get('used')),'selectionMode':'gemini_evidence_selection' if generation.get('used') else 'extractive_fallback'})
     byid={e['id']:e for e in evidence};selected=[byid[i] for i in chosen]
     prefix='依目前有效且有證據的已確認資料：' if mode=='formal' else '依本展示屋目前設定：'
-    lines=[prefix]+[e['text']+f' [{i}]' for i,e in enumerate(selected,1)]
+    lines=[obj['label']+'｜'+prefix]+[e['text']+f' [{i}]' for i,e in enumerate(selected,1)]
     if missing:lines.append('部分欄位尚未有獨立可發布的結構化值：'+ '、'.join(m['field'] for m in missing)+'。')
     return finish({'status':'answered','message':'\n'.join(lines),'citations':selected,'generation':generation,
       'withheldFields':missing,'retrievedChunkIds':[c['id'] for c in retrieved['chunks']]})
@@ -399,7 +435,12 @@ def converse(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=
     target_house=next(iter(mentioned),house)
     if target_house!=house:
         scene=None;object_id=None;conversation_id=None
-    scene_hits=[s for s in data['scenes'] if s['houseId']==target_house and (s['id'] in question or s['label'] in question)]
+    # A scene embedded in an object's label is not the viewer's location.
+    scope_text=question
+    for o in data['objects']:
+        if o['houseId']==target_house and o['label'] in question:
+            scope_text=scope_text.replace(o['label'],'')
+    scene_hits=[s for s in data['scenes'] if s['houseId']==target_house and (s['id'] in scope_text or s['label'] in scope_text)]
     if scene_hits:
         longest=max(len(s['label']) for s in scene_hits)
         scene_hits=[s for s in scene_hits if len(s['label'])==longest]

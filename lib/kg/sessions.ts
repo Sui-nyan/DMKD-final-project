@@ -7,6 +7,7 @@ export type PendingSelection = {
   question: string;
   /** Candidate object ids returned by Python. */
   objectIds: string[];
+  useLlm?: boolean;
   sceneId?: string;
 };
 

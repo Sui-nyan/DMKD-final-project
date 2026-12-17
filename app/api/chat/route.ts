@@ -19,7 +19,7 @@ import { getHousingProvider, getTourSceneProvider } from "@/lib/housing";
 import {
   createSelectionUiStream,
   handleAskKgTurn,
-  isLocationQuery,
+  isGraphQuestion,
   handleKgSelectionTurn,
   scopeFromContext,
 } from "@/lib/kg/flow";
@@ -179,9 +179,9 @@ export async function POST(request: Request) {
       });
       return createUIMessageStreamResponse({ stream: createSelectionUiStream(presentation) });
     }
-    if (isLocationQuery(question)) {
+    if (isGraphQuestion(question) || !env.GOOGLE_GENERATIVE_AI_API_KEY) {
       const presentation = await handleAskKgTurn(flowDeps, {
-        chatId, scope, question, locale, requestId,
+        chatId, scope, question, locale, requestId, useLlm: false,
       });
       return createUIMessageStreamResponse({ stream: createSelectionUiStream(presentation) });
     }

@@ -143,6 +143,7 @@ async function finalizeKgResponse(input: {
   raw: RawKgResponse;
   scope: KgScope;
   question: string;
+  useLlm: boolean;
   locale: KgLocale;
   requestId: string;
 }): Promise<KgPresentation> {
@@ -219,6 +220,7 @@ async function finalizeKgResponse(input: {
         ? {
             turnId: presentation.selectionTurnId,
             question,
+            ...(input.useLlm ? {} : { useLlm: false }),
             objectIds: presentation.candidates.map((item) => item.objectId),
             ...(scope.sceneId ? { sceneId: scope.sceneId } : {}),
           }
@@ -251,6 +253,7 @@ export async function handleAskKgTurn(
     chatId: string;
     scope: KgScope;
     question: string;
+    useLlm?: boolean;
     locale: KgLocale;
     requestId?: string;
   },
@@ -296,7 +299,7 @@ export async function handleAskKgTurn(
         objectId: null,
         conversationId: session.pythonConversationId ?? null,
         mode: input.scope.publicationMode,
-        useLlm: !isLocationQuery(kgQuestion),
+        useLlm: input.useLlm ?? true,
       };
 
       let raw: RawKgResponse;
@@ -320,6 +323,7 @@ export async function handleAskKgTurn(
           scope: input.scope,
           question: kgQuestion,
           locale: input.locale,
+          useLlm: request.useLlm,
           requestId,
         });
       } catch (error) {
@@ -390,7 +394,7 @@ export async function handleKgSelectionTurn(
         objectId: input.objectId,
         conversationId: session.pythonConversationId ?? null,
         mode: session.publicationMode,
-        useLlm: !isLocationQuery(pending.question),
+        useLlm: pending.useLlm ?? true,
       };
 
       let raw: RawKgResponse;
@@ -421,6 +425,7 @@ export async function handleKgSelectionTurn(
           scope,
           question: pending.question,
           locale: input.locale,
+          useLlm: request.useLlm,
           requestId,
         });
       } catch (error) {
@@ -465,8 +470,8 @@ export function createSelectionUiStream(presentation: KgPresentation) {
 
 export { buildCrossHousePresentation, buildInvalidScopePresentation };
 
-/** Use same-house observation routes for explicit object searches. */
-export function isLocationQuery(text: string): boolean {
-  return /烤箱|水龍頭|冰箱|爐具|洗碗機|抽油煙機|水槽/.test(text) &&
-    /在哪|找不到|沒(?:有)?看(?:到|見)|看不到|哪個場景/.test(text);
+/** Recognize the question, leaving object identification to the scoped graph. */
+export function isGraphQuestion(text: string): boolean {
+  if (/租房|買房|房源|房價|預算|捷運|通勤/.test(text)) return false;
+  return /在哪|哪裡|哪邊|哪一個場景|哪個房間|哪一間|哪個空間|何處|找不到|沒(?:有)?看(?:到|見)|看不[到見]|哪個場景|哪些場景|帶我|前往|位置|怎麼去|切換到|尺寸|多大|多高|大小|容量|估價|價格|多少錢|保養|清潔|材質|交付|一起賣|隨屋|用途|做什麼|怎麼用|操作|規格|承重|保固|介紹|是什麼|有什麼用|怎麼使用|使用方式|怎麼開|電壓|功率|能效|耗電|多寬|多深|容納|多少公升|能帶走|可以帶走|擺設嗎|[A-Z]+-(?:S\d+-)?[A-Z]+\d+/i.test(text);
 }

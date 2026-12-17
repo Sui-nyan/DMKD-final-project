@@ -426,3 +426,20 @@ test("scope change resets the pointer before calling Python", async () => {
   assert.equal(session?.sceneId, "A-SC02");
   assert.equal(session?.lastQuestion, "客廳的沙發尺寸？");
 });
+
+test("graph-only object selection retains the retrieval mode", async () => {
+  const store = new MemoryKgSessionStore({ now });
+  const { backend, requests } = createBackend((req) =>
+    readFixture(req.objectId ? "answered" : "clarify"),
+  );
+  const deps = createDeps(backend, store);
+  const first = await handleAskKgTurn(deps, {
+    chatId, scope: scopeA, question: "上櫃在哪裡？尺寸多大？", locale: "zh-TW", useLlm: false,
+  });
+  assert.ok(first.selectionTurnId);
+  await handleKgSelectionTurn(deps, {
+    chatId, scope: scopeA, turnId: first.selectionTurnId,
+    objectId: first.candidates[0].objectId, locale: "zh-TW",
+  });
+  assert.deepEqual(requests.map(({request}) => request.useLlm), [false, false]);
+});
