@@ -67,7 +67,7 @@ try:
  def escape(req,t):return wrap({'tool':'get_object_facts','arguments':{'objectId':'B-S01-F01','fields':['dimensions']}})
  r=converse('尺寸',object_id='REC-F01',use_react=True,agent_transport=escape)
  check(r['agent']['observations'][0].get('error') and not r['citations'])
- p={'intent':'facts','target_type':'cabinet','target_text':'櫃子','reference_type':'object','reference_text':'','relation':'none','position':'none','fields':['dimensions'],'use_previous':False,'clarification':'','operation':'new_task','candidate_ids':[]}
+ p={'intent':'facts','target_type':'cabinet','target_text':'櫃子','reference_type':'object','reference_text':'','relation':'none','position':'none','fields':[],'use_previous':False,'clarification':'','operation':'new_task','candidate_ids':[]}
  def planner(req,t):return wrap(p)
  def clarify(req,t):return wrap({'tool':'ask_clarification','arguments':{}})
  import kg_store

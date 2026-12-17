@@ -8,13 +8,19 @@ export type KgLogEntry = {
   requestId: string;
   status: number;
   latencyMs: number;
+  houseId?: string;
+  sceneId?: string | null;
+  kgStatus?: string;
   errorCode?: string;
 };
 
 export type KgLogger = (entry: KgLogEntry) => void;
 
 const defaultLogger: KgLogger = (entry) => {
-  const level = entry.errorCode ? "warn" : "info";
+  const degraded =
+    entry.kgStatus === "service_unavailable" ||
+    entry.kgStatus === "processing_error";
+  const level = entry.errorCode || degraded ? "warn" : "info";
   // Metadata only: never log question text, answers, claim values or keys.
   console[level]("[kg] request", entry);
 };
@@ -94,11 +100,14 @@ export class HttpKgBackend implements KgBackend {
       }
     }
 
-    const log = (status: number, errorCode?: string) => {
+    const log = (status: number, errorCode?: string, kgStatus?: string) => {
       this.logger({
         requestId,
         status,
         latencyMs: Date.now() - startedAt,
+        houseId: request.houseId,
+        sceneId: request.sceneId,
+        ...(kgStatus ? { kgStatus } : {}),
         ...(errorCode ? { errorCode } : {}),
       });
     };
@@ -161,7 +170,7 @@ export class HttpKgBackend implements KgBackend {
         });
       }
 
-      log(response.status);
+      log(response.status, undefined, parsed.data.status);
       return parsed.data;
     } finally {
       clearTimeout(timer);

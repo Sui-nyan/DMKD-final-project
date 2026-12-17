@@ -1,7 +1,7 @@
 {
   "passed": true,
   "checks": {
-    "ambiguous_cabinets_trigger_question": true,
+    "multiple_cabinets_listed_with_items": true,
     "candidate_ids_are_distinct": true,
     "candidates_stay_in_house": true,
     "choice_resumes_original_question": true,

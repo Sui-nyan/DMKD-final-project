@@ -598,31 +598,34 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$25,000–60,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：約 NT$65,000–95,000；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 25000,
-              "maxTwd": 60000,
+              "minTwd": 65000,
+              "maxTwd": 95000,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
+              "basis": "userConfirmedEstimate",
+              "isAdditionalCharge": false,
+              "includedInParentId": null,
               "includesInstallation": null,
               "includesTax": null,
-              "isAdditionalCharge": false
+              "pricingUnit": "perObject",
+              "estimateText": "約 NT$65,000–95,000"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-REC-F01-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "使用者確認的估價區間；不是供應商正式報價。父子模組估價不可重複加總。",
+            "assertionId": "KP-REC-F01-valuation-r3",
+            "revision": 3,
+            "recordedAt": "2026-12-14T13:40:22+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-F01-valuation-r2",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-F01",
             "lifecycleState": "active"
           }
         },
@@ -652,27 +655,30 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：180×65×105 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：160×65×105 cm",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 180,
-              "depthCm": 65,
-              "heightCm": 105
+              "measurementText": "160×65×105 cm",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "cm",
+              "widthCm": 160.0,
+              "depthCm": 65.0,
+              "heightCm": 105.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-REC-F01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "量測基準、直徑、範圍與面積保留原意；不將內徑宣稱為外徑。",
+            "assertionId": "KP-REC-F01-dimensions-r3",
+            "revision": 3,
+            "recordedAt": "2026-12-14T13:40:22+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-F01-dimensions-r2",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-F01",
             "lifecycleState": "active"
           }
         },
@@ -797,27 +803,30 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：160×80×75 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：140×80×75 cm",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 160,
-              "depthCm": 80,
-              "heightCm": 75
+              "measurementText": "140×80×75 cm",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "cm",
+              "widthCm": 140.0,
+              "depthCm": 80.0,
+              "heightCm": 75.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-REC-F02-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "量測基準、直徑、範圍與面積保留原意；不將內徑宣稱為外徑。",
+            "assertionId": "KP-REC-F02-dimensions-r3",
+            "revision": 3,
+            "recordedAt": "2026-12-14T13:40:22+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-F02-dimensions-r2",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-F02",
             "lifecycleState": "active"
           }
         },
@@ -847,31 +856,33 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-REMAINING-CONFIRMED-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$12,000–30,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：NT$35,000–65,000（2026年參考估價）；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 12000,
-              "maxTwd": 30000,
+              "minTwd": 35000,
+              "maxTwd": 65000,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
+              "basis": "userConfirmedEstimate",
+              "estimateText": "NT$35,000–65,000（2026年參考估價）",
+              "isAdditionalCharge": false,
+              "pricingUnit": "perObject",
               "includesInstallation": null,
-              "includesTax": null,
-              "isAdditionalCharge": false
+              "includesTax": null
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-A-S03-F01-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+            "note": "依使用者確認發布；數值範圍與條件保留，不代表獨立驗證或正式報價。",
+            "assertionId": "KP-A-S03-F01-valuation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:50:09+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-A-S03-F01-valuation",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者明確確認附件全部資料；libfile_16a6576161e881919493751a60975736#A-S03-F01",
             "lifecycleState": "active"
           }
         },
@@ -901,27 +912,30 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-REMAINING-CONFIRMED-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：160×80×75 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：200×95×75 cm（實木貼皮／石紋長桌）",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 160,
-              "depthCm": 80,
-              "heightCm": 75
+              "measurementText": "200×95×75 cm（實木貼皮／石紋長桌）",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed",
+              "widthCm": 200.0,
+              "depthCm": 95.0,
+              "heightCm": 75.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-A-S03-F01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+            "note": "依使用者確認發布；數值範圍與條件保留，不代表獨立驗證或正式報價。",
+            "assertionId": "KP-A-S03-F01-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:50:09+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-A-S03-F01-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者明確確認附件全部資料；libfile_16a6576161e881919493751a60975736#A-S03-F01",
             "lifecycleState": "active"
           }
         },
@@ -1051,31 +1065,33 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-REMAINING-CONFIRMED-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$3,000–9,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：NT$18,000–35,000（設計款單人休閒椅）；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 3000,
-              "maxTwd": 9000,
+              "minTwd": 18000,
+              "maxTwd": 35000,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
+              "basis": "userConfirmedEstimate",
+              "estimateText": "NT$18,000–35,000（設計款單人休閒椅）",
+              "isAdditionalCharge": false,
+              "pricingUnit": "perObject",
               "includesInstallation": null,
-              "includesTax": null,
-              "isAdditionalCharge": false
+              "includesTax": null
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-A-S02-F01-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+            "note": "依使用者確認發布；數值範圍與條件保留，不代表獨立驗證或正式報價。",
+            "assertionId": "KP-A-S02-F01-valuation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:50:06+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-A-S02-F01-valuation",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者明確確認附件全部資料；libfile_16a6576161e881919493751a60975736#A-S02-F01",
             "lifecycleState": "active"
           }
         },
@@ -1105,27 +1121,30 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-REMAINING-CONFIRMED-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：55×55×85 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：寬 72×深 78×高 95 cm（座高 42 cm）",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 55,
-              "depthCm": 55,
-              "heightCm": 85
+              "measurementText": "寬 72×深 78×高 95 cm（座高 42 cm）",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed",
+              "widthCm": 72.0,
+              "depthCm": 78.0,
+              "heightCm": 95.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-A-S02-F01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-REMAINING-CONFIRMED-20261214",
+            "note": "依使用者確認發布；數值範圍與條件保留，不代表獨立驗證或正式報價。",
+            "assertionId": "KP-A-S02-F01-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:50:06+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-A-S02-F01-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者明確確認附件全部資料；libfile_16a6576161e881919493751a60975736#A-S02-F01",
             "lifecycleState": "active"
           }
         },
@@ -1547,27 +1566,30 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：60×35×70 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：60×35×78 cm",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 60,
-              "depthCm": 35,
-              "heightCm": 70
+              "measurementText": "60×35×78 cm",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "cm",
+              "widthCm": 60.0,
+              "depthCm": 35.0,
+              "heightCm": 78.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "假設整個收納單元的外包絡，不是已確認門片厚度或櫃體分箱。",
-            "assertionId": "KP-REC-C01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "量測基準、直徑、範圍與面積保留原意；不將內徑宣稱為外徑。",
+            "assertionId": "KP-REC-C01-dimensions-r3",
+            "revision": 3,
+            "recordedAt": "2026-12-14T13:40:21+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C01-dimensions-r2",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C01",
             "lifecycleState": "active"
           }
         },
@@ -1597,57 +1619,48 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：60×35×70 cm。\n示例內部寬×深×高：56×30×62 cm；包絡 104.16 L，規劃可用約 78.12 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：60×35×78 cm\n容量／收納資料：約140L；2片可調層板；單層承重15kg；12–16個咖啡杯與茶罐",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 60,
-              "depthCm": 35,
-              "heightCm": 70
+              "measurementText": "60×35×78 cm",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "cm",
+              "widthCm": 60.0,
+              "depthCm": 35.0,
+              "heightCm": 78.0
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "假設整個收納單元的外包絡，不是已確認門片厚度或櫃體分箱。",
-            "assertionId": "KP-REC-C01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "量測基準、直徑、範圍與面積保留原意；不將內徑宣稱為外徑。",
+            "assertionId": "KP-REC-C01-dimensions-r3",
+            "revision": 3,
+            "recordedAt": "2026-12-14T13:40:21+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C01-dimensions-r2",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C01",
             "lifecycleState": "active"
           },
           "storage": {
             "value": {
-              "template": "upperModule",
-              "innerWidthCm": 56,
-              "innerDepthCm": 30,
-              "innerHeightCm": 62,
-              "envelopeLitres": 104.16,
-              "usableFactor": 0.75,
-              "planningUsableLitres": 78.12,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約140L；2片可調層板；單層承重15kg；12–16個咖啡杯與茶罐",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:52+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C01",
             "lifecycleState": "active"
           }
         },
@@ -1677,39 +1690,27 @@
           "status": "userConfirmed"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約280L；5–6層可調拉籃；總承重100–120kg",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C07-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C07-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C07-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C07",
             "lifecycleState": "active"
           }
         },
@@ -1854,39 +1855,27 @@
           "status": "userConfirmed"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約280L；5–6層可調拉籃；總承重100–120kg",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C07-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C07-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C07-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C07",
             "lifecycleState": "active"
           }
         },
@@ -1916,39 +1905,27 @@
           "status": "userConfirmed"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約280L；5–6層可調拉籃；總承重100–120kg",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C07-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C07-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C07-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C07",
             "lifecycleState": "active"
           }
         },
@@ -1978,39 +1955,27 @@
           "status": "userConfirmed"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約280L；5–6層可調拉籃；總承重100–120kg",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C07-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C07-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C07-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C07",
             "lifecycleState": "active"
           }
         },
@@ -2040,39 +2005,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×30×62 cm；包絡 104.16 L，規劃可用約 78.12 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約140L；2片可調層板；單層承重15kg；12–16個咖啡杯與茶罐",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "upperModule",
-              "innerWidthCm": 56,
-              "innerDepthCm": 30,
-              "innerHeightCm": 62,
-              "envelopeLitres": 104.16,
-              "usableFactor": 0.75,
-              "planningUsableLitres": 78.12,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約140L；2片可調層板；單層承重15kg；12–16個咖啡杯與茶罐",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:52+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C01",
             "lifecycleState": "active"
           }
         },
@@ -2102,39 +2055,27 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約30L；承重30kg；鋁箔紙、烘焙紙、抹布、開瓶器",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "singleDrawer",
-              "innerWidthCm": 52,
-              "innerDepthCm": 45,
-              "innerHeightCm": 12,
-              "envelopeLitres": 28.08,
-              "usableFactor": 0.85,
-              "planningUsableLitres": 23.87,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約30L；承重30kg；鋁箔紙、烘焙紙、抹布、開瓶器",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C04-D01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C04-D01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C04-D01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C04-D01",
             "lifecycleState": "active"
           }
         },
@@ -2213,39 +2154,27 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約42L；承重30kg；12人份餐具與料理夾",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "singleDrawer",
-              "innerWidthCm": 52,
-              "innerDepthCm": 45,
-              "innerHeightCm": 12,
-              "envelopeLitres": 28.08,
-              "usableFactor": 0.85,
-              "planningUsableLitres": 23.87,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約42L；承重30kg；12人份餐具與料理夾",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C05-D01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C05-D01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C05-D01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C05-D01",
             "lifecycleState": "active"
           }
         },
@@ -2549,39 +2478,27 @@
           "status": "userConfirmed"
         },
         "sourceIds": [
-          "SRC-A-GENERATED"
+          "SRC-A-USER-RECEPTION-20261214"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。\n請提供物品含把手的最大外寬、外深及高度，並量測櫃門開口與實際分隔，才能進一步核對；不能只看示例公升數。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：約280L；5–6層可調拉籃；總承重100–120kg\n請提供物品含把手的最大外寬、外深及高度，並量測櫃門開口與實際分隔，才能進一步核對；不能只看示例公升數。",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "約280L；5–6層可調拉籃；總承重100–120kg",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得與父模組、子抽屜或待去重標記重複加總"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-A-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-REC-C07-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-A-USER-RECEPTION-20261214",
+            "note": "保留原始近似值與適用條件；未由外尺寸反推淨容量。",
+            "assertionId": "KP-REC-C07-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-14T13:35:53+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-REC-C07-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "使用者確認現場量測／產品文件核對；原始文件尚未附上；data\\intake\\reception-user-specs-20261214.txt#REC-C07",
             "lifecycleState": "active"
           }
         },

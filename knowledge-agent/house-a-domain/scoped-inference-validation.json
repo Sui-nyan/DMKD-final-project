@@ -3,13 +3,13 @@
   "houses": [
     {
       "houseId": "HOUSE-A",
-      "triples": 117180,
+      "triples": 171684,
       "foreignHouseReferences": 0,
       "passed": true
     },
     {
       "houseId": "HOUSE-B",
-      "triples": 129394,
+      "triples": 196421,
       "foreignHouseReferences": 0,
       "passed": true
     }

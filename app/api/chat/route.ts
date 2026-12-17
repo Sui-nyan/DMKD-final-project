@@ -40,6 +40,12 @@ function badRequest() {
   return Response.json({ error: "invalid_request" }, { status: 400 });
 }
 
+function errorDetails(error: unknown) {
+  return error instanceof Error
+    ? { name: error.name, message: error.message.slice(0, 500) }
+    : { name: "unknown" };
+}
+
 function getLatestUserText(messages: UIMessage[]): string {
   for (let index = messages.length - 1; index >= 0; index -= 1) {
     const message = messages[index];
@@ -125,6 +131,13 @@ export async function POST(request: Request) {
         })
       : buildSelectionExpiredPresentation(locale);
 
+    console.info("[chat] selection", {
+      requestId,
+      outcome: presentation.outcome,
+      status: presentation.status,
+      retryable: presentation.retryable,
+    });
+
     return createUIMessageStreamResponse({
       stream: createSelectionUiStream(presentation),
     });
@@ -190,6 +203,17 @@ export async function POST(request: Request) {
         })
       : undefined;
 
+  console.info("[chat] request", {
+    requestId,
+    surface: resolvedContext ? "tour" : "discovery",
+    locale,
+    ...(resolvedContext
+      ? { houseId: resolvedContext.houseId, sceneId: resolvedContext.sceneId }
+      : {}),
+    messages: validatedMessages.length,
+    tools: tools ? Object.keys(tools) : [],
+  });
+
   let modelMessages;
   try {
     // Pass the same tool set so ask_showroom_kg uses its minimal toModelOutput
@@ -198,8 +222,11 @@ export async function POST(request: Request) {
       prepared.messages,
       tools ? { tools } : undefined,
     );
-  } catch {
-    console.error("[chat] failed to convert messages", { requestId });
+  } catch (error) {
+    console.error("[chat] failed to convert messages", {
+      requestId,
+      ...errorDetails(error),
+    });
     return badRequest();
   }
 
@@ -218,18 +245,38 @@ export async function POST(request: Request) {
       temperature: 0.2,
       maxOutputTokens: 800,
       onStepEnd: (step) => {
-        if (step.toolCalls.length > 0) {
-          console.info(
-            "[chat] step",
-            step.stepNumber,
+        console.info("[chat] step", {
+          requestId,
+          step: step.stepNumber,
+          finishReason: step.finishReason,
+          toolCalls: step.toolCalls.map((call) => call.toolName),
+          textLength: step.text.length,
+        });
+      },
+      onStepError: ({ stepNumber, error }) => {
+        console.error("[chat] step error", {
+          requestId,
+          step: stepNumber,
+          ...errorDetails(error),
+        });
+      },
+      onEnd: ({ finishReason, steps }) => {
+        console.info("[chat] end", {
+          requestId,
+          finishReason,
+          steps: steps.length,
+          toolCalls: steps.flatMap((step) =>
             step.toolCalls.map((call) => call.toolName),
-          );
-        }
+          ),
+        });
+      },
+      onAbort: ({ steps }) => {
+        console.warn("[chat] aborted", { requestId, steps: steps.length });
       },
       onError: ({ error }) => {
         console.error("[chat] stream error", {
           requestId,
-          name: error instanceof Error ? error.name : "unknown",
+          ...errorDetails(error),
         });
       },
     });
@@ -240,7 +287,7 @@ export async function POST(request: Request) {
   } catch (error) {
     console.error("[chat] failed to start response", {
       requestId,
-      name: error instanceof Error ? error.name : "unknown",
+      ...errorDetails(error),
     });
     return Response.json({ error: "chat_failed" }, { status: 500 });
   }

@@ -26,7 +26,7 @@ def configured():
             else:os.environ[k]=v
 
 r=chat('櫃子的尺寸是多少？','HOUSE-A','A-SC01',use_llm=False)
-check('ambiguous_cabinets_trigger_question',r['status']=='clarify' and len(r['candidates'])>1)
+check('multiple_cabinets_listed_with_items',r['status']=='answered' and len(r['candidates'])>1 and len(r['items'])==len(r['candidates']) and not r.get('object'))
 check('candidate_ids_are_distinct',len({x['id'] for x in r['candidates']})==len(r['candidates']))
 check('candidates_stay_in_house',all(x['houseId']=='HOUSE-A' for x in r['candidates']))
 selected=r['candidates'][0]['id'];follow=chat('1','HOUSE-A','A-SC01',conversation_id=r['conversationId'],use_llm=False)
@@ -48,7 +48,7 @@ check('navigation_has_rdf_observations',bool(nav['citations']) and all(c['kind']
 short_nav=chat('這個房間怎麼沒有烤箱','HOUSE-A','A-SC05',use_llm=False)
 check('absence_question_routes_to_oven',short_nav['status']=='scene_navigation' and bool(short_nav['routes']))
 other=chat('櫃子的尺寸是多少？','HOUSE-B','B-SC01',use_llm=False)
-check('house_b_has_own_candidate_flow',other['status']=='clarify' and all(c['houseId']=='HOUSE-B' for c in other['candidates']))
+check('house_b_has_own_candidate_flow',other['status']=='answered' and len(other['candidates'])>1 and all(c['houseId']=='HOUSE-B' for c in other['candidates']))
 other_answer=chat('1','HOUSE-B','B-SC01',conversation_id=other['conversationId'],use_llm=False)
 check('house_b_answer_cites_only_house_b',other_answer['status']=='answered' and all(c['houseId']=='HOUSE-B' for c in other_answer['citations']))
 rejects('cross_house_object_rejected',lambda:chat('尺寸','HOUSE-B',object_id='REC-F01',use_llm=False))

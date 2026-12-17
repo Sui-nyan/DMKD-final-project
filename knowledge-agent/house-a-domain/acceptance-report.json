@@ -1,7 +1,7 @@
 {
   "cases": 20,
   "proposedContractChecks": 12,
-  "proposedContractPassed": 9,
+  "proposedContractPassed": 8,
   "independentHumanReviewed": 0,
   "independentAcceptanceComplete": false,
   "independentAnswerAccuracy": null,
@@ -21,7 +21,7 @@
       "caseId": "HOLDOUT-02",
       "houseId": "HOUSE-A",
       "actualStatus": "scenario_answer",
-      "message": "依本展示屋目前設定：\n外部尺寸（寬×深×高）：180×65×105 cm。",
+      "message": "依本展示屋目前設定：\n尺寸（保留量測基準）：160×65×105 cm。",
       "proposedContractPass": true,
       "humanReviewed": false,
       "humanExpectedStatusMatches": null,
@@ -60,9 +60,9 @@
     {
       "caseId": "HOLDOUT-06",
       "houseId": "HOUSE-A",
-      "actualStatus": "insufficient_evidence",
-      "message": "目前沒有符合此模式的有效資料；待確認、撤回或遭反駁的內容不作為答案。",
-      "proposedContractPass": true,
+      "actualStatus": "scenario_answer",
+      "message": "已取得符合發布規則的資料。",
+      "proposedContractPass": false,
       "humanReviewed": false,
       "humanExpectedStatusMatches": null,
       "humanAnswerQualityVerdict": null

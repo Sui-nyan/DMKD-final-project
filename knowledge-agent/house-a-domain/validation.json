@@ -157,8 +157,8 @@
       "question": "多少錢？",
       "scene": "A-SC01",
       "objectId": "REC-C06",
-      "expectedStatus": "unknown",
-      "actualStatus": "unknown",
+      "expectedStatus": "scenario_answer",
+      "actualStatus": "scenario_answer",
       "passed": true
     },
     {

@@ -51,12 +51,16 @@ export type KgFlowDeps = {
   now?: () => number;
   newTurnId?: () => string;
   newRequestId?: () => string;
-  logger?: (entry: { requestId: string; errorCode?: string }) => void;
+  logger?: (entry: {
+    requestId: string;
+    errorCode?: string;
+    outcome?: string;
+  }) => void;
 };
 
 function logMetadata(
   deps: KgFlowDeps,
-  entry: { requestId: string; errorCode?: string },
+  entry: { requestId: string; errorCode?: string; outcome?: string },
 ) {
   if (deps.logger) {
     deps.logger(entry);
@@ -163,12 +167,28 @@ async function finalizeKgResponse(input: {
     );
   }
 
+  if (presentation.outcome === "degraded") {
+    logMetadata(deps, {
+      requestId,
+      errorCode: presentation.status,
+      outcome: presentation.outcome,
+    });
+  }
+
   const translation = await translateKgAnswer({
     text: presentation.displayMessage,
     locale,
     translator: deps.translator,
     timeoutMs: deps.translatorTimeoutMs,
   });
+
+  if (translation.translationFailed) {
+    logMetadata(deps, {
+      requestId,
+      errorCode: "translation_failed",
+      outcome: presentation.outcome,
+    });
+  }
 
   presentation = {
     ...presentation,
@@ -264,6 +284,7 @@ export async function handleAskKgTurn(
       });
 
       if (!translatedQuestion.ok) {
+        logMetadata(deps, { requestId, errorCode: "translation_failed" });
         return buildTranslationFailedPresentation(input.locale);
       }
 

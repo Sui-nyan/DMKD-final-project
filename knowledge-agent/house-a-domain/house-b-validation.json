@@ -563,31 +563,32 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$25,000–60,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：NT$68,000／張；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 25000,
-              "maxTwd": 60000,
+              "minTwd": 68000,
+              "maxTwd": 68000,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
-              "includesInstallation": null,
+              "basis": "userConfirmedEstimate",
+              "estimateText": "NT$68,000／張",
+              "pricingUnit": "張",
               "includesTax": null,
-              "isAdditionalCharge": false
+              "includesInstallation": null
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-B-S01-F01-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F01-valuation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F01-valuation",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-F01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -609,27 +610,27 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：220×90×85 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：寬 220×深 92×高 82 cm（座高 43 cm，三人座設計師沙發）",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 220,
-              "depthCm": 90,
-              "heightCm": 85
+              "measurementText": "寬 220×深 92×高 82 cm（座高 43 cm，三人座設計師沙發）",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-B-S01-F01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F01-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F01-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-F01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -651,24 +652,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n置於平整地面並確認腳座固定。\n正常坐姿使用；不站立或在扶手跳躍，清潔方式需先確認布料。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "置於平整地面並確認腳座固定。",
-              "正常坐姿使用；不站立或在扶手跳躍，清潔方式需先確認布料。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S01-F01-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F01-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F01-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -692,21 +690,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nmaintenance：待確認",
         "knowledge": {
           "maintenance": {
-            "value": "以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S01-F01-maintenance",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F01-maintenance-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F01-maintenance",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -730,31 +728,32 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$12,000–30,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：NT$45,000／張；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 12000,
-              "maxTwd": 30000,
+              "minTwd": 45000,
+              "maxTwd": 45000,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
-              "includesInstallation": null,
+              "basis": "userConfirmedEstimate",
+              "estimateText": "NT$45,000／張",
+              "pricingUnit": "張",
               "includesTax": null,
-              "isAdditionalCharge": false
+              "includesInstallation": null
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-B-S01-F02-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F02-valuation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F02-valuation",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-F02; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -776,27 +775,27 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：160×80×75 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：240×100×75 cm（霧黑烤漆鋼腳＋黑橡木貼皮長桌）",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 160,
-              "depthCm": 80,
-              "heightCm": 75
+              "measurementText": "240×100×75 cm（霧黑烤漆鋼腳＋黑橡木貼皮長桌）",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-B-S01-F02-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F02-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F02-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-F02; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -818,24 +817,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n檢查桌腳及連接件穩定。\n一般洽談或用餐；熱器皿加隔熱墊，不站上桌面。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "檢查桌腳及連接件穩定。",
-              "一般洽談或用餐；熱器皿加隔熱墊，不站上桌面。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S01-F02-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-F02-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-F02-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -859,11 +855,11 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED",
-          "SRC-B-POLICY"
+          "SRC-B-POLICY",
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n依本專案設定隨實體房屋交付；不是單獨追加收費承諾\ndelivery：待確認\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "message": "【專案政策／分類待核對】依你設定的展示情境回答，實際交付須確認清單。\n依本專案設定隨實體房屋交付；不是單獨追加收費承諾\ndelivery：待確認\nrelocation：待確認",
         "knowledge": {
           "sale": {
             "value": {
@@ -899,15 +895,15 @@
             "lifecycleState": "active"
           },
           "relocation": {
-            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S02-F01-relocation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S02-F01-relocation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S02-F01-relocation",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -931,31 +927,32 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例預算：NT$3,000–9,000；非市場報價，不是額外售價。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n參考估價：NT$12,800／張；不是正式報價。",
         "knowledge": {
           "valuation": {
             "value": {
-              "minTwd": 3000,
-              "maxTwd": 9000,
+              "minTwd": 12800,
+              "maxTwd": 12800,
               "currency": "TWD",
-              "basis": "fictionalPlanningAllowance",
-              "includesInstallation": null,
+              "basis": "userConfirmedEstimate",
+              "estimateText": "NT$12,800／張",
+              "pricingUnit": "張",
               "includesTax": null,
-              "isAdditionalCharge": false
+              "includesInstallation": null
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "示例採購預算帶，沒有市場調查，不是成交價；隨屋出售不表示另收此款。",
-            "assertionId": "KP-B-S02-F01-valuation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S02-F01-valuation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S02-F01-valuation",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S02-F01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -977,27 +974,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：55×55×85 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：寬 50×深 52×高 94 cm（座高 65 cm，霧黑曲木／金屬圓背吧台椅）",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 55,
-              "depthCm": 55,
-              "heightCm": 85
+              "measurementText": "寬 50×深 52×高 94 cm（座高 65 cm，霧黑曲木／金屬圓背吧台椅）",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "人工選定的示例規格；不是從 360 影像量測。",
-            "assertionId": "KP-B-S02-F01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S02-F01-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S02-F01-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S02-F01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1019,24 +1016,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n放置在平整地面並檢查腳座穩定。\n正常坐姿使用，不站立或攀爬；靠背、扶手不作座面。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "放置在平整地面並檢查腳座穩定。",
-              "正常坐姿使用，不站立或攀爬；靠背、扶手不作座面。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S02-F01-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S02-F01-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S02-F01-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1098,21 +1092,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nrelocation：待確認",
         "knowledge": {
           "relocation": {
-            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S03-F01-relocation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S03-F01-relocation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S03-F01-relocation",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1174,24 +1168,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n{\"recommendedCm\": 90, \"basis\": \"示例使用通道；尚未量測現場通道，非無障礙或法規符合性判定。\"}",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nclearance：待確認",
         "knowledge": {
           "clearance": {
-            "value": {
-              "recommendedCm": 90,
-              "basis": "示例使用通道；尚未量測現場通道，非無障礙或法規符合性判定。"
-            },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S03-F01-clearance",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S03-F01-clearance-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S03-F01-clearance",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1253,11 +1244,11 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED",
-          "SRC-B-POLICY"
+          "SRC-B-POLICY",
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\ndelivery：待確認\n可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\ndelivery：待確認\nrelocation：待確認",
         "knowledge": {
           "delivery": {
             "value": null,
@@ -1274,15 +1265,15 @@
             "lifecycleState": "active"
           },
           "relocation": {
-            "value": "可規劃移動；先確認固定方式、搬運路徑與地板保護，未確認前不保證可直接移走。",
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S03-F01-relocation",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S03-F01-relocation-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S03-F01-relocation",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1306,24 +1297,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認門前淨空，緩慢開啟可操作門片。\n常用輕物放可及處；不可踩家具取物，層板及鉸鏈規格待確認。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "確認門前淨空，緩慢開啟可操作門片。",
-              "常用輕物放可及處；不可踩家具取物，層板及鉸鏈規格待確認。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S01-U01-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-U01-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-U01-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1347,27 +1335,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例外部寬×深×高：60×35×70 cm。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n尺寸（保留量測基準）：60×35×78 cm",
         "knowledge": {
           "dimensions": {
             "value": {
-              "widthCm": 60,
-              "depthCm": 35,
-              "heightCm": 70
+              "measurementText": "60×35×78 cm",
+              "basis": "userConfirmedDescribedDimensions",
+              "measurementUnit": "asDescribed"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "假設整個收納單元的外包絡，不是已確認門片厚度或櫃體分箱。",
-            "assertionId": "KP-B-S01-U01-dimensions",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-U01-dimensions-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-U01-dimensions",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-U01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1389,39 +1377,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×30×62 cm；包絡 104.16 L，規劃可用約 78.12 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：140L，配 2 片可調層板，單層承重 15 kg，可收 16 只紅酒杯與咖啡濾杯",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "upperModule",
-              "innerWidthCm": 56,
-              "innerDepthCm": 30,
-              "innerHeightCm": 62,
-              "envelopeLitres": 104.16,
-              "usableFactor": 0.75,
-              "planningUsableLitres": 78.12,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "140L，配 2 片可調層板，單層承重 15 kg，可收 16 只紅酒杯與咖啡濾杯",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S01-U01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S01-U01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S01-U01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S01-U01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1443,39 +1419,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1497,24 +1461,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認門前無人與障礙後，握把手緩開門。\n較重物放低處，小物分類；實際開門方向、拉籃與防傾倒固定需依現場確認。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "確認門前無人與障礙後，握把手緩開門。",
-              "較重物放低處，小物分類；實際開門方向、拉籃與防傾倒固定需依現場確認。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-C01-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1581,39 +1542,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1635,39 +1584,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1689,39 +1626,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1743,39 +1668,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1797,39 +1710,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：25L，頂層飾品格盤配置麂皮九宮格，可放手錶、太陽眼鏡、領帶夾與耳環",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "singleDrawer",
-              "innerWidthCm": 52,
-              "innerDepthCm": 45,
-              "innerHeightCm": 12,
-              "envelopeLitres": 28.08,
-              "usableFactor": 0.85,
-              "planningUsableLitres": 23.87,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "25L，頂層飾品格盤配置麂皮九宮格，可放手錶、太陽眼鏡、領帶夾與耳環",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-D01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-D01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-D01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-D01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1851,24 +1752,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n確認前方淨空後，握把手緩慢拉出單一抽屜。\n小物均勻放置，關閉前確認物品未突出；滑軌型式、伸出長度與承重待確認。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "確認前方淨空後，握把手緩慢拉出單一抽屜。",
-              "小物均勻放置，關閉前確認物品未突出；滑軌型式、伸出長度與承重待確認。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-D01-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-D01-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-D01-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -1892,39 +1790,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：52×45×12 cm；包絡 28.08 L，規劃可用約 23.87 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：25L，頂層飾品格盤配置麂皮九宮格，可放手錶、太陽眼鏡、領帶夾與耳環",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "singleDrawer",
-              "innerWidthCm": 52,
-              "innerDepthCm": 45,
-              "innerHeightCm": 12,
-              "envelopeLitres": 28.08,
-              "usableFactor": 0.85,
-              "planningUsableLitres": 23.87,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "25L，頂層飾品格盤配置麂皮九宮格，可放手錶、太陽眼鏡、領帶夾與耳環",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-D01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-D01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-D01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-D01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -1946,39 +1832,35 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。\n易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nsuitableContents：待確認\nunsuitableContents：待確認",
         "knowledge": {
           "suitableContents": {
-            "value": [
-              "一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-S01-suitableContents",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-S01-suitableContents-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-S01-suitableContents",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
           },
           "unsuitableContents": {
-            "value": [
-              "易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-S01-unsuitableContents",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-S01-unsuitableContents-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-S01-unsuitableContents",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -2002,39 +1884,35 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。\n易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nsuitableContents：待確認\nunsuitableContents：待確認",
         "knowledge": {
           "suitableContents": {
-            "value": [
-              "一般乾燥小物；以示例內徑初步比較，實際須確認分隔、開口與門片路徑。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-C08-suitableContents",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C08-suitableContents-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C08-suitableContents",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
           },
           "unsuitableContents": {
-            "value": [
-              "易燃危險物、超出原廠承重的重物或超過開口的物品；水槽下方不放怕潮物。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-C08-unsuitableContents",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C08-unsuitableContents-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C08-unsuitableContents",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -2058,21 +1936,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nmaintenance：待確認",
         "knowledge": {
           "maintenance": {
-            "value": "以柔軟乾布除塵；需濕擦時先在不顯眼處測試，擦後保持乾燥；材質與清潔劑相容性待確認。",
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-C01-maintenance",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-maintenance-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-maintenance",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -2096,24 +1974,21 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n{\"recommendedCm\": 90, \"basis\": \"示例操作通道；門寬、抽出長度與現場淨空均待量測。\"}",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nclearance：待確認",
         "knowledge": {
           "clearance": {
-            "value": {
-              "recommendedCm": 90,
-              "basis": "示例操作通道；門寬、抽出長度與現場淨空均待量測。"
-            },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "",
-            "assertionId": "KP-B-S04-C01-clearance",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-clearance-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-clearance",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -2146,39 +2021,27 @@
           "status": "boundaryProvisional"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n示例內部寬×深×高：56×54×190 cm；包絡 574.56 L，規劃可用約 402.19 L。層板數、可調性、開門方向、拉籃、滑軌與承重均未確認；不保證放得下。\n請提供物品含把手的最大外寬、外深及高度，並量測櫃門開口與實際分隔，才能進一步核對；不能只看示例公升數。",
+        "message": "【已確認資料】依指定來源與現行版本回答；生成示例不覆蓋此版本。\n容量／收納資料：760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱\n請提供物品含把手的最大外寬、外深及高度，並量測櫃門開口與實際分隔，才能進一步核對；不能只看示例公升數。",
         "knowledge": {
           "storage": {
             "value": {
-              "template": "tallCabinet",
-              "innerWidthCm": 56,
-              "innerDepthCm": 54,
-              "innerHeightCm": 190,
-              "envelopeLitres": 574.56,
-              "usableFactor": 0.7,
-              "planningUsableLitres": 402.19,
-              "formula": "W*D*H/1000; planningUsableLitres=envelopeLitres*usableFactor",
-              "compartmentCount": null,
-              "shelfAdjustable": null,
-              "openingDirection": null,
-              "hardwareType": null,
-              "loadLimitKg": null,
-              "capacityBasis": "hypotheticalModuleNotMeasured",
-              "aggregation": "不可與子抽屜、相似標記或待去重標記加總；層板、管線與門鉸等未實測。"
+              "capacityText": "760L，上下雙掛衣桿可吊掛 30 件襯衫與西裝外套，頂層可放大型登機箱",
+              "capacityBasis": "userAttestedNotComputed",
+              "aggregation": "不得將母子模組或替代配置容量直接相加"
             },
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "CabinetFront 是暫定識別單元，不保證每個門面背後有獨立櫃箱。容積僅供示例問答，不能保證放得下。",
-            "assertionId": "KP-B-S04-C01-storage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "status": "confirmed",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S04-C01-storage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S04-C01-storage",
             "effectiveUntil": null,
-            "evidence": null,
+            "evidence": "data/intake/house-b-user-background-20261215.md + house-b-dressing-supplement-20261215.json#B-S04-C01; user confirmation 2026-12-15",
             "lifecycleState": "active"
           }
         },
@@ -2263,24 +2126,21 @@
           "status": "visuallyObserved"
         },
         "sourceIds": [
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\n先確認實際設備類型、型號與原廠手冊。\n展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\nusage：待確認",
         "knowledge": {
           "usage": {
-            "value": [
-              "先確認實際設備類型、型號與原廠手冊。",
-              "展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "僅是使用前核對清單，不是此型號的操作程序。",
-            "assertionId": "KP-B-S03-E05-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S03-E05-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S03-E05-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"
@@ -2305,10 +2165,10 @@
         },
         "sourceIds": [
           "SRC-B-CLASSIFICATION",
-          "SRC-B-GENERATED"
+          "SRC-B-USER-CONFIRMED-20261215"
         ],
         "status": "scenario_answer",
-        "message": "【生成示例／待確認】以下是專案展示用假設，不是實測尺寸、廠商報價或交屋承諾。\npower：待確認\n先確認實際設備類型、型號與原廠手冊。\n展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。",
+        "message": "目前沒有此項已確認資料；欄位已保留，不能推定。\npower：待確認\nusage：待確認",
         "knowledge": {
           "power": {
             "value": null,
@@ -2325,18 +2185,15 @@
             "lifecycleState": "active"
           },
           "usage": {
-            "value": [
-              "先確認實際設備類型、型號與原廠手冊。",
-              "展示機是否接水、接電、接氣及可運作尚未確認；勿直接通電或點火測試。"
-            ],
-            "status": "generatedExample",
-            "sourceId": "SRC-B-GENERATED",
-            "note": "僅是使用前核對清單，不是此型號的操作程序。",
-            "assertionId": "KP-B-S03-E02-usage",
-            "revision": 1,
-            "recordedAt": "2026-12-13T11:45:23+00:00",
+            "value": null,
+            "status": "unknown",
+            "sourceId": "SRC-B-USER-CONFIRMED-20261215",
+            "note": "使用者確認；數值及條件依原文，不推定品牌型號或物件同一性。",
+            "assertionId": "KP-B-S03-E02-usage-r2",
+            "revision": 2,
+            "recordedAt": "2026-12-15T04:48:27+00:00",
             "effectiveFrom": null,
-            "supersedes": null,
+            "supersedes": "KP-B-S03-E02-usage",
             "effectiveUntil": null,
             "evidence": null,
             "lifecycleState": "active"

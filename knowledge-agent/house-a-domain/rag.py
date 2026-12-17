@@ -23,6 +23,14 @@ FIELD_INTENTS=[(['有多大','多大','尺寸','寬','深','高多少','多高',
 FIELD_INTENTS += [(['背景','理念','特色','鉸鏈','散熱','噪音','五金'],['backgroundKnowledge']), (['規格','照明','色溫','功率','流量','出水量','承重'],['technicalSpecification','storage'])]
 NAV_WORDS=['看不到','看不見','沒有看到','沒看到','找不到','在哪','哪裡','帶我','怎麼去','其他場景','導向']
 
+# Metadata only: never log question text, answers, claim values, planner spans or keys.
+def _log(event,**fields):
+    print(f'[kg] rag {event} '+json.dumps(fields,ensure_ascii=False,default=str),flush=True)
+
+def _model_meta(meta):
+    meta=meta or {}
+    return {key:meta.get(key) for key in ('used','provider','role','reason','failureKind','retryable','model','httpStatus','attemptCount','elapsedMs','timeoutSeconds') if meta.get(key) is not None}
+
 def context(house,scene,object_id,data):
     if house not in HOUSES:raise invalid_scope('Unknown house')
     if scene and not any(s['id']==scene and s['houseId']==house for s in data['scenes']):raise invalid_scope('Scene does not belong to house')
@@ -134,6 +142,9 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     if mode not in MODES:raise invalid_request('Invalid publication mode')
     ensure_snapshot();data=load_all();object_id=context(house,scene,object_id,data)
     conversation_id,state=session(conversation_id,house);question=question.strip();canonical=resolve(data,decisions(None))
+    _log('request',conversationId=conversation_id,houseId=house,sceneId=scene,mode=mode,useLlm=use_llm,useReact=use_react,
+         questionChars=len(question),explicitObjectId=bool(object_id),pendingSelection=bool(state.get('pending')),
+         unprocessedTurns=len(state.get('unprocessedTurns',[])))
     if state.get('scene')!=scene:
         state['pending']=None;state['selected']=None;state['unprocessedTurns']=[]
     state['scene']=scene
@@ -162,6 +173,11 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
         catalog={'types':sorted(set(TYPES)|{'kg:'+o['kind'] for o in data['objects'] if o['houseId']==house}),'fields':sorted({f for o in data['objects'] if o['houseId']==house for f in o.get('scenarioKnowledge',{}) if f not in {'id','objectId'}})}
         plan,planner=understand(question,house,scene,previous,transport=plan_transport,pending=pending_info,catalog=catalog,unprocessed=unprocessed)
         planning_failed=plan is None
+    _log('understanding',conversationId=conversation_id,planningFailed=planning_failed,planner=_model_meta(planner),
+         intent=(plan or {}).get('intent'),operation=(plan or {}).get('operation'),targetType=(plan or {}).get('target_type'),
+         fieldCount=len((plan or {}).get('fields') or []),usePrevious=bool((plan or {}).get('use_previous')),
+         candidateIdCount=len((plan or {}).get('candidate_ids') or []),explicitIdCount=len(explicit_ids),
+         restoredPlan=bool(restored_plan))
     model_proposed_operation=(plan or {}).get('operation')
     spatial_constraint=explicit_spatial_constraint(question,data,house)
     constraint_adjustments=[]
@@ -226,6 +242,14 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
         if not output['generation'].get('used') and not output['generation'].get('reason'):
             output['generation']['reason']='awaiting_object_clarification' if output.get('status')=='clarify' else 'not_needed_for_navigation' if output.get('status')=='scene_navigation' else 'not_invoked_for_this_result'
         output['evidenceTrace']=build_trace(output,trace_steps)
+        _log('result',conversationId=conversation_id,status=output.get('status'),failureStage=output.get('failureStage'),
+             retryable=output.get('retryable'),latencyMs=output.get('latencyMs'),
+             objectId=(output.get('object') or {}).get('id'),candidateCount=len(output.get('candidates') or []),
+             citationCount=len(output.get('citations') or []),routeCount=len(output.get('routes') or []),
+             withheldFieldCount=len(output.get('withheldFields') or []),
+             generationUsed=bool((output.get('generation') or {}).get('used')),
+             generationReason=(output.get('generation') or {}).get('reason'),
+             agentStopReason=output.get('agentStopReason'),toolCalls=(output.get('agent') or {}).get('toolCalls'))
         return output
     if planning_failed:
         state['selected']=None
@@ -235,6 +259,11 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
         is_service=failure_kind not in {'invalid_output'}
         status='service_unavailable' if is_service else 'processing_error'
         message='問題解析服務連線失敗，已保留原問題與補充內容；本輪尚未查詢KG。請稍後重試，不需要重新描述。' if is_service else '問題解析輸出未通過檢查，已保留原問題；本輪尚未查詢KG。請重試。'
+        _log('understanding_failed',conversationId=conversation_id,status=status,
+             failureStage='understanding_service' if is_service else 'understanding_validation',
+             failureKind=failure_kind,retryable=planner.get('retryable',True),
+             retainedTurnCount=len(state['unprocessedTurns']),planner=_model_meta(planner),
+             validationErrors=[str(e)[:200] for e in (planner.get('validationErrors') or [])[:5]])
         return finish({'status':status,'failureStage':'understanding_service' if is_service else 'understanding_validation','message':message,'retryable':planner.get('retryable',True),'retainedTurns':state['unprocessedTurns'],'generation':{'used':False,'provider':'gemini','reason':'query_understanding_service_error' if is_service else 'query_understanding_validation_error'}})
     state['unprocessedTurns']=[]
     if plan and plan['intent']=='clarify':
@@ -244,6 +273,10 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     original_candidates=list(found)
     found,candidate_resolution=choose(question,found)
     base['candidateResolution']=candidate_resolution
+    _log('candidates',conversationId=conversation_id,groundedCount=len(original_candidates),
+         candidateCount=len(found),candidateIds=[o['id'] for o in found[:20]],candidateIdsTruncated=len(found)>20,
+         resolutionStrategy=candidate_resolution.get('strategy'),resolutionReason=candidate_resolution.get('reason'),
+         selectedId=candidate_resolution.get('selectedId'),alternativeIds=candidate_resolution.get('alternativeIds'))
     if len(found)>1 and requested_fields and not is_nav:
         from react_agent import ToolSession
         tools=ToolSession(question,house,scene,mode,data,found,requested_fields,canonical,plan)
@@ -252,7 +285,8 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
             for obj in found:
                 evidence=tools.execute('get_object_facts',{'objectId':obj['id'],'fields':requested_fields})['evidence']
                 items.append({'object':option(obj,data),'evidence':evidence})
-        except OSError:
+        except OSError as error:
+            _log('multi_object_failed',conversationId=conversation_id,objectId=obj['id'],errorType=type(error).__name__)
             return finish({'status':'service_unavailable','failureStage':'multi_object_retrieval','partialEvidence':list(tools.evidence.values()),'citations':list(tools.evidence.values()),'retryable':True,'message':'多物件查詢中斷，已保留取得的證據。'})
         state['selected']=None
         state['pending']={'question':question,'rootQuestion':root_question,'fields':requested_fields,'intent':'facts','scene':scene,'ids':[o['id'] for o in found],'plan':plan}
@@ -260,6 +294,10 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     if use_react and use_llm and found and not any(w in question for w in ['省電','能源效率','耗電']):
         from react_agent import run
         result=run(question,house,scene,mode,data,found,requested_fields,canonical,plan or {'intent':'navigate' if is_nav else 'facts','fields':requested_fields},state,trace,agent_transport,root_question)
+        agent=result.get('agent') or {}
+        _log('agent',conversationId=conversation_id,status=result.get('status'),failureStage=result.get('failureStage'),
+             toolCalls=agent.get('toolCalls'),stopReason=result.get('agentStopReason'),
+             decisions=[_model_meta(decision) for decision in agent.get('decisions') or []])
         return finish(result)
     if not found:return finish({'status':'not_found','failureStage':'grounding','knowledgeAbsenceConfirmed':False,'message':'目前的解析與位置紀錄還無法可靠定位目標。請確認問題理解是否正確，或補充名稱與場景；這不代表知識圖譜沒有該物件。'})
     if len(found)>1:
@@ -302,6 +340,9 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     trace('publication','套用答案發布規則',{'mode':mode,'allowedAssertionIds':[e['id'] for e in evidence],'withheldFields':missing})
     # Text retrieval is scoped and release-filtered; model sees no raw audit graph.
     retrieved=retrieve(question,house,obj['id'],k=4,mode=mode)
+    _log('evidence',conversationId=conversation_id,objectId=obj['id'],requestedFields=fields,
+         availableFieldCount=len(records),allowedEvidenceCount=len(evidence),
+         withheldFields=[m['field']+':'+m['reason'] for m in missing],retrievedChunkCount=len(retrieved['chunks']))
     trace('retrieval','檢索同屋、同物件的可發布資料',{'method':'lexical/TF-IDF','chunks':[{'id':c['id'],'kind':c['kind']} for c in retrieved['chunks']],'embeddingUsed':False})
     for chunk in retrieved['chunks']:
         if chunk['kind']=='document':
@@ -326,6 +367,9 @@ def chat(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=None
     if use_llm:chosen,generation=select(question,evidence,required,transport=transport,allow_empty=not required)
     if chosen is None:
         chosen=[e['id'] for e in evidence if not e.get('indirect')]
+    _log('selection',conversationId=conversation_id,objectId=obj['id'],offeredEvidenceCount=len(evidence),
+         requiredEvidenceCount=len(required),selectedEvidenceCount=len(chosen),
+         selectionUsed=bool(generation.get('used')),selection=_model_meta(generation))
     if not chosen:return finish({'status':'insufficient_evidence','message':'目前未取得足以支持這項資訊的相關證據；這不代表整個知識圖譜都沒有資料。','generation':generation,'withheldFields':missing})
     trace('selection','選取回答證據',{'offeredEvidenceIds':[e['id'] for e in evidence],'requiredEvidenceIds':required,'selectedEvidenceIds':chosen,'geminiUsed':bool(generation.get('used')),'selectionMode':'gemini_evidence_selection' if generation.get('used') else 'extractive_fallback'})
     byid={e['id']:e for e in evidence};selected=[byid[i] for i in chosen]
@@ -346,6 +390,7 @@ def converse(question,house='HOUSE-A',scene=None,object_id=None,conversation_id=
         from evidence_trace import build_trace
         result={'status':'clarify_scope','message':message,'conversationId':None,'selection':{'status':'ambiguous','houseId':target_house,'scenes':[],'object':None}}
         result['evidenceTrace']=build_trace(result,[{'stage':'scope','label':'確認房屋與場景範圍','elapsedMs':0,'details':{'requiresClarification':True,'houseId':target_house,'queryExecuted':False}}])
+        _log('scope_clarify',houseId=target_house,queryExecuted=False)
         return result
     mentioned={f'HOUSE-{m.upper()}' for m in re.findall(r'(?:房屋|HOUSE[ -]?)[\s]*([AB])(?![A-Za-z])',question,re.I)}
     mentioned.update(o['houseId'] for o in data['objects'] if re.search(r'(?<![A-Za-z0-9-])'+re.escape(o['id'])+r'(?![A-Za-z0-9-])',question))

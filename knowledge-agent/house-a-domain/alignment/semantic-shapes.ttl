@@ -7,27 +7,27 @@ dom:CurrentClaimHeadShape a sh:NodeShape ;
     sh:targetClass dom:KnowledgeProfile .
 
 dom:EventDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class dom:SpatialRegion ],
-        [ sh:class dom:PhysicalObject ],
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:SpatialRegion ],
         [ sh:class dom:InformationRecord ] ;
     sh:targetClass dom:Event .
 
 dom:InformationRecordDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class dom:Event ],
-        [ sh:class dom:SpatialRegion ],
-        [ sh:class dom:PhysicalObject ] ;
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:Event ],
+        [ sh:class dom:SpatialRegion ] ;
     sh:targetClass dom:InformationRecord .
 
 dom:InstructionStepShape a sh:NodeShape ;
-    sh:property [ sh:datatype xsd:string ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:path dom:instructionText ],
-        [ sh:datatype xsd:integer ;
+    sh:property [ sh:datatype xsd:integer ;
             sh:maxCount 1 ;
             sh:minCount 1 ;
             sh:minInclusive 1 ;
-            sh:path dom:stepOrder ] ;
+            sh:path dom:stepOrder ],
+        [ sh:datatype xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:instructionText ] ;
     sh:targetClass dom:InstructionStep .
 
 dom:MarkerSemanticShape a sh:NodeShape ;
@@ -59,15 +59,15 @@ dom:PhysicalScopeShape a sh:NodeShape ;
     sh:targetClass dom:PhysicalObject .
 
 dom:QuantityValueShape a sh:NodeShape ;
-    sh:property [ sh:datatype xsd:decimal ;
+    sh:property [ sh:in ( dom:Centimetre dom:Litre dom:NewTaiwanDollar ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:unit ],
+        [ sh:datatype xsd:decimal ;
             sh:maxCount 1 ;
             sh:minCount 1 ;
             sh:minExclusive 0.0 ;
-            sh:path dom:numericValue ],
-        [ sh:in ( dom:Centimetre dom:Litre dom:NewTaiwanDollar ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:path dom:unit ] ;
+            sh:path dom:numericValue ] ;
     sh:targetClass dom:QuantityValue .
 
 dom:SpaceRecordSemanticShape a sh:NodeShape ;
@@ -78,17 +78,17 @@ dom:SpaceRecordSemanticShape a sh:NodeShape ;
                         sh:minCount 1 ;
                         sh:path dom:describesPhysicalSpace ],
                     [ sh:maxCount 0 ;
-                        sh:path dom:proposesRegion ] ] [ sh:property [ sh:maxCount 0 ;
-                        sh:path dom:describesPhysicalSpace ],
-                    [ sh:class dom:SpatialRegionHypothesis ;
+                        sh:path dom:proposesRegion ] ] [ sh:property [ sh:class dom:SpatialRegionHypothesis ;
                         sh:maxCount 1 ;
                         sh:minCount 1 ;
-                        sh:path dom:proposesRegion ] ] ) .
+                        sh:path dom:proposesRegion ],
+                    [ sh:maxCount 0 ;
+                        sh:path dom:describesPhysicalSpace ] ] ) .
 
 dom:SpatialRegionDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class dom:Event ],
-        [ sh:class dom:InformationRecord ],
-        [ sh:class dom:PhysicalObject ] ;
+    sh:not [ sh:class dom:PhysicalObject ],
+        [ sh:class dom:Event ],
+        [ sh:class dom:InformationRecord ] ;
     sh:targetClass dom:SpatialRegion .
 
 dom:TourCollectionSemanticShape a sh:NodeShape ;
@@ -99,26 +99,26 @@ dom:TourCollectionSemanticShape a sh:NodeShape ;
     sh:targetClass dom:TourCollection .
 
 dom:UpperEventDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+    sh:not [ sh:class <https://example.org/taya/ontology/InformationContent> ],
         [ sh:class <https://example.org/taya/ontology/SpatialRegion> ],
-        [ sh:class <https://example.org/taya/ontology/InformationContent> ] ;
+        [ sh:class <https://example.org/taya/ontology/PhysicalObject> ] ;
     sh:targetClass <https://example.org/taya/ontology/Event> .
 
 dom:UpperInformationContentDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class <https://example.org/taya/ontology/Event> ],
-        [ sh:class <https://example.org/taya/ontology/SpatialRegion> ],
+    sh:not [ sh:class <https://example.org/taya/ontology/SpatialRegion> ],
+        [ sh:class <https://example.org/taya/ontology/Event> ],
         [ sh:class <https://example.org/taya/ontology/PhysicalObject> ] ;
     sh:targetClass <https://example.org/taya/ontology/InformationContent> .
 
 dom:UpperPhysicalObjectDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class <https://example.org/taya/ontology/InformationContent> ],
-        [ sh:class <https://example.org/taya/ontology/Event> ],
+    sh:not [ sh:class <https://example.org/taya/ontology/Event> ],
+        [ sh:class <https://example.org/taya/ontology/InformationContent> ],
         [ sh:class <https://example.org/taya/ontology/SpatialRegion> ] ;
     sh:targetClass <https://example.org/taya/ontology/PhysicalObject> .
 
 dom:UpperSpatialRegionDisjointShape a sh:NodeShape ;
-    sh:not [ sh:class <https://example.org/taya/ontology/Event> ],
-        [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+    sh:not [ sh:class <https://example.org/taya/ontology/PhysicalObject> ],
+        [ sh:class <https://example.org/taya/ontology/Event> ],
         [ sh:class <https://example.org/taya/ontology/InformationContent> ] ;
     sh:targetClass <https://example.org/taya/ontology/SpatialRegion> .
 
@@ -133,26 +133,26 @@ dom:UsageInstructionShape a sh:NodeShape ;
     sh:targetClass dom:UsageInstruction .
 
 dom:VersionedAssertionShape a sh:NodeShape ;
-    sh:property [ sh:in ( "unknown" "generatedExample" "inferredRole" "projectPolicy" "confirmed" "pending" "withdrawn" "refuted" ) ;
+    sh:property [ sh:datatype xsd:dateTime ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:recordedAt ],
+        [ sh:in ( "active" "superseded" ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dom:lifecycleState ],
+        [ sh:datatype xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:minInclusive 1 ;
+            sh:path dom:revision ],
+        [ sh:in ( "unknown" "generatedExample" "inferredRole" "projectPolicy" "confirmed" "pending" "withdrawn" "refuted" ) ;
             sh:maxCount 1 ;
             sh:minCount 1 ;
             sh:path dom:knowledgeStatus ],
         [ sh:class dom:ObjectMarker ;
             sh:maxCount 1 ;
             sh:minCount 1 ;
-            sh:path dom:claimAboutMarker ],
-        [ sh:datatype xsd:dateTime ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:path dom:recordedAt ],
-        [ sh:datatype xsd:integer ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:minInclusive 1 ;
-            sh:path dom:revision ],
-        [ sh:in ( "active" "superseded" ) ;
-            sh:maxCount 1 ;
-            sh:minCount 1 ;
-            sh:path dom:lifecycleState ] ;
+            sh:path dom:claimAboutMarker ] ;
     sh:targetClass dom:KnowledgeAssertion .
 

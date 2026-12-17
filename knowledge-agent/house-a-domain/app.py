@@ -6,14 +6,60 @@ import argparse,json,os
 from domain import ROOT,load,load_all,decisions,query,resolve
 from request_errors import KgRequestError
 
+# Metadata only: never log question text, answers, claim values or keys.
+def _log_event(event,**fields):
+    print(f'[kg] {event} '+json.dumps(fields,ensure_ascii=False,default=str),flush=True)
+
+def _pick(mapping,keys):
+    return {key:mapping.get(key) for key in keys if mapping.get(key) is not None}
+
+def _log_model_config():
+    from gemini_client import status as model_status
+    try:
+        state=model_status()
+    except ValueError as error:
+        _log_event('config',provider='gemini',configured=False,reason='invalid_configuration',error=str(error)[:200])
+        print('[kg] WARNING Gemini model configuration is invalid; chat requests may degrade to service_unavailable',flush=True)
+        return
+    _log_event('config',**_pick(state,('provider','configured','model','reason')))
+    if not state.get('configured'):
+        print(f'[kg] WARNING Gemini model is not configured ({state.get("reason")}); chat requests will return service_unavailable',flush=True)
+
+def _log_chat_result(request_id,body,result):
+    understanding=result.get('queryUnderstanding') or {}
+    understanding_generation=understanding.get('generation') or {}
+    generation=result.get('generation') or {}
+    agent=result.get('agent') or {}
+    decisions=agent.get('decisions') or []
+    _log_event('chat',
+        requestId=request_id,
+        status=result.get('status'),
+        failureStage=result.get('failureStage'),
+        retryable=result.get('retryable'),
+        houseId=body.get('houseId','HOUSE-A'),
+        sceneId=body.get('sceneId'),
+        mode=body.get('mode','showroom'),
+        useLlm=body.get('useLlm',True),
+        latencyMs=result.get('latencyMs'),
+        candidateCount=len(result.get('candidates') or []),
+        citationCount=len(result.get('citations') or []),
+        routeCount=len(result.get('routes') or []),
+        queryUnderstanding=_pick(understanding_generation,('used','reason','failureKind','retryable','model','httpStatus','attemptCount','elapsedMs','timeoutSeconds','validationErrors')),
+        generation=_pick(generation,('used','reason','failureKind','retryable','model','httpStatus','attemptCount','elapsedMs','timeoutSeconds','validationErrors')),
+        agent=_pick({**agent,'stopReason':result.get('agentStopReason')},('architecture','toolCalls','stopReason')),
+        agentDecisions=[_pick(decision,('used','reason','failureKind','retryable','model','httpStatus','attemptCount','elapsedMs','validationErrors')) for decision in decisions])
+
 class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         if urlparse(self.path).path!='/api/rag/chat':self.send_error(404);return
+        request_id=self.headers.get('X-Request-Id') or '-'
         origin=self.headers.get('Origin')
         if origin:
             value=urlparse(origin)
             if value.hostname not in {'127.0.0.1','localhost'} or value.port!=self.server.server_port:
+                _log_event('chat_error',requestId=request_id,code='cross_origin',httpStatus=403)
                 return self.send_json({'error':'Cross-origin requests are not enabled for the local prototype'},403)
+        body={}
         try:
             length=int(self.headers.get('Content-Length','0'))
             if not 0<length<=16384:raise ValueError('Invalid request size')
@@ -22,10 +68,17 @@ class Handler(BaseHTTPRequestHandler):
             if 'useLlm' in body and type(body['useLlm']) is not bool:raise ValueError('useLlm must be boolean')
             from rag import converse
             result=converse(body.get('question'),body.get('houseId','HOUSE-A'),body.get('sceneId'),body.get('objectId'),body.get('conversationId'),body.get('mode','showroom'),body.get('useLlm',True),use_react=True)
+            _log_chat_result(request_id,body,result)
             self.send_json(result)
-        except KgRequestError as e:self.send_json({'code':e.code,'error':str(e)},400)
-        except (ValueError,TypeError) as e:self.send_json({'code':'invalid_request','error':str(e)},400)
-        except (ImportError,OSError) as e:self.send_json({'error':'RAG unavailable: '+str(e)},503)
+        except KgRequestError as e:
+            _log_event('chat_error',requestId=request_id,code=e.code,httpStatus=400)
+            self.send_json({'code':e.code,'error':str(e)},400)
+        except (ValueError,TypeError) as e:
+            _log_event('chat_error',requestId=request_id,code='invalid_request',httpStatus=400,error=str(e)[:200])
+            self.send_json({'code':'invalid_request','error':str(e)},400)
+        except (ImportError,OSError) as e:
+            _log_event('chat_error',requestId=request_id,code='unavailable',httpStatus=503,errorType=type(e).__name__,error=str(e)[:300])
+            self.send_json({'error':'RAG unavailable: '+str(e)},503)
 
     def do_GET(self):
         parsed=urlparse(self.path)
@@ -120,4 +173,5 @@ class Handler(BaseHTTPRequestHandler):
 if __name__=='__main__':
     p=argparse.ArgumentParser();p.add_argument('--host',default=os.environ.get('APP_HOST','127.0.0.1'));p.add_argument('--port',type=int,default=int(os.environ.get('APP_PORT','8765')));args=p.parse_args()
     print(f'House A/B review: http://{args.host}:{args.port}',flush=True)
+    _log_model_config()
     ThreadingHTTPServer((args.host,args.port),Handler).serve_forever()

@@ -7,10 +7,10 @@ def check(value):
  assert value
  checks+=1
 r=converse('冰箱旁的櫃子有多大',use_llm=False)
-check(r['status']=='clarify')
+check(r['status']=='answered' and len(r['items'])==2)
 check({c['id'] for c in r['candidates']}=={'REC-C01','REC-C04'})
-check(r['generation']['reason']=='awaiting_object_clarification')
-check('2 個物件' in r['message'])
+check(r['selection']['status']=='ambiguous')
+check('2 個' in r['message'])
 check(fields_for('有多大')==['dimensions'])
 for q,expected in [('冰箱旁上方的櫃子有多大','REC-C01'),('冰箱旁下方的櫃子有多大','REC-C04'),('烤箱旁的收納高櫃有多大','REC-C07')]:
  answer=converse(q,use_llm=False)
