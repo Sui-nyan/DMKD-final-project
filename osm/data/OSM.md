@@ -3,8 +3,8 @@
 `data/taiwan-261207.osm.pbf` -> `scripts/extract_osm.py` -> `data/out/osm.nq.gz`.
 
 © OpenStreetMap contributors, ODbL 1.0. The PBF and generated N-Quads are not
-committed. The extractor reads the Taipei box `24.9,121.4,25.2,121.7` directly
-from the PBF and writes typed RDF into the named graph
+committed. The extractor reads the Taipei box `24.9,121.4,25.2,121.7` and the Taichung
+box `24.1,120.6,24.2,120.7` directly from the PBF and writes typed RDF into the named graph
 `https://example.org/dmkd/osm/graph/data`.
 
 ```sh
@@ -74,7 +74,13 @@ Oxigraph's union default graph. The existing KG query layer allows the two OSM
 graphs as explicit `GRAPH` targets while keeping each query's default graph
 scoped to the selected house.
 
-Approximate distance uses arithmetic only, with fixed Taipei scales of about
+The showroom resources (`HOUSE-A` in Neihu and `HOUSE-B` in Taichung) carry
+`d:latitude`, `d:longitude` and a structured address in the scoped house graph,
+so queries can bind the showroom coordinates instead of hardcoding them. The
+`showroom_osm` NL-query domain allows the current house graph together with
+both OSM graphs for this join.
+
+Approximate distance uses arithmetic only, with fixed Taiwan scales of about
 111 km and 101 km per latitude and longitude degree. Filtering or ranking on
 squared kilometres avoids trigonometry and square roots:
 

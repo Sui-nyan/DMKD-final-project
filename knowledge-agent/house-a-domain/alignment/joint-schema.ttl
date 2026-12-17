@@ -357,6 +357,9 @@ d:actualSpace a owl:ObjectProperty ;
     rdfs:domain d:ObjectMarker ;
     rdfs:range d:SpaceRecord .
 
+d:address a owl:DatatypeProperty ;
+    rdfs:label "Showroom full address"@en .
+
 d:aggregation a owl:DatatypeProperty .
 
 d:alias a owl:DatatypeProperty .
@@ -384,12 +387,18 @@ d:capturesSpace a owl:ObjectProperty ;
 
 d:changeReason a owl:DatatypeProperty .
 
+d:city a owl:DatatypeProperty ;
+    rdfs:label "Showroom city"@en .
+
 d:claimAboutMarker a owl:ObjectProperty ;
     rdfs:domain d:KnowledgeAssertion ;
     rdfs:range d:ObjectMarker ;
     rdfs:subPropertyOf mid:claimAboutMarker .
 
 d:confirmationEvidence a owl:DatatypeProperty .
+
+d:countryCode a owl:DatatypeProperty ;
+    rdfs:label "Showroom ISO country code"@en .
 
 d:currency a owl:DatatypeProperty .
 
@@ -421,6 +430,9 @@ d:describesPhysicalSpace a owl:FunctionalProperty,
 d:displayedIn a owl:ObjectProperty ;
     rdfs:domain d:Media ;
     rdfs:range d:Scene .
+
+d:district a owl:DatatypeProperty ;
+    rdfs:label "Showroom district"@en .
 
 d:domain-to-middle a owl:Ontology ;
     owl:versionInfo "3.0" .
@@ -550,12 +562,18 @@ d:knowledgeStatus a owl:DatatypeProperty ;
 
 d:label a owl:DatatypeProperty .
 
+d:latitude a owl:DatatypeProperty ;
+    rdfs:label "Showroom WGS84 latitude"@en .
+
 d:leftMarker a owl:ObjectProperty ;
     rdfs:domain d:IdentityReview ;
     rdfs:range d:ObjectMarker .
 
 d:lifecycleState a owl:DatatypeProperty ;
     rdfs:subPropertyOf mid:lifecycleState .
+
+d:longitude a owl:DatatypeProperty ;
+    rdfs:label "Showroom WGS84 longitude"@en .
 
 d:maxTwd a owl:DatatypeProperty .
 
@@ -610,6 +628,9 @@ d:placedOn a owl:ObjectProperty ;
     rdfs:range d:ObjectMarker .
 
 d:planningUsableLitres a owl:DatatypeProperty .
+
+d:postalCode a owl:DatatypeProperty ;
+    rdfs:label "Showroom postal code"@en .
 
 d:pricingUnit a owl:DatatypeProperty .
 
@@ -668,6 +689,9 @@ d:status a owl:DatatypeProperty .
 
 d:stepOrder a owl:DatatypeProperty ;
     rdfs:subPropertyOf mid:stepOrder .
+
+d:streetAddress a owl:DatatypeProperty ;
+    rdfs:label "Showroom street address"@en .
 
 d:suggestedSpace a owl:ObjectProperty ;
     rdfs:domain d:ObjectMarker ;
@@ -1792,8 +1816,8 @@ d:ObjectMarker a owl:Class ;
         mid:ReferentialMarker .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( taya:PhysicalObject taya:InformationContent taya:SpatialRegion taya:Event ) .
+    owl:members ( d:PhysicalObject d:InformationRecord d:SpatialRegion d:Event ) .
 
 [] a owl:AllDisjointClasses ;
-    owl:members ( d:PhysicalObject d:InformationRecord d:SpatialRegion d:Event ) .
+    owl:members ( taya:PhysicalObject taya:InformationContent taya:SpatialRegion taya:Event ) .
 

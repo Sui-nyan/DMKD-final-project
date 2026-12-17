@@ -8,7 +8,7 @@ from pathlib import Path
 from pyoxigraph import NamedNode, RdfFormat, Store
 
 from extract_osm import (
-    BBOX, CLASS_PARENTS, DATA_GRAPH, DCTERMS, ONT, PROPERTIES, RDF, RDFS,
+    BBOXES, CLASS_PARENTS, DATA_GRAPH, DCTERMS, ONT, PROPERTIES, RDF, RDFS,
     ontology_turtle,
 )
 
@@ -90,11 +90,11 @@ def main():
                 ?feature a ?type ; osm:latitude ?lat ; osm:longitude ?lon ; osm:tags ?tags
             }}
         }}"""))
-    minlat, minlon, maxlat, maxlon = BBOX
     for row in coords:
         lat, lon = float(row["lat"].value), float(row["lon"].value)
-        assert minlat <= lat <= maxlat and minlon <= lon <= maxlon, \
-            f"coordinate outside extract box: {row['feature'].value}"
+        assert any(minlat <= lat <= maxlat and minlon <= lon <= maxlon
+                   for minlat, minlon, maxlat, maxlon in BBOXES), \
+            f"coordinate outside extract boxes: {row['feature'].value}"
         assert isinstance(json.loads(row["tags"].value), dict), \
             f"tags is not a JSON object: {row['feature'].value}"
 

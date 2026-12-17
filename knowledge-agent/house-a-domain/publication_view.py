@@ -10,7 +10,8 @@ def build_view(data,house,mode):
     structural={RDF.type,RDFS.label,D.identifier,D.inHouse,D.anchor,D.observedObject,
                 D.observedInScene,D.hasCapturePoint,D.capturesSpace,D.denotesPhysicalObject,
                 D.proposesObject,D.proposesRegion,D.displayedIn,D.source,D.aboutObject,
-                D.depictsPlace,D.hasInstructionVideo,D.hasReferenceDataset}
+                D.depictsPlace,D.hasInstructionVideo,D.hasReferenceDataset,
+                D.address,D.streetAddress,D.district,D.city,D.postalCode,D.countryCode,D.latitude,D.longitude}
     # Only marker/scene/observation/asset/source metadata is copied initially.
     excluded_types={D.KnowledgeAssertion,D.KnowledgeProfile,D.QuantityValue,D.UsageInstruction,D.InstructionStep}
     for s,p,o in data:

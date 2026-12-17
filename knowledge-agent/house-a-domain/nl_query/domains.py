@@ -69,12 +69,23 @@ DOMAINS = {
     'poi_osm': {
         'id': 'poi_osm',
         'label': 'OpenStreetMap points of interest',
-        'description': 'Taipei OSM features with coordinates and tags.',
+        'description': 'Taipei and Taichung OSM features with coordinates and tags.',
         'capability': 'data',
         'houseScoped': False,
         'graphs': (OSM_ONTOLOGY, OSM_DATA),
         'requiresAllGraphs': True,
         'limitation': 'OSM data is optional and may not be loaded into the store.',
+    },
+    'showroom_osm': {
+        'id': 'showroom_osm',
+        'label': 'Showroom neighbourhood and nearby amenities',
+        'description': 'Nearby OSM amenities, shops, transit and streets around the current showroom address and coordinates.',
+        'capability': 'data',
+        'houseScoped': True,
+        'graphs': (OSM_ONTOLOGY, OSM_DATA),
+        'includeHouseGraph': True,
+        'requiresAllGraphs': True,
+        'limitation': 'OSM data or the showroom address coordinates are not loaded; nearby amenities cannot be answered.',
     },
     'legal': {
         'id': 'legal',
@@ -101,6 +112,9 @@ ALIASES = {
     'housing_listings': 'listings',
     'poi': 'poi_osm',
     'osm': 'poi_osm',
+    'nearby': 'showroom_osm',
+    'neighbourhood': 'showroom_osm',
+    'neighborhood': 'showroom_osm',
     'open-data': 'energy',
     'open_data': 'energy',
     'stats': 'housing_stats',
@@ -131,7 +145,12 @@ def domain_graph_iris(name, house=None, mode='formal'):
         if house not in HOUSES:
             raise ValueError('House scope is required for showroom queries')
         return [house_graph(house, mode)]
-    return list(domain['graphs'])
+    graphs = list(domain['graphs'])
+    if domain.get('includeHouseGraph'):
+        if house not in HOUSES:
+            raise ValueError('House scope is required for domain: ' + domain['id'])
+        graphs.insert(0, house_graph(house, mode))
+    return graphs
 
 
 def required_house_filter(name, house):

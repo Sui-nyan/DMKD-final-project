@@ -56,7 +56,7 @@
     "confirmedRoomRegions": 0,
     "buildings": 0,
     "versionedClaims": 5262,
-    "jointInferredTriples": 361198
+    "jointInferredTriples": 361281
   },
   "scope": "Local upper modules 01–05 + independent bridge; full local OWL-RL closure and SHACL, plus application-level history/order invariants. External BFO/IAO/BOT/LKIF axioms are not imported. This is not an unrestricted OWL-DL consistency proof.",
   "negativeFixturesOnly": true,

@@ -21,7 +21,8 @@ import osmium
 ONT = "https://example.org/dmkd/osm/ontology/"
 DATA_GRAPH = "https://example.org/dmkd/osm/graph/data"
 DATASET = "https://example.org/dmkd/osm/dataset"
-BBOX = (24.9, 121.4, 25.2, 121.7)
+# Taipei showroom plus Taichung showroom regions.
+BBOXES = ((24.9, 121.4, 25.2, 121.7), (24.1, 120.6, 24.2, 120.7))
 XML = "http://www.w3.org/XML/1998/namespace"
 RDF = "http://www.w3.org/1999/02/22-rdf-syntax-ns#"
 XSD = "http://www.w3.org/2001/XMLSchema#"
@@ -272,12 +273,12 @@ def classify(tags):
 
 
 def bbox() -> str:
-    return ",".join(str(v) for v in BBOX)
+    return ";".join(",".join(str(v) for v in box) for box in BBOXES)
 
 
 def in_bbox(lat, lon):
-    minlat, minlon, maxlat, maxlon = BBOX
-    return minlat <= lat <= maxlat and minlon <= lon <= maxlon
+    return any(minlat <= lat <= maxlat and minlon <= lon <= maxlon
+               for minlat, minlon, maxlat, maxlon in BBOXES)
 
 
 def number(tags, key, cast, minimum=None):
@@ -415,7 +416,7 @@ def write_metadata(writer, pbf, source_url, snapshot):
     subject = iri(DATASET)
     statements = [
         (iri(RDF + "type"), iri(ONT + "Dataset")),
-        (iri(DCTERMS + "title"), literal("OpenStreetMap extract (Taipei)")),
+        (iri(DCTERMS + "title"), literal("OpenStreetMap extract (Taipei and Taichung)")),
         (iri(DCTERMS + "rights"), literal("© OpenStreetMap contributors")),
         (iri(DCTERMS + "license"), iri("https://opendatacommons.org/licenses/odbl/1-0/")),
         (iri(ONT + "sourceFile"), literal(os.path.basename(pbf))),

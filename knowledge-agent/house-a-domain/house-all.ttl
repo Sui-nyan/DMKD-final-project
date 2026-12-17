@@ -142866,7 +142866,11 @@ dom:recording-2e88c2925db5a024 a dom:ClaimRecordingEvent ;
 a:HOUSE-A a dom:TourCollection ;
     rdfs:label "房屋 A／Taya_Neihu 展示場域"@zh-Hant ;
     owl:differentFrom <https://example.org/taya/house-b/HOUSE-B> ;
+    dom:address "台北市內湖區內湖路一段120巷8號" ;
+    dom:city "台北市" ;
+    dom:countryCode "TW" ;
     dom:depictsPlace a:A-PLACE-A-SHOWROOM ;
+    dom:district "內湖區" ;
     dom:hasObjectMarker a:A-S01-L01,
         a:A-S01-L02,
         a:A-S01-L03,
@@ -143043,11 +143047,19 @@ a:HOUSE-A a dom:TourCollection ;
         a:A-SC04,
         a:A-SC05 ;
     dom:identifier "HOUSE-A" ;
+    dom:latitude 25.083 ;
+    dom:longitude 121.568 ;
+    dom:postalCode "114" ;
+    dom:streetAddress "內湖路一段120巷8號" ;
     dom:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" .
 
 <https://example.org/taya/house-b/HOUSE-B> a dom:TourCollection ;
     rdfs:label "房屋 B：Taya_Taichung 展示場域"@zh-Hant ;
+    dom:address "台中市西屯區台灣大道二段939號" ;
+    dom:city "台中市" ;
+    dom:countryCode "TW" ;
     dom:depictsPlace <https://example.org/taya/house-b/B-PLACE-B-SHOWROOM> ;
+    dom:district "西屯區" ;
     dom:hasObjectMarker <https://example.org/taya/house-b/B-S01-C01>,
         <https://example.org/taya/house-b/B-S01-D01>,
         <https://example.org/taya/house-b/B-S01-D02>,
@@ -143227,6 +143239,10 @@ a:HOUSE-A a dom:TourCollection ;
         <https://example.org/taya/house-b/B-SC03>,
         <https://example.org/taya/house-b/B-SC04> ;
     dom:identifier "HOUSE-B" ;
+    dom:latitude 24.1626 ;
+    dom:longitude 120.6485 ;
+    dom:postalCode "407" ;
+    dom:streetAddress "台灣大道二段939號" ;
     dom:url "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" .
 
 dom:DataMigrationAgent a dom:SoftwareAgent ;

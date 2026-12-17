@@ -98,9 +98,9 @@ def _domain_for_graph(graph):
     if graph == GRAPH_OPEN_DATA:
         return ['energy']
     if graph in {OSM_ONTOLOGY, OSM_DATA}:
-        return ['poi_osm']
+        return ['poi_osm', 'showroom_osm']
     if graph.startswith(BASE + 'graph/HOUSE-') and graph.rsplit('/', 1)[-1] in {'formal', 'showroom'}:
-        return ['showroom']
+        return ['showroom', 'showroom_osm']
     return []
 
 

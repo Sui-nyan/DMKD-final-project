@@ -189,7 +189,9 @@ for left,right,why in [('B-S02-E04','B-S03-E01','均為金屬抽油煙機，配�
     reviews.append({'id':f'IDR-B-{len(reviews)+1:03}','leftId':left,'rightId':right,'reason':why,'status':'pending'})
 data={'version':'house-b-domain-1.0','identityPolicy':'Only confirmed same physical objects share an ID; uncertainty stays separate; never merge houses.',
  'scope':'Four scenes visually reviewed. This is a traceable first inventory, not a certified exhaustive census.',
- 'houses':[{'id':'HOUSE-B','label':'房屋 B：Taya_Taichung 展示場域','kind':'showroomTour','tourUrl':URL,'address':None}],
+ 'houses':[{'id':'HOUSE-B','label':'房屋 B：Taya_Taichung 展示場域','kind':'showroomTour','tourUrl':URL,
+   'address':{'full':'台中市西屯區台灣大道二段939號','street':'台灣大道二段939號','district':'西屯區','city':'台中市','postalCode':'407','countryCode':'TW'},
+   'latitude':24.1626,'longitude':120.6485}],
  'spaces':[{'id':f'B-SP{i:02}','houseId':'HOUSE-B','label':name+'觀察區域','capturePointId':f'B-CP{i:02}','boundaryStatus':'needsConfirmation','independentRoom':None,'note':'拍攝點區域，不代表獨立房間或實際封閉邊界。'} for i,name in enumerate(['會客廳','大客廳','廚房','更衣間'],1)],
  'scenes':[{'id':f'B-SC{i:02}','houseId':'HOUSE-B','label':name,'capturePointId':f'B-CP{i:02}','url':URL+f'?index={i}','surveyStatus':'surroundingsReviewed','platformSceneId':None,'note':'index 入口已由畫面切換核對；非平台永久 UUID。'} for i,name in enumerate(['會客廳','大客廳','廚房','更衣間'],1)],
  'capturePoints':[{'id':f'B-CP{i:02}','houseId':'HOUSE-B','spaceId':f'B-SP{i:02}'} for i in range(1,5)],

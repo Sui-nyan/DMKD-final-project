@@ -41,8 +41,14 @@ for p,(dom,ran)in properties.items():
  g.add((D[p],RDF.type,OWL.ObjectProperty))
  if dom:g.add((D[p],RDFS.domain,dom))
  g.add((D[p],RDFS.range,ran))
-for p in ['identifier','label','alias','anchor','status','note','url','sphericalCoordinates','evidence','decision','amount','currency','quotedOn']:
+for p in ['identifier','label','alias','anchor','status','note','url','sphericalCoordinates','evidence','decision','amount','currency','quotedOn',
+          'address','streetAddress','district','city','postalCode','countryCode','latitude','longitude']:
  g.add((D[p],RDF.type,OWL.DatatypeProperty))
+for p,label in [('address','Showroom full address'),('streetAddress','Showroom street address'),
+                ('district','Showroom district'),('city','Showroom city'),('postalCode','Showroom postal code'),
+                ('countryCode','Showroom ISO country code'),('latitude','Showroom WGS84 latitude'),
+                ('longitude','Showroom WGS84 longitude')]:
+ g.add((D[p],RDFS.label,Literal(label,lang='en')))
 g.serialize(ROOT/'domain.ttl',format='turtle')
 schema=g;h=Graph();h.bind('dom',D);h.bind('a',A)
 def node(id,kind,label=None):
@@ -52,7 +58,13 @@ def node(id,kind,label=None):
 def fields(u,n,keys):
  for k in keys:
   if n.get(k)is not None:h.add((u,D[k],Literal(n[k])))
-for x in data['houses']:u=node(x['id'],'TourCollection',x['label']);fields(u,{'url':x['tourUrl']},['url'])
+for x in data['houses']:
+ u=node(x['id'],'TourCollection',x['label']);fields(u,{'url':x['tourUrl']},['url'])
+ if x.get('address') and isinstance(x['address'],dict):fields(u,{'address':x['address'].get('full'),'streetAddress':x['address'].get('street'),
+   'district':x['address'].get('district'),'city':x['address'].get('city'),'postalCode':x['address'].get('postalCode'),
+   'countryCode':x['address'].get('countryCode')},['address','streetAddress','district','city','postalCode','countryCode'])
+ for key,prop,datatype in [('latitude','latitude',XSD.decimal),('longitude','longitude',XSD.decimal)]:
+  if x.get(key)is not None:h.add((u,D[prop],Literal(str(x[key]),datatype=datatype)))
 for x in data['sources']:u=node(x['id'],'Source');fields(u,x,['note','url'])
 for x in data['spaces']:
  u=node(x['id'],'SpaceRecord',x['label']);h.add((u,D.inHouse,A[x['houseId']]))

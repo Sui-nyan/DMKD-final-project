@@ -8,7 +8,16 @@
       "label": "房屋 B：Taya_Taichung 展示場域",
       "kind": "showroomTour",
       "tourUrl": "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9",
-      "address": null
+      "address": {
+        "full": "台中市西屯區台灣大道二段939號",
+        "street": "台灣大道二段939號",
+        "district": "西屯區",
+        "city": "台中市",
+        "postalCode": "407",
+        "countryCode": "TW"
+      },
+      "latitude": 24.1626,
+      "longitude": 120.6485
     }
   ],
   "spaces": [

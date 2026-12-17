@@ -331,6 +331,9 @@ dom:actualSpace a owl:ObjectProperty ;
     rdfs:domain dom:ObjectMarker ;
     rdfs:range dom:SpaceRecord .
 
+dom:address a owl:DatatypeProperty ;
+    rdfs:label "Showroom full address"@en .
+
 dom:aggregation a owl:DatatypeProperty .
 
 dom:alias a owl:DatatypeProperty .
@@ -358,11 +361,17 @@ dom:capturesSpace a owl:ObjectProperty ;
 
 dom:changeReason a owl:DatatypeProperty .
 
+dom:city a owl:DatatypeProperty ;
+    rdfs:label "Showroom city"@en .
+
 dom:claimAboutMarker a owl:ObjectProperty ;
     rdfs:domain dom:KnowledgeAssertion ;
     rdfs:range dom:ObjectMarker .
 
 dom:confirmationEvidence a owl:DatatypeProperty .
+
+dom:countryCode a owl:DatatypeProperty ;
+    rdfs:label "Showroom ISO country code"@en .
 
 dom:currency a owl:DatatypeProperty .
 
@@ -391,6 +400,9 @@ dom:describesPhysicalSpace a owl:FunctionalProperty,
 dom:displayedIn a owl:ObjectProperty ;
     rdfs:domain dom:Media ;
     rdfs:range dom:Scene .
+
+dom:district a owl:DatatypeProperty ;
+    rdfs:label "Showroom district"@en .
 
 dom:effectiveFrom a owl:DatatypeProperty .
 
@@ -504,11 +516,17 @@ dom:knowledgeStatus a owl:DatatypeProperty .
 
 dom:label a owl:DatatypeProperty .
 
+dom:latitude a owl:DatatypeProperty ;
+    rdfs:label "Showroom WGS84 latitude"@en .
+
 dom:leftMarker a owl:ObjectProperty ;
     rdfs:domain dom:IdentityReview ;
     rdfs:range dom:ObjectMarker .
 
 dom:lifecycleState a owl:DatatypeProperty .
+
+dom:longitude a owl:DatatypeProperty ;
+    rdfs:label "Showroom WGS84 longitude"@en .
 
 dom:maxTwd a owl:DatatypeProperty .
 
@@ -559,6 +577,9 @@ dom:placedOn a owl:ObjectProperty ;
     rdfs:range dom:ObjectMarker .
 
 dom:planningUsableLitres a owl:DatatypeProperty .
+
+dom:postalCode a owl:DatatypeProperty ;
+    rdfs:label "Showroom postal code"@en .
 
 dom:pricingUnit a owl:DatatypeProperty .
 
@@ -612,6 +633,9 @@ dom:sphericalCoordinates a owl:DatatypeProperty .
 dom:status a owl:DatatypeProperty .
 
 dom:stepOrder a owl:DatatypeProperty .
+
+dom:streetAddress a owl:DatatypeProperty ;
+    rdfs:label "Showroom street address"@en .
 
 dom:suggestedSpace a owl:ObjectProperty ;
     rdfs:domain dom:ObjectMarker ;

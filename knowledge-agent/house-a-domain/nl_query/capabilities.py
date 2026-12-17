@@ -74,6 +74,28 @@ def _probe_data_domain(domain_id, house, mode, store):
         if not (ontology_present and data_present):
             return 'not_loaded', False, 'OSM ontology and data graphs are not both loaded', evidence
         return 'available', True, None, evidence
+    if domain_id == 'showroom_osm':
+        ontology = run_query(
+            'ASK { GRAPH <' + OSM_ONTOLOGY + '> { ?s ?p ?o } }',
+            domain_id, house=house, mode=mode, store=store,
+        )
+        data = run_query(
+            'ASK { GRAPH <' + OSM_DATA + '> { ?s ?p ?o } }',
+            domain_id, house=house, mode=mode, store=store,
+        )
+        location = run_query(
+            'SELECT ?lat ?lon WHERE { ?house <' + D + 'latitude> ?lat ; <' + D + 'longitude> ?lon . } LIMIT 1',
+            domain_id, house=house, mode=mode, store=store,
+        )
+        ontology_present = bool(ontology['result'].get('boolean'))
+        data_present = bool(data['result'].get('boolean'))
+        located = bool(location['result']['results']['bindings'])
+        evidence = {'ontologyLoaded': ontology_present, 'dataLoaded': data_present, 'showroomLocated': located}
+        if not (ontology_present and data_present):
+            return 'not_loaded', False, 'OSM ontology and data graphs are not both loaded', evidence
+        if not located:
+            return 'not_loaded', False, 'Showroom address coordinates are not loaded', evidence
+        return 'available', True, None, evidence
     return 'unavailable', False, 'No capability probe implemented', {}
 
 

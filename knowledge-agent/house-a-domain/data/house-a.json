@@ -8,7 +8,16 @@
       "label": "房屋 A／Taya_Neihu 展示場域",
       "tourUrl": "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219",
       "kind": "showroomTour",
-      "address": null
+      "address": {
+        "full": "台北市內湖區內湖路一段120巷8號",
+        "street": "內湖路一段120巷8號",
+        "district": "內湖區",
+        "city": "台北市",
+        "postalCode": "114",
+        "countryCode": "TW"
+      },
+      "latitude": 25.083,
+      "longitude": 121.568
     }
   ],
   "spaces": [

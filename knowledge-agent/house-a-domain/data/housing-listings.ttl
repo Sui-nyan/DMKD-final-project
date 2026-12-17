@@ -12,6 +12,7 @@ h:Listing a owl:Class ;
   rdfs:label "房屋出售或出租物件"@zh-TW .
 
 h:house a owl:DatatypeProperty ; rdfs:label "House scope (HOUSE-A or HOUSE-B)"@en .
+h:showroom a owl:ObjectProperty ; rdfs:label "Showroom tour collection associated with the listing"@en .
 h:intent a owl:DatatypeProperty ; rdfs:label "buy or rent"@en .
 h:priceAmount a owl:DatatypeProperty ; rdfs:label "Price amount"@en .
 h:currency a owl:DatatypeProperty ; rdfs:label "ISO currency code"@en .
@@ -37,6 +38,7 @@ listing:L-A01 a h:Listing ;
   rdfs:label "Lane 42, Section 4, Xinyi Road"@en ;
   rdfs:label "信義路四段42巷"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "buy" ;
   h:priceAmount 32800000 ;
   h:currency "TWD" ;
@@ -64,6 +66,7 @@ listing:L-A02 a h:Listing ;
   rdfs:label "Section 2, Wenhua Road"@en ;
   rdfs:label "文化路二段"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "buy" ;
   h:priceAmount 21500000 ;
   h:currency "TWD" ;
@@ -89,6 +92,7 @@ listing:L-A03 a h:Listing ;
   rdfs:label "Section 1, Neihu Road"@en ;
   rdfs:label "內湖路一段"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "buy" ;
   h:priceAmount 26900000 ;
   h:currency "TWD" ;
@@ -114,6 +118,7 @@ listing:L-A04 a h:Listing ;
   rdfs:label "Section 2, Dunhua South Road"@en ;
   rdfs:label "敦化南路二段"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "rent" ;
   h:priceAmount 45000 ;
   h:currency "TWD" ;
@@ -140,6 +145,7 @@ listing:L-A05 a h:Listing ;
   rdfs:label "Section 5, Xinyi Road"@en ;
   rdfs:label "信義路五段"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "rent" ;
   h:priceAmount 32000 ;
   h:currency "TWD" ;
@@ -164,6 +170,7 @@ listing:L-A06 a h:Listing ;
   rdfs:label "Section 2, Nanjing East Road"@en ;
   rdfs:label "南京東路二段"@zh-TW ;
   h:house "HOUSE-A" ;
+  h:showroom <https://example.org/taya/house-a/HOUSE-A> ;
   h:intent "rent" ;
   h:priceAmount 38000 ;
   h:currency "TWD" ;
@@ -184,6 +191,7 @@ listing:L-B01 a h:Listing ;
   rdfs:label "Section 2, Taiwan Boulevard"@en ;
   rdfs:label "台灣大道二段"@zh-TW ;
   h:house "HOUSE-B" ;
+  h:showroom <https://example.org/taya/house-b/HOUSE-B> ;
   h:intent "buy" ;
   h:priceAmount 28800000 ;
   h:currency "TWD" ;
@@ -209,6 +217,7 @@ listing:L-B02 a h:Listing ;
   rdfs:label "Section 3, Henan Road"@en ;
   rdfs:label "河南路三段"@zh-TW ;
   h:house "HOUSE-B" ;
+  h:showroom <https://example.org/taya/house-b/HOUSE-B> ;
   h:intent "rent" ;
   h:priceAmount 26000 ;
   h:currency "TWD" ;

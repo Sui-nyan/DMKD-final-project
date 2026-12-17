@@ -66012,7 +66012,11 @@ dom:DataMigrationAgent a dom:SoftwareAgent ;
 
 a:HOUSE-A a dom:TourCollection ;
     rdfs:label "房屋 A／Taya_Neihu 展示場域"@zh-Hant ;
+    dom:address "台北市內湖區內湖路一段120巷8號" ;
+    dom:city "台北市" ;
+    dom:countryCode "TW" ;
     dom:depictsPlace a:A-PLACE-A-SHOWROOM ;
+    dom:district "內湖區" ;
     dom:hasObjectMarker a:A-S01-L01,
         a:A-S01-L02,
         a:A-S01-L03,
@@ -66189,5 +66193,9 @@ a:HOUSE-A a dom:TourCollection ;
         a:A-SC04,
         a:A-SC05 ;
     dom:identifier "HOUSE-A" ;
+    dom:latitude 25.083 ;
+    dom:longitude 121.568 ;
+    dom:postalCode "114" ;
+    dom:streetAddress "內湖路一段120巷8號" ;
     dom:url "https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" .
 

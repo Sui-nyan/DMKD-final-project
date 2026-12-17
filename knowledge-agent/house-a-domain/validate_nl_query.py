@@ -81,6 +81,9 @@ def build_store(tmp):
     house_b = house_graph('HOUSE-B', 'formal')
     add(store, house_a, 'https://example.org/taya/house-a/REC-1', RDF + 'type', D + 'Oven')
     add(store, house_a, 'https://example.org/taya/house-a/REC-1', RDFS + 'label', ('Oven A', 'en'))
+    add(store, house_a, 'https://example.org/taya/house-a/HOUSE-A', RDF + 'type', D + 'TourCollection')
+    add(store, house_a, 'https://example.org/taya/house-a/HOUSE-A', D + 'latitude', ('25.0830', XSD + 'decimal'))
+    add(store, house_a, 'https://example.org/taya/house-a/HOUSE-A', D + 'longitude', ('121.5680', XSD + 'decimal'))
     add(store, house_b, 'https://example.org/taya/house-b/REC-2', RDF + 'type', D + 'Oven')
     add(store, house_b, 'https://example.org/taya/house-b/REC-2', RDFS + 'label', ('Oven B', 'en'))
 
@@ -109,6 +112,16 @@ def main():
         check(domain_graph_iris('showroom', 'HOUSE-A', 'showroom') == [house_graph('HOUSE-A', 'showroom')])
         check(domain_graph_iris('listings', 'HOUSE-A') == [GRAPH_SHARED])
         check(domain_graph_iris('poi_osm') == [OSM_ONTOLOGY, OSM_DATA])
+        check(domain_graph_iris('showroom_osm', 'HOUSE-A', 'formal') ==
+              [house_graph('HOUSE-A', 'formal'), OSM_ONTOLOGY, OSM_DATA])
+        check(domain_graph_iris('nearby', 'HOUSE-A', 'showroom') ==
+              [house_graph('HOUSE-A', 'showroom'), OSM_ONTOLOGY, OSM_DATA])
+        try:
+            domain_graph_iris('showroom_osm')
+        except ValueError:
+            checks += 1
+        else:
+            raise AssertionError('showroom_osm without house scope was accepted')
         check(domain_graph_iris('legal') == [])
         try:
             domain_graph_iris('showroom')
@@ -215,10 +228,37 @@ def main():
         check(domains['legal']['status'] == 'ontology_only' and not domains['legal']['queryable'])
         check(domains['housing_stats']['status'] == 'unavailable' and not domains['housing_stats']['queryable'])
 
+        check(domains['showroom_osm']['status'] == 'not_loaded' and not domains['showroom_osm']['queryable'])
         add(store, OSM_ONTOLOGY, 'https://example.org/dmkd/osm/ontology/Cafe', RDF + 'type', OWL + 'Class')
         add(store, OSM_DATA, 'https://www.openstreetmap.org/node/1', RDF + 'type', 'https://example.org/dmkd/osm/ontology/Cafe')
+        add(store, OSM_DATA, 'https://www.openstreetmap.org/node/1',
+            'https://example.org/dmkd/osm/ontology/latitude', ('25.0831', XSD + 'decimal'))
+        add(store, OSM_DATA, 'https://www.openstreetmap.org/node/1',
+            'https://example.org/dmkd/osm/ontology/longitude', ('121.5681', XSD + 'decimal'))
         probe = probe_domains('HOUSE-A', 'formal', store=store)
         check(probe['domains']['poi_osm']['status'] == 'available' and probe['domains']['poi_osm']['queryable'])
+        check(probe['domains']['showroom_osm']['status'] == 'available' and
+              probe['domains']['showroom_osm']['queryable'] and
+              probe['domains']['showroom_osm']['evidence']['showroomLocated'])
+
+        # Nearby-amenity query joins showroom coordinates to OSM features.
+        nearby_query = (
+            'PREFIX dom: <' + D + '>\n'
+            'PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\n'
+            'PREFIX osm: <https://example.org/dmkd/osm/ontology/>\n'
+            'SELECT ?shop ?distance2 WHERE {\n'
+            '  ?house a dom:TourCollection ; dom:latitude ?hlat ; dom:longitude ?hlon .\n'
+            '  GRAPH <' + OSM_ONTOLOGY + '> { ?type rdfs:subClassOf* osm:Cafe . }\n'
+            '  GRAPH <' + OSM_DATA + '> { ?shop a ?type ; osm:latitude ?lat ; osm:longitude ?lon . }\n'
+            '  BIND((?lat - ?hlat) * 111.0 AS ?north)\n'
+            '  BIND((?lon - ?hlon) * 101.0 AS ?east)\n'
+            '  BIND(?north * ?north + ?east * ?east AS ?distance2)\n'
+            '} ORDER BY ?distance2'
+        )
+        nearby = run_query(nearby_query, 'showroom_osm', house='HOUSE-A', mode='formal', store=store)
+        rows = nearby['result']['results']['bindings']
+        check(len(rows) == 1 and rows[0]['shop']['value'] == 'https://www.openstreetmap.org/node/1')
+        check(float(rows[0]['distance2']['value']) < 1.0)
     finally:
         shutil.rmtree(root, ignore_errors=True)
     print(json.dumps({'passed': True, 'checks': checks, 'store': 'temporary'}))

@@ -76894,7 +76894,11 @@ dom:DataMigrationAgent a dom:SoftwareAgent ;
 
 <https://example.org/taya/house-b/HOUSE-B> a dom:TourCollection ;
     rdfs:label "房屋 B：Taya_Taichung 展示場域"@zh-Hant ;
+    dom:address "台中市西屯區台灣大道二段939號" ;
+    dom:city "台中市" ;
+    dom:countryCode "TW" ;
     dom:depictsPlace <https://example.org/taya/house-b/B-PLACE-B-SHOWROOM> ;
+    dom:district "西屯區" ;
     dom:hasObjectMarker <https://example.org/taya/house-b/B-S01-C01>,
         <https://example.org/taya/house-b/B-S01-D01>,
         <https://example.org/taya/house-b/B-S01-D02>,
@@ -77074,5 +77078,9 @@ dom:DataMigrationAgent a dom:SoftwareAgent ;
         <https://example.org/taya/house-b/B-SC03>,
         <https://example.org/taya/house-b/B-SC04> ;
     dom:identifier "HOUSE-B" ;
+    dom:latitude 24.1626 ;
+    dom:longitude 120.6485 ;
+    dom:postalCode "407" ;
+    dom:streetAddress "台灣大道二段939號" ;
     dom:url "https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" .
 

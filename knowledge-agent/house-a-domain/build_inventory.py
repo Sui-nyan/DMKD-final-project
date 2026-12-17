@@ -10,7 +10,9 @@ TOUR='https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219'
 SCENES=['接待廳','客廳','島台','走廊','廚房']
 data={'version':'house-a-domain-1.0.0','identityPolicy':'Merge only after same physical object is confirmed; pending remains separate; same model does not imply same asset.',
  'scope':'Five scenes manually surveyed. Visible, independently recognizable items are tagged; hidden areas and unresolved segmentation remain explicit gaps. Not a complete certified asset census.',
- 'houses':[{'id':'HOUSE-A','label':'房屋 A／Taya_Neihu 展示場域','tourUrl':TOUR,'kind':'showroomTour','address':None}],
+ 'houses':[{'id':'HOUSE-A','label':'房屋 A／Taya_Neihu 展示場域','tourUrl':TOUR,'kind':'showroomTour',
+   'address':{'full':'台北市內湖區內湖路一段120巷8號','street':'內湖路一段120巷8號','district':'內湖區','city':'台北市','postalCode':'114','countryCode':'TW'},
+   'latitude':25.0830,'longitude':121.5680}],
  'spaces':[],'scenes':[],'capturePoints':[],'objects':[],'observations':[],'media':[],'identityReviews':[],'gaps':[],
  'productModels':[],'quotes':[],'manuals':[],
  'sources':[{'id':'SRC-A-TOUR','kind':'VisualSurvey','url':TOUR,'note':'本次全景人工巡看筆記，非全景自動偵測、量測或現場查核。'},

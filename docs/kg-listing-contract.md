@@ -9,9 +9,10 @@ contract in `lib/housing/port.ts`.
 Listings live in `knowledge-agent/house-a-domain/data/housing-listings.ttl`,
 a synthetic prototype feed for development. `kg_store.py build` loads it into
 the shared graph alongside the showroom data; each listing carries `h:house`
-so HOUSE-A and HOUSE-B queries stay scoped to their own listings. The showroom
-data itself still has no listing facts — nothing is derived from showroom
-objects. If no `h:Listing` triples are loaded, the endpoint returns
+so HOUSE-A and HOUSE-B queries stay scoped to their own listings, and
+`h:showroom` links it to the showroom tour collection resource. The showroom is
+a model venue, so its address and coordinates are its own facts in the house
+graph, not derived from listing records. If no `h:Listing` triples are loaded, the endpoint returns
 `503 { "code": "listing_unavailable", ... }`.
 
 Listings are read from two named graphs for the requested house scope:
@@ -33,6 +34,7 @@ Listing subject IRIs use `https://example.org/dmkd/housing/listing/{id}`, where
 | --- | --- | --- |
 | `?listing a h:Listing` | — | Required; a graph with no such triples is unavailable. |
 | `h:house` | scope | `"HOUSE-A"` or `"HOUSE-B"`. The endpoint only returns listings for the requested house; untagged listings appear in every scope. |
+| `h:showroom` | — | IRI of the showroom `d:TourCollection` resource (`.../taya/house-a/HOUSE-A` or `.../house-b/HOUSE-B`). Links the listing to the showroom venue and its address/coordinates; the endpoint does not use it for listing ranking. |
 | `rdfs:label` (`en`, `zh-TW`, or plain) | `option.title` | Required; listings without a label are not returned. Language-tagged labels become a localized record. |
 | `h:intent` | `intent` | `"buy"` or `"rent"`. Unknown/omitted stays unknown. |
 | `h:priceAmount`, `h:currency` | `option.price.amount`, `.currency` | TWD amounts are numbers in New Taiwan dollars. Both are needed for a price object. |
