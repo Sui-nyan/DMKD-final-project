@@ -48,32 +48,48 @@ def configure():
         raise ValueError('missing_api_key')
     return {'key': c['key'], 'timeout': min(c['timeout'], 30)}
 
+def _is_key_name(name):
+    return name in {'GEMINI_API_KEY', 'GOOGLE_API_KEY', 'GOOGLE_GENERATIVE_AI_API_KEY'} or (
+        name.startswith('GEMINI_API_KEY_') and name[len('GEMINI_API_KEY_'):].isdigit())
+
 def _keys():
     keys = []
-    names = {'GEMINI_API_KEY', 'GEMINI_API_KEY_2', 'GOOGLE_API_KEY', 'GOOGLE_GENERATIVE_AI_API_KEY'}
     def add(value):
         value = value.strip().strip('"').strip("'")
         if value and not value.startswith(('YOUR_', 'PASTE_')) and value not in keys:
             keys.append(value)
-    for name in names:
-        add(os.environ.get(name, ''))
+    for name in sorted(os.environ):
+        if _is_key_name(name):
+            add(os.environ[name])
     for path in (ROOT / '.env.local', ROOT / '.env'):
         if path.exists():
             for line in path.read_text('utf-8-sig').splitlines():
                 line = line.strip()
                 if '=' in line and not line.startswith('#'):
                     name, value = line.split('=', 1)
-                    if name.strip() in names:
+                    name = name.strip()
+                    if _is_key_name(name):
                         add(value)
     if not keys:
         raise ValueError('missing_api_key')
     return keys
 
-def _post_batch(batch, keys, timeout, embedded, cursor, attempts=24):
+def _post_batch(batch, keys, timeout, embedded, cursor, state, attempts=40):
     import urllib.error
+    used_up = state['usedUp']
+    huge = state['huge']
     tried = set()
+    def live_from(start):
+        for offset in range(len(keys)):
+            idx = (start + offset) % len(keys)
+            if idx not in used_up:
+                return idx
+        return None
     for attempt in range(attempts):
-        idx = cursor['i'] % len(keys)
+        idx = live_from(cursor['i'])
+        if idx is None:
+            print(json.dumps({'all_keys_used_up': True, 'embedded': embedded}), flush=True)
+            raise SystemExit(1)
         try:
             with urllib.request.urlopen(_request([x['text'] for x in batch], 'RETRIEVAL_DOCUMENT', DIM, keys[idx], timeout), timeout=timeout) as response:
                 cursor['i'] = idx + 1
@@ -83,7 +99,7 @@ def _post_batch(batch, keys, timeout, embedded, cursor, attempts=24):
                 raise
             if error.code == 429:
                 tried.add(idx)
-                if len(tried) < len(keys):
+                if any(i not in used_up and i not in tried for i in range(len(keys))):
                     cursor['i'] = idx + 1
                     error.close()
                     continue
@@ -105,6 +121,17 @@ def _post_batch(batch, keys, timeout, embedded, cursor, attempts=24):
             if wait is None:
                 wait = min(30, 10 * ((attempt // max(1, len(keys))) + 1))
             raw_wait = wait
+            if raw_wait > 10000:
+                huge[idx] = huge.get(idx, 0) + 1
+                if huge[idx] >= 2:
+                    used_up.add(idx)
+                    print(json.dumps({'key_used_up': idx, 'retryDelaySeconds': raw_wait, 'embedded': embedded}), flush=True)
+                    if live_from(0) is None:
+                        print(json.dumps({'all_keys_used_up': True, 'embedded': embedded}), flush=True)
+                        raise SystemExit(1)
+                    cursor['i'] = idx + 1
+                    error.close()
+                    continue
             wait = min(wait, 60)  # huge retryDelay values were stale on probe; retry after a minute instead of sleeping hours
             cursor['i'] = idx + 1
             print(json.dumps({'rate_limited': error.code, 'keyIndex': idx, 'delaySource': source, 'retryDelaySeconds': raw_wait, 'waitSeconds': wait, 'embedded': embedded}), flush=True)
@@ -125,10 +152,11 @@ def build():
     done = {r['id'] for r in records}
     pending = [x for x in chunks if x['id'] not in done]
     cursor = {'i': 0}
+    state = {'usedUp': set(), 'huge': {}}
     print(json.dumps({'resumed': len(done), 'remaining': len(pending), 'keys': len(keys), 'timeoutSeconds': timeout}), flush=True)
     for start in range(0, len(pending), BATCH):
         batch = pending[start:start + BATCH]
-        raw = _post_batch(batch, keys, timeout, len(records), cursor)
+        raw = _post_batch(batch, keys, timeout, len(records), cursor, state)
         for chunk, vector in zip(batch, _values(raw, len(batch))):
             records.append({'id': chunk['id'], 'houseId': chunk['houseId'], 'vector': [round(v, 6) for v in vector]})
         PARTIAL.write_text(json.dumps({'model': EMBED_MODEL, 'dim': DIM, 'chunks': records}, ensure_ascii=False), encoding='utf-8')
