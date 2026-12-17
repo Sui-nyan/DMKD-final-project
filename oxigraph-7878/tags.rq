@@ -1,0 +1,6 @@
+PREFIX hm: <https://example.org/homematch/>
+SELECT ?property ?room ?tag ?thing ?source WHERE {
+ ?s a hm:Scene ; hm:property ?property ; hm:name ?room ; hm:hasTag ?t ; hm:source ?source .
+ ?t hm:origin "iStaging" ; hm:name ?tag ; hm:talksAbout ?o .
+ ?o hm:name ?thing .
+} ORDER BY ?property ?room ?tag

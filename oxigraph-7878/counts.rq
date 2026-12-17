@@ -1,0 +1,4 @@
+PREFIX hm: <https://example.org/homematch/>
+SELECT ?type ?property (COUNT(*) AS ?count) WHERE {
+ ?s a ?type ; hm:property ?property .
+} GROUP BY ?type ?property ORDER BY ?type ?property

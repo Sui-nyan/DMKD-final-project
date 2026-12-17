@@ -1,0 +1,5 @@
+PREFIX hm: <https://example.org/homematch/>
+SELECT ?property (?total - ?used AS ?remaining_cm) WHERE {
+ ?a a hm:Record ; hm:property ?property ; hm:subjectId ?id ; hm:field "counter_clear_span_cm" ; hm:value ?total .
+ ?b a hm:Record ; hm:property ?property ; hm:subjectId ?id ; hm:field "appliance_occupied_cm" ; hm:value ?used .
+} ORDER BY DESC(?remaining_cm)

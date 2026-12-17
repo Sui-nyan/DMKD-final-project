@@ -1,0 +1,6 @@
+PREFIX hm: <https://example.org/homematch/>
+SELECT ?property ?room ?destination (COUNT(DISTINCT ?h) AS ?hotspots) WHERE {
+ ?s hm:property ?property ; hm:name ?room ; hm:hasHotspot ?h .
+ ?h hm:destination ?d .
+ ?d hm:name ?destination .
+} GROUP BY ?property ?room ?destination ORDER BY ?property ?room
