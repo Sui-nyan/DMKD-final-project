@@ -219,6 +219,8 @@ def _raw_entries(rows):
         for field in ("tourId", "tourUrl", "sourceId", "lastVerified", "factStatus"):
             value = _cell(row, field)
             if value is not None and entry[field] is None:
+                if field == "tourUrl" and value.startswith("https://tour.istaging.com/"):
+                    value = value.replace("https://tour.istaging.com/", "https://livetour.istaging.com/", 1)
                 entry[field] = value
     return entries
 

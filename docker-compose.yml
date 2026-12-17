@@ -57,7 +57,7 @@ services:
       GOOGLE_GENERATIVE_AI_API_KEY: ${GOOGLE_GENERATIVE_AI_API_KEY:-}
       AGENT_MODEL: ${AGENT_MODEL:-gemini-flash-lite-latest}
       HOUSING_PROVIDER: ${HOUSING_PROVIDER:-none}
-      ISTAGING_EMBED_URL_TEMPLATE: ${ISTAGING_EMBED_URL_TEMPLATE:-https://tour.istaging.com/{id}}
+      ISTAGING_EMBED_URL_TEMPLATE: ${ISTAGING_EMBED_URL_TEMPLATE:-https://livetour.istaging.com/{id}}
       DATABASE_PATH: ${DATABASE_PATH:-./data/dmkd.db}
       KG_PROVIDER: service
       KG_SERVICE_URL: http://kg:8765

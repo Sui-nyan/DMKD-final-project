@@ -227,7 +227,7 @@ npm run build
 | `DATABASE_PATH` | `./data/dmkd.db` | Shared by the app and ingest scripts |
 | `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required at request time for `/api/chat` |
 | `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
-| `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
+| `ISTAGING_EMBED_URL_TEMPLATE` | `https://livetour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
 | `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixture-backed recommendations), `kg` (read-only Python listing endpoints) or `neo4j` (reserved, disabled) |
 | `HOUSING_KG_HOUSE` | `HOUSE-A` | House graph queried when `HOUSING_PROVIDER=kg` (`HOUSE-A` or `HOUSE-B`) |
 | `HOUSING_TIMEOUT_MS` | `10000` | Timeout for one listing retrieval call |

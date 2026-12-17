@@ -18,7 +18,7 @@ const envSchema = z.object({
   ISTAGING_EMBED_URL_TEMPLATE: z
     .string()
     .min(1)
-    .default("https://tour.istaging.com/{id}"),
+    .default("https://livetour.istaging.com/{id}"),
   /**
    * Housing data backend exposed to the agent. `stub` serves fixture data for
    * development; `kg` calls the private Python listing endpoint; `neo4j` is

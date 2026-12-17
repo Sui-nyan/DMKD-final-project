@@ -1,5 +1,7 @@
 "use client";
 
+import { liveTourUrl } from "@/lib/housing/tour-url";
+
 import OpenInNewRoundedIcon from "@mui/icons-material/OpenInNewRounded";
 import Box from "@mui/material/Box";
 import Button from "@mui/material/Button";
@@ -144,7 +146,7 @@ function TourLinkCard({
       <Stack spacing={1}>
         <Button
           component="a"
-          href={url}
+          href={liveTourUrl(url)}
           target="_blank"
           rel="noreferrer"
           size="small"
