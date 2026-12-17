@@ -39,4 +39,8 @@ class ArchitectureTests(unittest.TestCase):
   def reject(value):raise ValueError('missing field')
   with self.assertRaises(ValueError):validated_request({'contents':[]},{'timeout':10,'model':'test','key':'test'},transport,reject)
   self.assertEqual(len(calls),2)
+ def test_optional_plan_fields_are_not_required_in_schema(self):
+  from query_understanding import plan_schema,OPTIONAL_KEYS
+  schema=plan_schema(['cabinet','object'],['dimensions'])
+  self.assertTrue(set(schema['required']).isdisjoint(OPTIONAL_KEYS))
 if __name__=='__main__':unittest.main()
