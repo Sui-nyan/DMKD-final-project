@@ -1,5 +1,7 @@
 # HomeMatch
 
+[Windows 展示版啟動與多跳問答範例](HomeMatch-Demo/README.md)
+
 An AI-guided home search for the Taipei market: a chat assistant interviews a
 buyer about budget, location and must-haves, matches them against a listing
 database, and hands them an iStaging 360° tour of the homes that fit.

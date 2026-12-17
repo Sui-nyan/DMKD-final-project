@@ -1,0 +1,28 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><title>HomeMatch ｜ 看屋實驗室</title>
+<style>
+body{margin:4vh auto;padding:0 4%;max-width:1160px;background:#faf7f2;color:#432f23;font:17px/1.65 system-ui}header,nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px}header{justify-content:space-between;border-bottom:3px solid #ad8e73;margin-bottom:18px}h1{font-size:36px;margin:0 0 12px}h2{font-size:22px;margin:0 0 12px}a,button,input,select{font:inherit;border:1px solid #ded3c7;border-radius:8px;padding:8px 13px;color:inherit;text-decoration:none;background:white}button,a{cursor:pointer}button,a:hover{background:#563f30;color:white}button:hover{background:#846449}main{display:grid;grid-template-columns:1fr 1.25fr;gap:16px;margin:18px 0}section{background:white;padding:22px;border:1px solid #e8ddd2;border-radius:14px}p{white-space:pre-line}small,footer{color:#785d46;font-size:15px}b{color:#915331}#choices button{margin:3px;font-size:15px}#out,#compare{font-weight:600;font-size:20px}input{width:55%}#list{max-height:220px;overflow:auto}@media(max-width:850px){main{display:block}}
+</style><base target="_blank">
+<header><h1>HomeMatch　看屋實驗室</h1><span id="state">檢查 Gemini 連線中…</span></header>
+<nav><a href="http://127.0.0.1:3000/zh-TW">首頁 · 中 / EN</a><a href="http://127.0.0.1:3000/zh-TW/tour/house-a">內湖 360°</a><a href="http://127.0.0.1:3000/zh-TW/tour/house-b">台中大雅 360°</a><a href="http://127.0.0.1:7879/">互動圖譜</a><a href="http://127.0.0.1:7878/">Oxigraph</a><a href="http://127.0.0.1:8765/review">資料審核</a></nav>
+<main><section><h2>01　篩選範例房源</h2><nav><select id="house"><option value="HOUSE-A">房屋 A · 內湖</option><option value="HOUSE-B">房屋 B · 台中大雅</option></select><select id="budget"><option value="0">全部價格</option><option value="25000000">2,500 萬內買房</option><option value="35000000">3,500 萬內買房</option></select></nav>
+<p id="list"></p><small>房源配對資料為範例，地址不代表展示屋實址。</small></section>
+<section><h2>02　查詢物件與證據</h2><nav><input id="q" value="冰箱的容量是多少？"><button id="ask">查詢圖譜</button></nav>
+<p id="out">選房屋 A，查詢冰箱容量，再選「檯面左側整合式冰箱」。</p><div id="choices"></div><small id="src">直接查詢本機 RDF，無需 Gemini。數值依展示設定，未經現場實測。</small></section>
+<section><h2>03　比較廚房備料空間</h2><button id="run">執行 SPARQL</button><p id="compare">檯面總長 − 電器占用長度</p><small>模擬資料 · 可到互動圖譜查看查詢語法。</small></section>
+<section><h2>04　AI 對話與追問</h2><nav><a href="http://127.0.0.1:3000/zh-TW/chat">選屋助理 ↗</a><a href="http://127.0.0.1:8765/">GraphRAG 助理 ↗</a></nav><p>試問「我想買房，預算 3,500 萬，希望靠近捷運。」</p><small>兩個助理需設定 Gemini。未設定時請使用上方圖譜查詢。</small></section></main>
+<footer>環景備援　<a href="https://livetour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219">內湖原站</a>　<a href="https://livetour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9">台中原站</a></footer>
+<script>
+if(location.port==='13753'||location.port==='13752'){
+ for(const a of document.querySelectorAll('body > nav a[href*="/tour/"]')){
+  a.search='?chatOpen=1'
+ }
+}
+const $=id=>document.getElementById(id)
+async function get(url,id,fn){$(id).textContent='查詢中…';try{const r=await fetch(url);if(!r.ok)throw Error();fn(await r.json())}catch{$(id).textContent='服務未就緒，請確認啟動視窗。'}}
+function list(){get('/list?house='+$('house').value,'list',x=>{$('list').textContent=x.items.map(i=>i.option).filter(o=>!+$('budget').value||o.price?.period==='total'&&o.price.amount<=+$('budget').value).map(o=>o.title['zh-TW']+'　'+(o.price?o.price.amount.toLocaleString()+' 元'+(o.price.period==='total'?'':' / 月'):'價格待確認')).join('\n')||'沒有符合條件的房源'})}
+let seq=0
+function clearAnswer(){seq++;$('choices').replaceChildren();$('src').textContent='';$('out').textContent='請查詢物件。'}
+function ask(object=''){clearAnswer();let n=seq;get('/ask?'+new URLSearchParams({house:$('house').value,q:$('q').value,object}),'out',x=>{if(n!==seq)return;$('out').textContent=x.message||x.status;$('src').textContent=[x.object?.label,x.object?.sceneId,...(x.sourceIds||[]),'展示設定，非現場實測'].filter(Boolean).join(' · ');for(const c of x.candidates||[]){const b=document.createElement('button');b.textContent=c.label+' · '+c.id;b.onclick=()=>ask(c.id);$('choices').append(b)}})}
+$('house').onchange=()=>{clearAnswer();list()};$('budget').onchange=list;$('q').oninput=clearAnswer;$('ask').onclick=()=>ask();$('run').onclick=()=>get('/compare','compare',x=>$('compare').textContent=x.rows.map(r=>r.property+'　'+r.remaining_cm+' cm').join('\n'))
+get('/status','state',x=>$('state').textContent=x.configured?'Gemini 已設定，需測試回覆':'Gemini 未設定 · 可用本機圖譜查詢');list()
+</script></html>
