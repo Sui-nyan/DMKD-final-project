@@ -1,6 +1,6 @@
 "use client";
 
-import { liveTourUrl } from "@/lib/housing/tour-url";
+import { listingTourUrl } from "@/lib/housing/tour-url";
 
 import OpenInNewRoundedIcon from "@mui/icons-material/OpenInNewRounded";
 import Box from "@mui/material/Box";
@@ -239,7 +239,7 @@ export function PropertyCard({
           <Box>
             <Button
               component="a"
-              href={liveTourUrl(item.tourUrl)}
+              href={listingTourUrl(item.tourUrl, locale)}
               target="_blank"
               rel="noreferrer"
               size="small"
