@@ -1,9 +1,14 @@
 # Listing recommendation — implementation plan (draft)
 
-Status: the recommendation tool, deterministic ranker and UI are implemented
-against the fixture housing provider. A KG-backed `findCandidates` adapter is
-still needed; the checked-in Python service exposes showroom facts, not a
-queryable listing model.
+Status: the recommendation tool, deterministic ranker and UI are implemented.
+A read-only listing endpoint and `HOUSING_PROVIDER=kg` adapter are also wired
+and contract-tested (`docs/kg-listing-contract.md`), but the checked-in KG
+still has no queryable listing graph, so the KG provider reports unavailable
+until compliant listing triples are loaded. Fixture development uses
+`HOUSING_PROVIDER=stub`. Implemented defaults for the open questions below:
+near matches appear only when strict matches are fewer than three (capped at
+three), the shortlist is capped by the tool `limit` (default 10), unavailable
+listings are excluded, and legacy `search_housing` cards remain render-only.
 
 ## Goal
 

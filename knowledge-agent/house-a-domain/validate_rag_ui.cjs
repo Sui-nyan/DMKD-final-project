@@ -1,8 +1,9 @@
+/* eslint-disable @typescript-eslint/no-require-imports */
 const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const elements=new Map();
 function el(id=''){return {value:id==='house'?'HOUSE-A':id==='mode'?'showroom':'',textContent:'',children:[],append(...xs){this.children.push(...xs)},replaceChildren(...xs){this.children=xs},set innerHTML(v){this.html=v;if(id==='scene')this.value=''},get innerHTML(){return this.html||''}}}
 for(const id of ['target','house','scene','mode','tour','modelStatus','messages','question','send','progress','reset','refreshModel'])elements.set(id,el(id));
-const posts=[];let turn=0;
+const posts=[];
 const response={pipelineVersion:'bounded-react-v6',conversationId:'test',message:'answer',selection:{houseId:'HOUSE-A',houseLabel:'房屋 A',status:'resolved',object:{id:'REC-E01',label:'嵌入式烤箱'},scenes:[{id:'A-SC01',label:'接待廳'}]},generation:{used:false}};
 response.queryUnderstanding={plan:{target_text:'櫃子',reference_text:'冰箱',relation:'near',position:'lower',fields:['dimensions']},generation:{used:true}};
 response.evidenceTrace={notice:'可驗證的處理紀錄',traceId:'ui-test',steps:[{label:'查詢現行主張',elapsedMs:1,details:{objectId:'REC-E01'}}],nodes:[{id:'evidence:test',kind:'claim',label:'[1] test',text:'<script>not executable</script>',objectId:'REC-E01',sourceId:'SRC-TEST',status:'confirmed'},{id:'source:SRC-TEST',kind:'source',verification:'使用者確認'}],edges:[]};

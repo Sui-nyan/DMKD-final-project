@@ -1,12 +1,16 @@
 import { z } from "zod";
 
-import { HOUSING_FEATURES } from "@/lib/housing/port";
+import {
+  HOUSING_FEATURES,
+  HOUSING_PRICE_INCLUSIONS,
+} from "@/lib/housing/port";
 
 /** Model-facing input contracts. Criteria are explicit facts from the dialogue. */
 export const housingFeatureSchema = z.enum(HOUSING_FEATURES);
+export const housingPriceInclusionSchema = z.enum(HOUSING_PRICE_INCLUSIONS);
 
 export const recommendationBudgetSchema = z
-  .object({
+  .strictObject({
     min: z
       .number()
       .nonnegative()
@@ -22,6 +26,13 @@ export const recommendationBudgetSchema = z
       .describe(
         "What the budget covers: monthly rent or the total purchase price. Ask the customer instead of guessing.",
       ),
+    includes: z
+      .array(housingPriceInclusionSchema)
+      .max(HOUSING_PRICE_INCLUSIONS.length)
+      .optional()
+      .describe(
+        "Items the customer's budget must cover, only when the customer stated them (for example management fee, utilities or parking). Omit if unclear.",
+      ),
   })
   .refine(
     (budget) => budget.min !== undefined || budget.max !== undefined,
@@ -35,7 +46,7 @@ export const recommendationBudgetSchema = z
     { message: "budget.min must not exceed budget.max" },
   );
 
-export const recommendHousingInput = z.object({
+export const recommendationCriteriaSchema = z.strictObject({
   intent: z
     .enum(["buy", "rent"])
     .optional()
@@ -80,6 +91,13 @@ export const recommendHousingInput = z.object({
     .max(HOUSING_FEATURES.length)
     .optional()
     .describe("Nice-to-have features the customer mentioned."),
+});
+
+export type RecommendationCriteriaSnapshot = z.infer<
+  typeof recommendationCriteriaSchema
+>;
+
+export const recommendHousingInput = recommendationCriteriaSchema.extend({
   limit: z
     .number()
     .int()
@@ -149,6 +167,7 @@ export const housingPriceSchema = z.object({
   amount: z.number().nonnegative(),
   currency: z.string(),
   period: z.enum(["total", "month"]).optional(),
+  includes: z.array(housingPriceInclusionSchema).optional(),
 });
 
 export const toolHousingOptionSchema = z.object({
@@ -165,8 +184,15 @@ export const toolHousingOptionSchema = z.object({
 
 export type ToolHousingOption = z.infer<typeof toolHousingOptionSchema>;
 
+export const housingProvenanceSchema = z.object({
+  sourceId: z.string().optional(),
+  verifiedAt: z.string().optional(),
+  factStatus: z.enum(["confirmed", "estimated", "unknown"]).optional(),
+});
+
 export const recommendationReasonSchema = z.object({
   code: z.enum([
+    "availability",
     "intent",
     "budget",
     "location",
@@ -189,10 +215,14 @@ export const recommendedHousingSchema = z.object({
   rank: z.number().int().positive(),
   option: toolHousingOptionSchema,
   reasons: z.array(recommendationReasonSchema).max(30),
+  provenance: housingProvenanceSchema.optional(),
 });
 
 export const recommendHousingOutputSchema = z.object({
   available: z.boolean(),
+  /** `unavailable` means the lookup failed; an empty available result means no match. */
+  error: z.enum(["unavailable", "stale"]).optional(),
+  criteria: recommendationCriteriaSchema.optional(),
   items: z.array(recommendedHousingSchema),
   totalEligible: z.number().int().nonnegative(),
   totalNear: z.number().int().nonnegative(),

@@ -176,3 +176,160 @@ test("excludes unavailable listings and keeps a stable id order for ties", () =>
   );
   assert.equal(result.totalEligible, 2);
 });
+
+test("unknown availability is a near match, not verified availability", () => {
+  const result = rankHousing(
+    {},
+    [
+      candidate("1", { availability: "unknown" }),
+      candidate("2", { availability: undefined }),
+    ],
+    10,
+  );
+
+  assert.equal(result.totalEligible, 0);
+  assert.equal(result.totalNear, 2);
+  for (const item of result.items) {
+    const reason = item.reasons.find((entry) => entry.code === "availability");
+    assert.equal(reason?.status, "unverified");
+  }
+});
+
+test("budget inclusions must be verifiable before a budget match is strict", () => {
+  const listed = (id: string, includes?: ("managementFee" | "utilities" | "parking")[]) =>
+    candidate(id, {
+      option: {
+        ...candidate(id).option,
+        price: {
+          amount: 25_000,
+          currency: "TWD",
+          period: "month",
+          ...(includes !== undefined ? { includes } : {}),
+        },
+      },
+    });
+
+  const criteria = {
+    budget: {
+      max: 30_000,
+      period: "month" as const,
+      includes: ["managementFee" as const],
+    },
+  };
+  const result = rankHousing(
+    criteria,
+    [
+      listed("1"),
+      listed("2", []),
+      listed("3", ["managementFee"]),
+      listed("4", ["managementFee", "utilities"]),
+    ],
+    10,
+  );
+
+  assert.equal(result.totalEligible, 2);
+  assert.equal(result.totalNear, 2);
+  assert.deepEqual(
+    result.items.map((item) => [item.option.id, item.tier]),
+    [
+      ["3", "match"],
+      ["4", "match"],
+      ["1", "near"],
+      ["2", "near"],
+    ],
+  );
+  const unknown = result.items.find((item) => item.option.id === "1");
+  assert.equal(
+    unknown?.reasons.find((reason) => reason.code === "budget")?.status,
+    "unverified",
+  );
+});
+
+test("a sparse listing cannot outrank a complete one on unknown preferences", () => {
+  const result = rankHousing(
+    { prefer: ["parking"] },
+    [
+      candidate("1", {
+        option: {
+          ...candidate("1").option,
+          attributes: { bedrooms: 3, bathrooms: 2, squareFeet: 1200 },
+        },
+        features: {},
+      }),
+      candidate("2", { features: { parking: false } }),
+    ],
+    10,
+  );
+
+  assert.deepEqual(
+    result.items.map((item) => item.option.id),
+    ["2", "1"],
+  );
+  const sparse = result.items.find((item) => item.option.id === "1");
+  assert.equal(
+    sparse?.reasons.find(
+      (reason) => reason.code === "feature" && reason.feature === "parking",
+    )?.status,
+    "unverified",
+  );
+});
+
+test("normalizes and echoes the criteria snapshot that was evaluated", () => {
+  const result = rankHousing(
+    {
+      locations: ["  Da'an  ", ""],
+      mustHave: ["elevator", "elevator"],
+      prefer: ["elevator", "parking", "parking"],
+      budget: {
+        max: 30_000,
+        period: "month",
+        includes: ["managementFee", "managementFee"],
+      },
+    },
+    [candidate("1")],
+    10,
+  );
+
+  assert.deepEqual(result.criteria, {
+    budget: {
+      max: 30_000,
+      period: "month",
+      includes: ["managementFee"],
+    },
+    locations: ["Da'an"],
+    mustHave: ["elevator"],
+    prefer: ["parking"],
+  });
+});
+
+test("keeps provider provenance on returned items", () => {
+  const result = rankHousing(
+    {},
+    [
+      candidate("1", {
+        provenance: {
+          sourceId: "mls-1",
+          verifiedAt: "2026-01-15T00:00:00Z",
+          factStatus: "confirmed",
+        },
+      }),
+    ],
+    10,
+  );
+
+  assert.deepEqual(result.items[0]?.provenance, {
+    sourceId: "mls-1",
+    verifiedAt: "2026-01-15T00:00:00Z",
+    factStatus: "confirmed",
+  });
+});
+
+test("returns an explicit empty result with its criteria snapshot", () => {
+  const result = rankHousing({ minBedrooms: 3 }, [], 10);
+
+  assert.deepEqual(result.items, []);
+  assert.equal(result.totalEligible, 0);
+  assert.equal(result.totalNear, 0);
+  assert.equal(result.limited, false);
+  assert.deepEqual(result.criteria, { minBedrooms: 3 });
+});

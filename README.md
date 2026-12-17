@@ -6,9 +6,11 @@ database, and hands them an iStaging 360° tour of the homes that fit.
 
 English and Traditional Chinese (Taiwan) are first-class from day one.
 
-> Status: localized shell plus a working chat page and a locale-aware Gemini
-> endpoint. Retrieval, persistence and property recommendations are still
-> scheduled for later milestones.
+> Status: localized shell, chat page, locale-aware Gemini endpoint, tour tools
+> and deterministic listing recommendations. Housing data comes from the KG
+> listing graph through the Python listing endpoint
+> (`docs/kg-listing-contract.md`); `HOUSING_PROVIDER=stub` keeps the offline
+> `data/housing.json` fixture. Persistence is still tab-scoped.
 
 ## What it is
 
@@ -136,8 +138,11 @@ flowchart TD
 
 In short: the customer can land on a localized marketing page, switch languages
 without losing their place, hold a streaming conversation with the assistant,
-and reach a stubbed tour page. There is no listing data or recommendation yet.
-The conversation is intentionally in-memory: refreshing resets it.
+get ranked listing recommendations with reasons, and open a tour. With
+`HOUSING_PROVIDER=kg` listings come from the KG listing graph via the read-only
+Python listing endpoint (`knowledge-agent/house-a-domain/data/housing-listings.ttl`);
+`HOUSING_PROVIDER=stub` uses the `data/housing.json` fixture. The conversation is
+stored in tab-scoped `sessionStorage`.
 
 ### Target end-to-end flow (milestones 3–4)
 
@@ -201,7 +206,7 @@ then parking, then adjacent districts) and tells the customer what it relaxed.
 ```bash
 npm install
 cp .env.example .env.local   # add GOOGLE_GENERATIVE_AI_API_KEY
-# optional: set HOUSING_PROVIDER=stub to enable the fixture-backed agent tools
+# set HOUSING_PROVIDER=kg (KG listing endpoint) or stub (data/housing.json fixture)
 npm run dev
 ```
 
@@ -223,9 +228,11 @@ npm run build
 | `GOOGLE_GENERATIVE_AI_API_KEY` | — | Required at request time for `/api/chat` |
 | `AGENT_MODEL` | `gemini-flash-lite-latest` | Gemini model used by the chat endpoint (stable alias) |
 | `ISTAGING_EMBED_URL_TEMPLATE` | `https://tour.istaging.com/{id}` | Placeholder until a real tour URL is confirmed |
-| `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixture-backed recommendations) or `neo4j` (not implemented yet) |
+| `HOUSING_PROVIDER` | `none` | Housing backend for agent tools: `none`, `stub` (fixture-backed recommendations), `kg` (read-only Python listing endpoints) or `neo4j` (reserved, disabled) |
+| `HOUSING_KG_HOUSE` | `HOUSE-A` | House graph queried when `HOUSING_PROVIDER=kg` (`HOUSE-A` or `HOUSE-B`) |
+| `HOUSING_TIMEOUT_MS` | `10000` | Timeout for one listing retrieval call |
 | `KG_PROVIDER` | `none` | Showroom KG backend: `none` or `service` (private Python KG answer service) |
-| `KG_SERVICE_URL` | — | Required when `KG_PROVIDER=service` in production (`http://kg:8765` in Compose; dev may use `http://localhost:8765`) |
+| `KG_SERVICE_URL` | — | Required when `KG_PROVIDER=service` or `HOUSING_PROVIDER=kg` in production (`http://kg:8765` in Compose; dev may use `http://localhost:8765`) |
 | `KG_MODE_DEFAULT` | `showroom` | Publication mode sent to Python: `showroom` or `formal` (server-only) |
 | `KG_TIMEOUT_MS` | `60000` | Timeout for one `POST /api/rag/chat` call |
 
@@ -275,8 +282,8 @@ components/              site header, locale switcher, shadcn primitives
 i18n/                    routing, request config, typed navigation helpers
 messages/                en.json, zh-TW.json (English is the source of truth)
 lib/agent/prompts/       English and Traditional Chinese system prompts
-lib/agent/tools/         model-facing tool definitions (search, details, tour)
-lib/housing/             HousingProvider port + stub implementation
+lib/agent/tools/         model-facing tool definitions (recommendation, details, tour)
+lib/housing/             HousingProvider port, ranker, stub and KG listing adapter
 lib/env.ts               validated server environment
 proxy.ts                 locale negotiation (Next 16 name for middleware)
 data/                    SQLite file location and, later, seed fixtures

@@ -79,11 +79,41 @@
     "tools": {
       "resultsLabel": "符合條件的房源",
       "bestMatchesLabel": "最適房源",
-      "nearMatchesLabel": "完全符合者較少，以下為最接近的選項",
+      "nearMatchesLabel": "完全符合者較少，以下為最接近的選項（已標示取捨）",
       "showingMatches": "顯示 {shown} / {total} 間符合房源",
       "recommendationRank": "推薦第 {rank} 名",
+      "nearRank": "最接近的替代選項第 {rank} 名",
+      "recommendationUnavailable": "目前無法取得推薦結果。",
+      "recommendationEmpty": "目前沒有房源符合你提出的所有條件。",
       "viewTour": "觀看 360° 導覽",
       "perMonth": "每月",
+      "criteria": {
+        "label": "條件：{summary}",
+        "empty": "尚未設定條件",
+        "intent": {
+          "buy": "買房",
+          "rent": "租屋"
+        },
+        "budgetRange": "{min} 至 {max}",
+        "budgetMax": "最高 {max}",
+        "budgetMin": "至少 {min}",
+        "period": {
+          "month": "每月",
+          "total": "總價"
+        },
+        "includes": "含 {items}",
+        "includesItem": {
+          "managementFee": "管理費",
+          "utilities": "水電",
+          "parking": "車位"
+        },
+        "locations": "地點：{locations}",
+        "bedrooms": "至少 {count} 房",
+        "bathrooms": "至少 {count} 衛",
+        "area": "至少 {area} 平方英尺",
+        "mustHave": "必要：{items}",
+        "prefer": "偏好：{items}"
+      },
       "feature": {
         "parking": "車位",
         "elevator": "電梯",
@@ -94,6 +124,11 @@
         "nearMrt": "捷運距離"
       },
       "reason": {
+        "availability": {
+          "matched": "目前可租售",
+          "unmet": "目前不可租售",
+          "unverified": "可租售狀態未確認"
+        },
         "intent": {
           "matched": "符合買房或租屋需求",
           "unmet": "不符合指定的買房或租屋類型",

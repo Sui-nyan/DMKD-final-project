@@ -21,7 +21,8 @@ class SnapshotError(OSError):pass
 def input_paths():
     return [ROOT/name for name in ['data/claim-history.json','data/entity-registry.json','data/house-a.json','data/house-b.json',
        'data/identity-decisions.json','data/identity-decisions-b.json','data/documents.json',
-       'alignment/joint-data.ttl','alignment/joint-schema.ttl','data/open-data/energy-source.json','data/open-data/energy-catalog.ttl'] if (ROOT/name).exists()]
+       'alignment/joint-data.ttl','alignment/joint-schema.ttl','data/open-data/energy-source.json','data/open-data/energy-catalog.ttl',
+       'data/housing-listings.ttl'] if (ROOT/name).exists()]
 
 def ensure_snapshot():
     manifest=json.loads((ROOT/'runtime/store-manifest.json').read_text('utf-8'))
@@ -47,6 +48,9 @@ def build():
     shared=Graph()
     for triple in data:
         if not any(str(triple[0]).startswith(BASE+slug+'/') for slug in HOUSES.values()):shared.add(triple)
+    listings=ROOT/'data/housing-listings.ttl'
+    if listings.exists():
+        for triple in Graph().parse(listings):shared.add(triple)
     shared.serialize(ROOT/'runtime/shared-asserted.ttl',format='turtle')
     files['shared']=ROOT/'runtime/shared-asserted.ttl'
     for house, slug in HOUSES.items():

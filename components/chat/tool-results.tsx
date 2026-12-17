@@ -13,6 +13,7 @@ import {
 import type { KgCandidate } from "@/lib/kg/port";
 import type { TourSlug } from "@/lib/kg/showrooms";
 
+import { CriteriaSnapshot } from "./criteria-snapshot";
 import {
   KgResultCard,
   extractKgPresentations,
@@ -56,11 +57,7 @@ export function ToolResults({
     }
 
     const parsed = recommendHousingOutputSchema.safeParse(part.output);
-    if (
-      !parsed.success ||
-      !parsed.data.available ||
-      parsed.data.items.length === 0
-    ) {
+    if (!parsed.success) {
       return [];
     }
 
@@ -100,11 +97,40 @@ export function ToolResults({
   return (
     <Stack spacing={1.5} sx={{ width: "100%" }}>
       {recommendationGroups.map(({ key, result }) => {
+        if (!result.available) {
+          return (
+            <Stack key={key} spacing={0.5}>
+              {result.criteria && (
+                <CriteriaSnapshot criteria={result.criteria} locale={locale} />
+              )}
+              <Typography variant="caption" color="text.secondary">
+                {t("recommendationUnavailable")}
+              </Typography>
+            </Stack>
+          );
+        }
+
+        if (result.items.length === 0) {
+          return (
+            <Stack key={key} spacing={0.5}>
+              {result.criteria && (
+                <CriteriaSnapshot criteria={result.criteria} locale={locale} />
+              )}
+              <Typography variant="caption" color="text.secondary">
+                {t("recommendationEmpty")}
+              </Typography>
+            </Stack>
+          );
+        }
+
         const matches = result.items.filter((item) => item.tier === "match");
         const nearMatches = result.items.filter((item) => item.tier === "near");
 
         return (
           <Stack key={key} spacing={1}>
+            {result.criteria && (
+              <CriteriaSnapshot criteria={result.criteria} locale={locale} />
+            )}
             {matches.length > 0 && (
               <Typography variant="caption" color="text.secondary">
                 {result.totalEligible > matches.length
@@ -140,6 +166,7 @@ export function ToolResults({
                 item={item.option}
                 locale={locale}
                 rank={item.rank}
+                rankKind="near"
                 reasons={item.reasons}
               />
             ))}

@@ -56,11 +56,13 @@ export function toToolRecommendations(
 ): RecommendHousingOutput {
   return {
     available: true,
+    criteria: result.criteria,
     items: result.items.map((item) => ({
       tier: item.tier,
       rank: item.rank,
       option: toToolHousingOption(item.option),
       reasons: item.reasons,
+      ...(item.provenance ? { provenance: item.provenance } : {}),
     })),
     totalEligible: result.totalEligible,
     totalNear: result.totalNear,

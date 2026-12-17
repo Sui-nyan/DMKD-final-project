@@ -51,6 +51,11 @@ const featureLabels = {
 } as const satisfies Record<HousingFeature, string>;
 
 const reasonKeys = {
+  availability: {
+    matched: "reason.availability.matched",
+    unmet: "reason.availability.unmet",
+    unverified: "reason.availability.unverified",
+  },
   intent: {
     matched: "reason.intent.matched",
     unmet: "reason.intent.unmet",
@@ -93,6 +98,7 @@ export type PropertyCardProps = {
   item: ToolHousingOption;
   locale: AppLocale;
   rank?: number;
+  rankKind?: "match" | "near";
   reasons?: RecommendationReason[];
 };
 
@@ -100,6 +106,7 @@ export function PropertyCard({
   item,
   locale,
   rank,
+  rankKind = "match",
   reasons,
 }: PropertyCardProps) {
   const t = useTranslations("Chat.tools");
@@ -154,7 +161,9 @@ export function PropertyCard({
                 color="text.secondary"
                 sx={{ fontWeight: 600 }}
               >
-                {t("recommendationRank", { rank })}
+                {rankKind === "near"
+                  ? t("nearRank", { rank })
+                  : t("recommendationRank", { rank })}
               </Typography>
             )}
             <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>

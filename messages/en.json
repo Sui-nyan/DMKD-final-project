@@ -79,11 +79,41 @@
     "tools": {
       "resultsLabel": "Matching homes",
       "bestMatchesLabel": "Best matches",
-      "nearMatchesLabel": "Few exact matches — closest alternatives",
+      "nearMatchesLabel": "Few exact matches — closest alternatives (trade-offs marked)",
       "showingMatches": "Showing {shown} of {total} matches",
       "recommendationRank": "Recommendation {rank}",
+      "nearRank": "Closest alternative {rank}",
+      "recommendationUnavailable": "The recommendation lookup is unavailable.",
+      "recommendationEmpty": "No current listing meets every stated requirement.",
       "viewTour": "View 360° tour",
       "perMonth": "per month",
+      "criteria": {
+        "label": "Based on: {summary}",
+        "empty": "No stated criteria",
+        "intent": {
+          "buy": "Buying",
+          "rent": "Renting"
+        },
+        "budgetRange": "{min} to {max}",
+        "budgetMax": "Up to {max}",
+        "budgetMin": "From {min}",
+        "period": {
+          "month": "per month",
+          "total": "total price"
+        },
+        "includes": "including {items}",
+        "includesItem": {
+          "managementFee": "management fee",
+          "utilities": "utilities",
+          "parking": "parking"
+        },
+        "locations": "Location: {locations}",
+        "bedrooms": "{count}+ bedrooms",
+        "bathrooms": "{count}+ bathrooms",
+        "area": "{area} sq ft+",
+        "mustHave": "Must have: {items}",
+        "prefer": "Prefer: {items}"
+      },
       "feature": {
         "parking": "parking",
         "elevator": "elevator",
@@ -94,6 +124,11 @@
         "nearMrt": "MRT proximity"
       },
       "reason": {
+        "availability": {
+          "matched": "Available",
+          "unmet": "Not available",
+          "unverified": "Availability not verified"
+        },
         "intent": {
           "matched": "Matches your buy/rent intent",
           "unmet": "Not the buy/rent type you asked for",

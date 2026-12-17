@@ -2,6 +2,8 @@ import type {
   HousingCandidate,
   HousingFeature,
   HousingOption,
+  HousingPriceInclusion,
+  HousingProvenance,
   HousingProvider,
 } from "./port";
 
@@ -15,6 +17,8 @@ export type RecommendationCriteria = {
     min?: number;
     max?: number;
     period: "month" | "total";
+    /** Items the customer's budget must cover; omitted means not stated. */
+    includes?: HousingPriceInclusion[];
   };
   locations?: string[];
   minBedrooms?: number;
@@ -25,6 +29,7 @@ export type RecommendationCriteria = {
 };
 
 export type RecommendationReasonCode =
+  | "availability"
   | "intent"
   | "budget"
   | "location"
@@ -47,10 +52,13 @@ export type RecommendedHousing = {
   rank: number;
   option: HousingOption;
   reasons: RecommendationReason[];
+  provenance?: HousingProvenance;
 };
 
 export type RecommendationResult = {
   items: RecommendedHousing[];
+  /** Echoes the normalized criteria this shortlist evaluated. */
+  criteria: RecommendationCriteria;
   /** Matches before display truncation, so the agent knows when to narrow. */
   totalEligible: number;
   totalNear: number;
@@ -62,6 +70,10 @@ const FEW_STRICT_MATCHES = 3;
 const MAX_NEAR_MATCHES = 3;
 /** Bound one retrieval call; a real backend should push this limit into the query. */
 const CANDIDATE_LIMIT = 200;
+/** A known preference match is worth more than a known miss or an unknown. */
+const PREFERENCE_MATCH_SCORE = 1;
+/** Unknown receives no positive credit and loses ties to a complete listing. */
+const PREFERENCE_UNKNOWN_SCORE = -0.5;
 
 type Evaluated = {
   candidate: HousingCandidate;
@@ -79,6 +91,10 @@ function compareIds(left: HousingCandidate, right: HousingCandidate) {
 
 function uniqueFeatures(features: HousingFeature[] | undefined) {
   return [...new Set(features ?? [])];
+}
+
+function uniqueInclusions(inclusions: HousingPriceInclusion[] | undefined) {
+  return [...new Set(inclusions ?? [])];
 }
 
 function numericAttribute(option: HousingOption, keys: string[]) {
@@ -104,6 +120,50 @@ function knownFeature(
   return typeof fallback === "boolean" ? fallback : undefined;
 }
 
+/**
+ * Normalize once so the result's criteria snapshot matches what was actually
+ * evaluated (trimmed locations, deduplicated features, prefer minus must-have).
+ */
+export function normalizeCriteria(
+  criteria: RecommendationCriteria,
+): RecommendationCriteria {
+  const mustHave = uniqueFeatures(criteria.mustHave);
+  const prefer = uniqueFeatures(criteria.prefer).filter(
+    (feature) => !mustHave.includes(feature),
+  );
+  const locations = (criteria.locations ?? [])
+    .map((location) => location.trim())
+    .filter(Boolean);
+  const budget = criteria.budget;
+  const includes = uniqueInclusions(budget?.includes);
+  const normalizedBudget =
+    budget && (budget.min !== undefined || budget.max !== undefined)
+      ? {
+          ...(budget.min !== undefined ? { min: budget.min } : {}),
+          ...(budget.max !== undefined ? { max: budget.max } : {}),
+          period: budget.period,
+          ...(includes.length > 0 ? { includes } : {}),
+        }
+      : undefined;
+
+  return {
+    ...(criteria.intent ? { intent: criteria.intent } : {}),
+    ...(normalizedBudget ? { budget: normalizedBudget } : {}),
+    ...(locations.length > 0 ? { locations } : {}),
+    ...(criteria.minBedrooms !== undefined
+      ? { minBedrooms: criteria.minBedrooms }
+      : {}),
+    ...(criteria.minBathrooms !== undefined
+      ? { minBathrooms: criteria.minBathrooms }
+      : {}),
+    ...(criteria.minAreaSquareFeet !== undefined
+      ? { minAreaSquareFeet: criteria.minAreaSquareFeet }
+      : {}),
+    ...(mustHave.length > 0 ? { mustHave } : {}),
+    ...(prefer.length > 0 ? { prefer } : {}),
+  };
+}
+
 function evaluate(
   candidate: HousingCandidate,
   criteria: RecommendationCriteria,
@@ -122,6 +182,15 @@ function evaluate(
       unverified += 1;
     }
   };
+
+  // Unknown availability is not a "no", but it also cannot be presented as verified.
+  if (candidate.availability !== "available") {
+    hard({
+      code: "availability",
+      status:
+        candidate.availability === "unavailable" ? "unmet" : "unverified",
+    });
+  }
 
   if (criteria.intent) {
     if (!candidate.intent) {
@@ -142,24 +211,33 @@ function evaluate(
       (budget.min !== undefined && price.amount < budget.min) ||
       (budget.max !== undefined && price.amount > budget.max)
     ) {
-      hard({ code: "budget", status: "unmet" });
+      hard({ code: "budget", status: "unmet", value: price.amount });
     } else {
-      hard({ code: "budget", status: "matched" });
+      const wantedIncludes = uniqueInclusions(budget.includes);
+      const verifiedIncludes =
+        wantedIncludes.length === 0 ||
+        (price.includes !== undefined &&
+          wantedIncludes.every((item) => price.includes?.includes(item)));
+      hard({
+        code: "budget",
+        status: verifiedIncludes ? "matched" : "unverified",
+        value: price.amount,
+      });
     }
   }
 
   if (criteria.locations && criteria.locations.length > 0) {
-    const location = candidate.option.location?.toLocaleLowerCase();
+    const location = candidate.option.location;
     if (!location) {
       hard({ code: "location", status: "unverified" });
     } else if (
       criteria.locations.some((wanted) =>
-        location.includes(wanted.toLocaleLowerCase()),
+        location.toLocaleLowerCase().includes(wanted.toLocaleLowerCase()),
       )
     ) {
-      hard({ code: "location", status: "matched" });
+      hard({ code: "location", status: "matched", value: location });
     } else {
-      hard({ code: "location", status: "unmet" });
+      hard({ code: "location", status: "unmet", value: location });
     }
   }
 
@@ -221,7 +299,12 @@ function evaluate(
 
   for (const feature of preferred) {
     const value = knownFeature(candidate, feature);
-    preferenceScore += value === true ? 1 : value === undefined ? -0.5 : 0;
+    preferenceScore +=
+      value === true
+        ? PREFERENCE_MATCH_SCORE
+        : value === undefined
+          ? PREFERENCE_UNKNOWN_SCORE
+          : 0;
     reasons.push({
       code: "feature",
       status:
@@ -264,14 +347,15 @@ export function rankHousing(
   candidates: HousingCandidate[],
   limit: number,
 ): RecommendationResult {
-  const mustHave = uniqueFeatures(criteria.mustHave);
-  const preferred = uniqueFeatures(criteria.prefer).filter(
+  const normalized = normalizeCriteria(criteria);
+  const mustHave = uniqueFeatures(normalized.mustHave);
+  const preferred = uniqueFeatures(normalized.prefer).filter(
     (feature) => !mustHave.includes(feature),
   );
 
   const evaluated = candidates
     .filter((candidate) => candidate.availability !== "unavailable")
-    .map((candidate) => evaluate(candidate, criteria, preferred));
+    .map((candidate) => evaluate(candidate, normalized, preferred));
 
   const strict = evaluated
     .filter((item) => item.unmet === 0 && item.unverified === 0)
@@ -292,17 +376,24 @@ export function rankHousing(
       rank: index + 1,
       option: item.candidate.option,
       reasons: sortReasons(item.reasons),
+      ...(item.candidate.provenance
+        ? { provenance: item.candidate.provenance }
+        : {}),
     })),
     ...nearShown.map((item, index) => ({
       tier: "near" as const,
       rank: index + 1,
       option: item.candidate.option,
       reasons: sortReasons(item.reasons),
+      ...(item.candidate.provenance
+        ? { provenance: item.candidate.provenance }
+        : {}),
     })),
   ];
 
   return {
     items,
+    criteria: normalized,
     totalEligible: strict.length,
     totalNear: near.length,
     limited: strict.length > strictShown.length || near.length > nearShown.length,
@@ -314,9 +405,10 @@ export async function recommendHousing(
   criteria: RecommendationCriteria,
   limit: number,
 ): Promise<RecommendationResult> {
+  const normalized = normalizeCriteria(criteria);
   const candidates = await housing.findCandidates({
-    intent: criteria.intent,
+    intent: normalized.intent,
     limit: CANDIDATE_LIMIT,
   });
-  return rankHousing(criteria, candidates.items, limit);
+  return rankHousing(normalized, candidates.items, limit);
 }
