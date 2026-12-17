@@ -79,6 +79,8 @@ listing:L-A02 a h:Listing ;
   h:feature [ h:code "elevator" ; h:present true ] ;
   h:feature [ h:code "furnished" ; h:present false ] ;
   h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
   h:sourceId "demo-listing-feed-2026-01" ;
   h:lastVerified "2026-01-12T00:00:00Z"^^xsd:dateTime ;
   h:factStatus "confirmed" .
@@ -102,6 +104,8 @@ listing:L-A03 a h:Listing ;
   h:feature [ h:code "elevator" ; h:present true ] ;
   h:feature [ h:code "balcony" ; h:present true ] ;
   h:feature [ h:code "nearMrt" ; h:present false ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
   h:sourceId "demo-listing-feed-2026-01" ;
   h:lastVerified "2026-01-10T00:00:00Z"^^xsd:dateTime ;
   h:factStatus "estimated" .
@@ -150,6 +154,8 @@ listing:L-A05 a h:Listing ;
   h:availability "unavailable" ;
   h:feature [ h:code "elevator" ; h:present true ] ;
   h:feature [ h:code "furnished" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
   h:sourceId "demo-listing-feed-2026-01" ;
   h:lastVerified "2026-01-08T00:00:00Z"^^xsd:dateTime ;
   h:factStatus "confirmed" .
@@ -169,6 +175,8 @@ listing:L-A06 a h:Listing ;
   h:squareFeet 1000 ;
   h:feature [ h:code "elevator" ; h:present true ] ;
   h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
   h:sourceId "demo-listing-feed-2026-01" .
 
 # HOUSE-B (Taya Taichung showroom): 1 sale listing and 1 rental listing.
@@ -215,6 +223,8 @@ listing:L-B02 a h:Listing ;
   h:feature [ h:code "elevator" ; h:present true ] ;
   h:feature [ h:code "furnished" ; h:present true ] ;
   h:feature [ h:code "petFriendly" ; h:present true ] ;
+  h:tourId "8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
+  h:tourUrl "https://tour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
   h:sourceId "demo-listing-feed-2026-01" ;
   h:lastVerified "2026-01-11T00:00:00Z"^^xsd:dateTime ;
   h:factStatus "confirmed" .
