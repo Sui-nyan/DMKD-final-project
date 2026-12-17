@@ -19,6 +19,7 @@ import { getHousingProvider, getTourSceneProvider } from "@/lib/housing";
 import {
   createSelectionUiStream,
   handleAskKgTurn,
+  isLocationQuery,
   handleKgSelectionTurn,
   scopeFromContext,
 } from "@/lib/kg/flow";
@@ -77,10 +78,6 @@ function countTextCharacters(messages: UIMessage[]): number {
 }
 
 export async function POST(request: Request) {
-  if (!env.GOOGLE_GENERATIVE_AI_API_KEY) {
-    return Response.json({ error: "chat_unavailable" }, { status: 503 });
-  }
-
   const requestId = randomUUID();
 
   let payload: unknown;
@@ -168,6 +165,30 @@ export async function POST(request: Request) {
   const latestQuestion = getLatestUserText(validatedMessages);
   if (kgAvailable && scope && !latestQuestion) {
     return badRequest();
+  }
+
+  if (kgAvailable && scope && locale === "zh-TW") {
+    const question = latestQuestion.trim();
+    const pending = /^\d{1,2}$/.test(question)
+      ? (await flowDeps.store.get(chatId))?.pending
+      : undefined;
+    const objectId = pending?.objectIds[Number(question) - 1];
+    if (pending && objectId) {
+      const presentation = await handleKgSelectionTurn(flowDeps, {
+        chatId, scope, turnId: pending.turnId, objectId, locale, requestId,
+      });
+      return createUIMessageStreamResponse({ stream: createSelectionUiStream(presentation) });
+    }
+    if (isLocationQuery(question)) {
+      const presentation = await handleAskKgTurn(flowDeps, {
+        chatId, scope, question, locale, requestId,
+      });
+      return createUIMessageStreamResponse({ stream: createSelectionUiStream(presentation) });
+    }
+  }
+
+  if (!env.GOOGLE_GENERATIVE_AI_API_KEY) {
+    return Response.json({ error: "chat_unavailable" }, { status: 503 });
   }
 
   const contextScene = resolvedContext

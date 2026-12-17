@@ -137,7 +137,7 @@ export function KgResultCard({
                 spacing={0.75}
                 sx={{ flexWrap: "wrap" }}
               >
-                {presentation.candidates.map((candidate) => {
+                {presentation.candidates.map((candidate, index) => {
                   const disabled = !isSelectionActive || isBusy;
                   return (
                     <Button
@@ -152,7 +152,7 @@ export function KgResultCard({
                         )
                       }
                     >
-                      {candidate.label}
+                      {index + 1}. {candidate.label}
                     </Button>
                   );
                 })}

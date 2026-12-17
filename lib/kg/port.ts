@@ -62,7 +62,7 @@ export type KgChatRequest = {
   objectId: string | null;
   conversationId: string | null;
   mode: PublicationMode;
-  useLlm: true;
+  useLlm: boolean;
 };
 
 export type KgScope = {

@@ -296,7 +296,7 @@ export async function handleAskKgTurn(
         objectId: null,
         conversationId: session.pythonConversationId ?? null,
         mode: input.scope.publicationMode,
-        useLlm: true,
+        useLlm: !isLocationQuery(kgQuestion),
       };
 
       let raw: RawKgResponse;
@@ -390,7 +390,7 @@ export async function handleKgSelectionTurn(
         objectId: input.objectId,
         conversationId: session.pythonConversationId ?? null,
         mode: session.publicationMode,
-        useLlm: true,
+        useLlm: !isLocationQuery(pending.question),
       };
 
       let raw: RawKgResponse;
@@ -464,3 +464,9 @@ export function createSelectionUiStream(presentation: KgPresentation) {
 }
 
 export { buildCrossHousePresentation, buildInvalidScopePresentation };
+
+/** Use same-house observation routes for explicit object searches. */
+export function isLocationQuery(text: string): boolean {
+  return /烤箱|水龍頭|冰箱|爐具|洗碗機|抽油煙機|水槽/.test(text) &&
+    /在哪|找不到|沒(?:有)?看(?:到|見)|看不到|哪個場景/.test(text);
+}
