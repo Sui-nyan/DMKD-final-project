@@ -12,6 +12,7 @@ import TextField from "@mui/material/TextField";
 import Typography from "@mui/material/Typography";
 import { useTranslations } from "next-intl";
 
+import { SceneNavigation } from "./scene-navigation";
 import { ChatConversation } from "@/components/chat/chat-conversation";
 import {
   createChatId,
@@ -143,7 +144,10 @@ function TourExperienceClient({
     setChatLinked(true);
   };
 
+  const [viewerVersion, setViewerVersion] = useState(0);
   const handleSceneChange = (nextSceneId: string) => {
+    // The embedded tour can move independently of the chat scope.
+    if (nextSceneId === sceneId) setViewerVersion((version) => version + 1);
     setSceneId(nextSceneId);
   };
 
@@ -157,6 +161,7 @@ function TourExperienceClient({
       }}
     >
       <Box
+        key={viewerVersion}
         component="iframe"
         title={t("viewerTitle", { house: tour.label })}
         src={iframeSrc}
@@ -270,73 +275,75 @@ function TourExperienceClient({
           }}
         >
           {chatId ? (
-            <ChatConversation
-              key={chatId}
-              chatId={chatId}
-              locale={locale}
-              location={{
-                surface: "tour",
-                tour: tour.tourSlug,
-                ...(sceneId ? { scene: sceneId } : {}),
-              }}
-              sceneLabel={scene?.label}
-              onNewConversation={handleNewConversation}
-              onClose={handleCloseChat}
-              contextHeader={({ isBusy }) => (
-                <Box
-                  sx={{
-                    flexShrink: 0,
-                    borderBottom: 1,
-                    borderColor: "divider",
-                    px: 2,
-                    py: 1.25,
-                    bgcolor: "action.hover",
-                  }}
-                >
-                  <Stack
-                    direction="row"
-                    spacing={1}
-                    sx={{ alignItems: "center" }}
+            <SceneNavigation.Provider value={{ sceneId, switchTo: handleSceneChange }}>
+              <ChatConversation
+                key={chatId}
+                chatId={chatId}
+                locale={locale}
+                location={{
+                  surface: "tour",
+                  tour: tour.tourSlug,
+                  ...(sceneId ? { scene: sceneId } : {}),
+                }}
+                sceneLabel={scene?.label}
+                onNewConversation={handleNewConversation}
+                onClose={handleCloseChat}
+                contextHeader={({ isBusy }) => (
+                  <Box
+                    sx={{
+                      flexShrink: 0,
+                      borderBottom: 1,
+                      borderColor: "divider",
+                      px: 2,
+                      py: 1.25,
+                      bgcolor: "action.hover",
+                    }}
                   >
+                    <Stack
+                      direction="row"
+                      spacing={1}
+                      sx={{ alignItems: "center" }}
+                    >
+                      <Typography
+                        variant="caption"
+                        color="text.secondary"
+                        sx={{ flexShrink: 0, fontWeight: 600 }}
+                      >
+                        {t("askingAbout")}
+                      </Typography>
+                      <TextField
+                        select
+                        size="small"
+                        fullWidth
+                        value={sceneId}
+                        disabled={isBusy}
+                        onChange={(event) =>
+                          handleSceneChange(event.target.value)
+                        }
+                        slotProps={{
+                          select: { native: true },
+                          htmlInput: { "aria-label": t("sceneLabel") },
+                        }}
+                      >
+                        <option value="">{t("wholeShowroom")}</option>
+                        {tour.scenes.map((item) => (
+                          <option key={item.sceneId} value={item.sceneId}>
+                            {item.label}
+                          </option>
+                        ))}
+                      </TextField>
+                    </Stack>
                     <Typography
                       variant="caption"
                       color="text.secondary"
-                      sx={{ flexShrink: 0, fontWeight: 600 }}
+                      sx={{ display: "block", mt: 0.75, lineHeight: 1.45 }}
                     >
-                      {t("askingAbout")}
+                      {t("sceneNote")}
                     </Typography>
-                    <TextField
-                      select
-                      size="small"
-                      fullWidth
-                      value={sceneId}
-                      disabled={isBusy}
-                      onChange={(event) =>
-                        handleSceneChange(event.target.value)
-                      }
-                      slotProps={{
-                        select: { native: true },
-                        htmlInput: { "aria-label": t("sceneLabel") },
-                      }}
-                    >
-                      <option value="">{t("wholeShowroom")}</option>
-                      {tour.scenes.map((item) => (
-                        <option key={item.sceneId} value={item.sceneId}>
-                          {item.label}
-                        </option>
-                      ))}
-                    </TextField>
-                  </Stack>
-                  <Typography
-                    variant="caption"
-                    color="text.secondary"
-                    sx={{ display: "block", mt: 0.75, lineHeight: 1.45 }}
-                  >
-                    {t("sceneNote")}
-                  </Typography>
-                </Box>
-              )}
-            />
+                  </Box>
+                )}
+              />
+            </SceneNavigation.Provider>
           ) : (
             <Typography
               variant="body2"

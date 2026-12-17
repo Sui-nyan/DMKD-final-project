@@ -13,6 +13,8 @@ import Stack from "@mui/material/Stack";
 import Typography from "@mui/material/Typography";
 import { useTranslations } from "next-intl";
 
+import { useContext } from "react";
+import { SceneNavigation } from "@/components/tour/scene-navigation";
 import { LinkButton } from "@/components/link-button";
 import type { AppLocale } from "@/i18n/routing";
 import type { KgCandidate, KgPresentation } from "@/lib/kg/port";
@@ -93,6 +95,7 @@ export function KgResultCard({
   isBusy,
   onSelectCandidate,
 }: KgResultCardProps) {
+  const navigation = useContext(SceneNavigation);
   const t = useTranslations("Chat.kg");
   const tour = tourSlug ? getShowroomTour(tourSlug) : undefined;
 
@@ -242,6 +245,11 @@ export function KgResultCard({
                     sx={{ alignItems: "center" }}
                   >
                     <LinkButton
+                      onClick={(event) => {
+                        if (!navigation || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                        event.preventDefault();
+                        navigation.switchTo(route.sceneId);
+                      }}
                       href={buildTourUrl({
                         tour: tourSlug,
                         chatId,
@@ -252,7 +260,7 @@ export function KgResultCard({
                     >
                       {t("switchScene", { scene: scene.label })}
                     </LinkButton>
-                    {route.isCurrentScene && (
+                    {(navigation ? navigation.sceneId === route.sceneId : route.isCurrentScene) && (
                       <Chip
                         label={t("currentScene")}
                         size="small"
