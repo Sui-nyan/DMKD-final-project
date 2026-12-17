@@ -78,8 +78,93 @@
     "transcriptLabel": "與 HomeMatch 助理的對話",
     "tools": {
       "resultsLabel": "符合條件的房源",
+      "bestMatchesLabel": "最適房源",
+      "nearMatchesLabel": "完全符合者較少，以下為最接近的選項（已標示取捨）",
+      "showingMatches": "顯示 {shown} / {total} 間符合房源",
+      "recommendationRank": "推薦第 {rank} 名",
+      "nearRank": "最接近的替代選項第 {rank} 名",
+      "recommendationUnavailable": "目前無法取得推薦結果。",
+      "recommendationEmpty": "目前沒有房源符合你提出的所有條件。",
       "viewTour": "觀看 360° 導覽",
       "perMonth": "每月",
+      "criteria": {
+        "label": "條件：{summary}",
+        "empty": "尚未設定條件",
+        "intent": {
+          "buy": "買房",
+          "rent": "租屋"
+        },
+        "budgetRange": "{min} 至 {max}",
+        "budgetMax": "最高 {max}",
+        "budgetMin": "至少 {min}",
+        "period": {
+          "month": "每月",
+          "total": "總價"
+        },
+        "includes": "含 {items}",
+        "includesItem": {
+          "managementFee": "管理費",
+          "utilities": "水電",
+          "parking": "車位"
+        },
+        "locations": "地點：{locations}",
+        "bedrooms": "至少 {count} 房",
+        "bathrooms": "至少 {count} 衛",
+        "area": "至少 {area} 平方英尺",
+        "mustHave": "必要：{items}",
+        "prefer": "偏好：{items}"
+      },
+      "feature": {
+        "parking": "車位",
+        "elevator": "電梯",
+        "balcony": "陽台",
+        "renovated": "裝潢",
+        "furnished": "家具",
+        "petFriendly": "寵物友善",
+        "nearMrt": "捷運距離"
+      },
+      "reason": {
+        "availability": {
+          "matched": "目前可租售",
+          "unmet": "目前不可租售",
+          "unverified": "可租售狀態未確認"
+        },
+        "intent": {
+          "matched": "符合買房或租屋需求",
+          "unmet": "不符合指定的買房或租屋類型",
+          "unverified": "買房或租屋類型未確認"
+        },
+        "budget": {
+          "matched": "符合預算",
+          "unmet": "超出預算範圍",
+          "unverified": "預算符合程度未確認"
+        },
+        "location": {
+          "matched": "位於偏好地點",
+          "unmet": "不在偏好地點",
+          "unverified": "地點未確認"
+        },
+        "bedrooms": {
+          "matched": "符合房數需求",
+          "unmet": "房數不足",
+          "unverified": "房數未確認"
+        },
+        "bathrooms": {
+          "matched": "符合衛浴需求",
+          "unmet": "衛浴數量不足",
+          "unverified": "衛浴數量未確認"
+        },
+        "area": {
+          "matched": "符合坪數需求",
+          "unmet": "坪數不足",
+          "unverified": "坪數未確認"
+        },
+        "feature": {
+          "matched": "有{feature}",
+          "unmet": "缺少{feature}",
+          "unverified": "{feature}未確認"
+        }
+      },
       "tourLabel": "360° 導覽",
       "scenesLabel": "導覽中的空間",
       "markersLabel": "標記的特色",

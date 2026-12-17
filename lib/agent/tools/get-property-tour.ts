@@ -11,7 +11,7 @@ export function createGetPropertyTourTool(
 ) {
   return tool({
     description:
-      "Resolve the 360-degree tour link for a housing option that appeared in a previous search_housing result, together with the panorama ids inside that tour. Pass the returned tourId and panorama ids to list_tour_markers, find_tour_marker or get_tour_marker. Returns null when no tour is available.",
+      "Resolve the 360-degree tour link for a housing option that appeared in a previous recommend_housing result, together with the panorama ids inside that tour. Pass the returned tourId and panorama ids to list_tour_markers, find_tour_marker or get_tour_marker. Returns null when no tour is available.",
     inputSchema: propertyIdInput,
     execute: async ({ propertyId }) => {
       try {

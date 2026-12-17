@@ -1,0 +1,230 @@
+# Prototype housing listings for the recommendation tools. Synthetic data for
+# development only; see docs/kg-listing-contract.md for the RDF contract.
+@prefix h: <https://example.org/dmkd/housing#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix listing: <https://example.org/dmkd/housing/listing/> .
+
+# Listing vocabulary (class and predicates used by the instances below).
+h:Listing a owl:Class ;
+  rdfs:label "Housing listing"@en ;
+  rdfs:label "房屋出售或出租物件"@zh-TW .
+
+h:house a owl:DatatypeProperty ; rdfs:label "House scope (HOUSE-A or HOUSE-B)"@en .
+h:intent a owl:DatatypeProperty ; rdfs:label "buy or rent"@en .
+h:priceAmount a owl:DatatypeProperty ; rdfs:label "Price amount"@en .
+h:currency a owl:DatatypeProperty ; rdfs:label "ISO currency code"@en .
+h:period a owl:DatatypeProperty ; rdfs:label "total or month"@en .
+h:priceIncludes a owl:DatatypeProperty ; rdfs:label "Included in the price, or none"@en .
+h:location a owl:DatatypeProperty ; rdfs:label "Display location"@en .
+h:summary a owl:DatatypeProperty ; rdfs:label "Listing summary"@en .
+h:bedrooms a owl:DatatypeProperty ; rdfs:label "Bedroom count"@en .
+h:bathrooms a owl:DatatypeProperty ; rdfs:label "Bathroom count"@en .
+h:squareFeet a owl:DatatypeProperty ; rdfs:label "Floor area in square feet"@en .
+h:availability a owl:DatatypeProperty ; rdfs:label "available, unavailable or unknown"@en .
+h:feature a owl:ObjectProperty ; rdfs:label "Listing feature"@en .
+h:code a owl:DatatypeProperty ; rdfs:label "Feature code"@en .
+h:present a owl:DatatypeProperty ; rdfs:label "Feature is present"@en .
+h:tourId a owl:DatatypeProperty ; rdfs:label "iStaging tour id"@en .
+h:tourUrl a owl:DatatypeProperty ; rdfs:label "iStaging embed URL"@en .
+h:sourceId a owl:DatatypeProperty ; rdfs:label "Listing source identifier"@en .
+h:lastVerified a owl:DatatypeProperty ; rdfs:label "Last verification timestamp"@en .
+h:factStatus a owl:DatatypeProperty ; rdfs:label "confirmed, estimated or unknown"@en .
+
+# HOUSE-A (Taya Neihu showroom): 3 sale listings and 3 rental listings.
+listing:L-A01 a h:Listing ;
+  rdfs:label "Lane 42, Section 4, Xinyi Road"@en ;
+  rdfs:label "信義路四段42巷"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "buy" ;
+  h:priceAmount 32800000 ;
+  h:currency "TWD" ;
+  h:period "total" ;
+  h:priceIncludes "none" ;
+  h:location "Da'an District, Taipei City" ;
+  h:summary "Renovated three-bedroom near Xinyi Anhe MRT with a lift and one parking space." ;
+  h:bedrooms 3 ;
+  h:bathrooms 2 ;
+  h:squareFeet 1500 ;
+  h:availability "available" ;
+  h:feature [ h:code "parking" ; h:present true ] ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "balcony" ; h:present true ] ;
+  h:feature [ h:code "renovated" ; h:present true ] ;
+  h:feature [ h:code "furnished" ; h:present false ] ;
+  h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-15T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .
+
+listing:L-A02 a h:Listing ;
+  rdfs:label "Section 2, Wenhua Road"@en ;
+  rdfs:label "文化路二段"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "buy" ;
+  h:priceAmount 21500000 ;
+  h:currency "TWD" ;
+  h:period "total" ;
+  h:priceIncludes "none" ;
+  h:location "Banqiao District, New Taipei City" ;
+  h:summary "Two-bedroom apartment near Jiangzicui MRT; no parking space." ;
+  h:bedrooms 2 ;
+  h:bathrooms 1 ;
+  h:squareFeet 1200 ;
+  h:availability "available" ;
+  h:feature [ h:code "parking" ; h:present false ] ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "furnished" ; h:present false ] ;
+  h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-12T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .
+
+listing:L-A03 a h:Listing ;
+  rdfs:label "Section 1, Neihu Road"@en ;
+  rdfs:label "內湖路一段"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "buy" ;
+  h:priceAmount 26900000 ;
+  h:currency "TWD" ;
+  h:period "total" ;
+  h:priceIncludes "none" ;
+  h:location "Neihu District, Taipei City" ;
+  h:summary "Three-bedroom with a balcony and parking; MRT access is a short bus ride away." ;
+  h:bedrooms 3 ;
+  h:bathrooms 2 ;
+  h:squareFeet 1350 ;
+  h:availability "available" ;
+  h:feature [ h:code "parking" ; h:present true ] ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "balcony" ; h:present true ] ;
+  h:feature [ h:code "nearMrt" ; h:present false ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-10T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "estimated" .
+
+listing:L-A04 a h:Listing ;
+  rdfs:label "Section 2, Dunhua South Road"@en ;
+  rdfs:label "敦化南路二段"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "rent" ;
+  h:priceAmount 45000 ;
+  h:currency "TWD" ;
+  h:period "month" ;
+  h:priceIncludes "managementFee" ;
+  h:location "Da'an District, Taipei City" ;
+  h:summary "Furnished two-bedroom with a lift, near Xinyi Anhe MRT; pet friendly." ;
+  h:bedrooms 2 ;
+  h:bathrooms 1 ;
+  h:squareFeet 900 ;
+  h:availability "available" ;
+  h:feature [ h:code "parking" ; h:present false ] ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "furnished" ; h:present true ] ;
+  h:feature [ h:code "petFriendly" ; h:present true ] ;
+  h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-14T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .
+
+listing:L-A05 a h:Listing ;
+  rdfs:label "Section 5, Xinyi Road"@en ;
+  rdfs:label "信義路五段"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "rent" ;
+  h:priceAmount 32000 ;
+  h:currency "TWD" ;
+  h:period "month" ;
+  h:priceIncludes "managementFee" ;
+  h:priceIncludes "parking" ;
+  h:location "Xinyi District, Taipei City" ;
+  h:summary "Furnished two-bedroom near Taipei 101; already taken off the market." ;
+  h:bedrooms 2 ;
+  h:bathrooms 1 ;
+  h:squareFeet 850 ;
+  h:availability "unavailable" ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "furnished" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-08T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .
+
+listing:L-A06 a h:Listing ;
+  rdfs:label "Section 2, Nanjing East Road"@en ;
+  rdfs:label "南京東路二段"@zh-TW ;
+  h:house "HOUSE-A" ;
+  h:intent "rent" ;
+  h:priceAmount 38000 ;
+  h:currency "TWD" ;
+  h:period "month" ;
+  h:location "Zhongshan District, Taipei City" ;
+  h:summary "Two-bedroom near Songjiang Nanjing MRT; price inclusions and availability not yet confirmed." ;
+  h:bedrooms 2 ;
+  h:bathrooms 2 ;
+  h:squareFeet 1000 ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:tourUrl "https://tour.istaging.com/5dbfef55-0b14-4f3f-ac35-719ad5dee219" ;
+  h:sourceId "demo-listing-feed-2026-01" .
+
+# HOUSE-B (Taya Taichung showroom): 1 sale listing and 1 rental listing.
+listing:L-B01 a h:Listing ;
+  rdfs:label "Section 2, Taiwan Boulevard"@en ;
+  rdfs:label "台灣大道二段"@zh-TW ;
+  h:house "HOUSE-B" ;
+  h:intent "buy" ;
+  h:priceAmount 28800000 ;
+  h:currency "TWD" ;
+  h:period "total" ;
+  h:priceIncludes "none" ;
+  h:location "Xitun District, Taichung City" ;
+  h:summary "Three-bedroom near City Hall MRT with a lift, balcony and parking." ;
+  h:bedrooms 3 ;
+  h:bathrooms 2 ;
+  h:squareFeet 1600 ;
+  h:availability "available" ;
+  h:feature [ h:code "parking" ; h:present true ] ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "balcony" ; h:present true ] ;
+  h:feature [ h:code "nearMrt" ; h:present true ] ;
+  h:tourId "8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
+  h:tourUrl "https://tour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-15T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .
+
+listing:L-B02 a h:Listing ;
+  rdfs:label "Section 3, Henan Road"@en ;
+  rdfs:label "河南路三段"@zh-TW ;
+  h:house "HOUSE-B" ;
+  h:intent "rent" ;
+  h:priceAmount 26000 ;
+  h:currency "TWD" ;
+  h:period "month" ;
+  h:priceIncludes "managementFee" ;
+  h:location "Xitun District, Taichung City" ;
+  h:summary "Furnished two-bedroom with a lift; pets allowed." ;
+  h:bedrooms 2 ;
+  h:bathrooms 1 ;
+  h:squareFeet 950 ;
+  h:availability "available" ;
+  h:feature [ h:code "elevator" ; h:present true ] ;
+  h:feature [ h:code "furnished" ; h:present true ] ;
+  h:feature [ h:code "petFriendly" ; h:present true ] ;
+  h:tourId "8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
+  h:tourUrl "https://tour.istaging.com/8e2a2f47-3b20-4f77-9fcf-03c2f2bc0ea9" ;
+  h:sourceId "demo-listing-feed-2026-01" ;
+  h:lastVerified "2026-01-11T00:00:00Z"^^xsd:dateTime ;
+  h:factStatus "confirmed" .

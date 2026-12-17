@@ -21,13 +21,22 @@ const envSchema = z.object({
     .default("https://tour.istaging.com/{id}"),
   /**
    * Housing data backend exposed to the agent. `stub` serves fixture data for
-   * development; `neo4j` is reserved for the real knowledge graph. Tools are
-   * disabled entirely when this is `none`.
+   * development; `kg` calls the private Python listing endpoint; `neo4j` is
+   * reserved. Tools are disabled entirely when this is `none`.
    */
-  HOUSING_PROVIDER: z.enum(["none", "stub", "neo4j"]).default("none"),
+  HOUSING_PROVIDER: z.enum(["none", "stub", "kg", "neo4j"]).default("none"),
+  /** Which house graph the read-only listing endpoint queries when `kg`. */
+  HOUSING_KG_HOUSE: z.enum(["HOUSE-A", "HOUSE-B"]).default("HOUSE-A"),
+  /** Timeout for one listing retrieval call, in milliseconds. */
+  HOUSING_TIMEOUT_MS: z.coerce
+    .number()
+    .int()
+    .positive()
+    .max(60_000)
+    .default(10_000),
   /** Showroom KG backend. `service` calls the private Python KG sidecar. */
   KG_PROVIDER: z.enum(["none", "service"]).default("none"),
-  /** Base URL of the Python KG service. Required when KG_PROVIDER=service. */
+  /** Base URL of the Python KG service. Required for KG_PROVIDER=service or HOUSING_PROVIDER=kg. */
   KG_SERVICE_URL: z.string().url().optional(),
   /** Publication policy sent to Python. Never accepted from browser/model. */
   KG_MODE_DEFAULT: z.enum(["showroom", "formal"]).default("showroom"),
@@ -42,6 +51,8 @@ const parsed = envSchema.safeParse({
   AGENT_MODEL: process.env.AGENT_MODEL,
   ISTAGING_EMBED_URL_TEMPLATE: process.env.ISTAGING_EMBED_URL_TEMPLATE,
   HOUSING_PROVIDER: process.env.HOUSING_PROVIDER,
+  HOUSING_KG_HOUSE: process.env.HOUSING_KG_HOUSE,
+  HOUSING_TIMEOUT_MS: process.env.HOUSING_TIMEOUT_MS,
   KG_PROVIDER: process.env.KG_PROVIDER,
   KG_SERVICE_URL: process.env.KG_SERVICE_URL,
   KG_MODE_DEFAULT: process.env.KG_MODE_DEFAULT,
@@ -59,10 +70,13 @@ export const env = parsed.data;
 
 // Require a valid KG URL whenever the service provider is enabled. Local
 // development may fall back to localhost, but production must configure it.
-if (env.KG_PROVIDER === "service" && !env.KG_SERVICE_URL) {
+if (
+  (env.KG_PROVIDER === "service" || env.HOUSING_PROVIDER === "kg") &&
+  !env.KG_SERVICE_URL
+) {
   if (env.NODE_ENV === "production") {
     throw new Error(
-      "Invalid environment variables:\n  - KG_SERVICE_URL: required when KG_PROVIDER=service in production",
+      "Invalid environment variables:\n  - KG_SERVICE_URL: required when KG_PROVIDER=service or HOUSING_PROVIDER=kg in production",
     );
   }
   env.KG_SERVICE_URL = "http://localhost:8765";

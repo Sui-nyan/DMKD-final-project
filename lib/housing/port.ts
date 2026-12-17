@@ -6,10 +6,24 @@
 
 export type LocalizedText = string | Record<string, string>;
 
+/**
+ * What a quoted price or a customer budget covers. Keep this vocabulary small
+ * and explicit: an omitted `includes` is unknown, not "nothing included".
+ */
+export const HOUSING_PRICE_INCLUSIONS = [
+  "managementFee",
+  "utilities",
+  "parking",
+] as const;
+
+export type HousingPriceInclusion = (typeof HOUSING_PRICE_INCLUSIONS)[number];
+
 export type HousingPrice = {
   amount: number;
   currency: string;
   period?: "total" | "month";
+  /** Known items included in the amount; omitted when the provider does not know. */
+  includes?: HousingPriceInclusion[];
 };
 
 export type HousingOption = {
@@ -25,17 +39,67 @@ export type HousingOption = {
   attributes?: Record<string, string | number | boolean>;
 };
 
-export type HousingQuery = {
+/** Criteria the recommendation contract can evaluate. Keep it small and explicit. */
+export const HOUSING_FEATURES = [
+  "parking",
+  "elevator",
+  "balcony",
+  "renovated",
+  "furnished",
+  "petFriendly",
+  "nearMrt",
+] as const;
+
+export type HousingFeature = (typeof HOUSING_FEATURES)[number];
+
+export type HousingFactStatus = "confirmed" | "estimated" | "unknown";
+
+/** Provenance for provider facts; missing fields mean the provider has no record. */
+export type HousingProvenance = {
+  sourceId?: string;
+  /** ISO timestamp of the last verification, when recorded. */
+  verifiedAt?: string;
+  factStatus?: HousingFactStatus;
+};
+
+export type HousingCandidate = {
+  option: HousingOption;
   intent?: "buy" | "rent";
-  budgetMin?: number;
-  budgetMax?: number;
-  locations?: string[];
+  /** `undefined` and `"unknown"` are not verified; only `"available"` is eligible. */
+  availability?: "available" | "unavailable" | "unknown";
+  /** `undefined` means the provider does not know; `false` is a known miss. */
+  features?: Partial<Record<HousingFeature, boolean>>;
+  provenance?: HousingProvenance;
+};
+
+export type HousingProviderErrorCode =
+  | "unavailable"
+  | "stale"
+  | "invalid_request"
+  | "contract_mismatch";
+
+export class HousingProviderError extends Error {
+  readonly code: HousingProviderErrorCode;
+
+  constructor(
+    code: HousingProviderErrorCode,
+    options?: { message?: string; cause?: unknown },
+  ) {
+    super(options?.message ?? code, { cause: options?.cause });
+    this.name = "HousingProviderError";
+    this.code = code;
+  }
+}
+
+export type HousingCandidateQuery = {
+  intent?: "buy" | "rent";
+  /** Hard cap for one retrieval call. Ranking happens in application code. */
   limit: number;
 };
 
-export type HousingSearchResult = {
-  items: HousingOption[];
-  total?: number;
+export type HousingCandidateResult = {
+  items: HousingCandidate[];
+  total: number;
 };
 
 export type TourRef = {
@@ -47,7 +111,12 @@ export type TourRef = {
 };
 
 export interface HousingProvider {
-  search(query: HousingQuery): Promise<HousingSearchResult>;
+  /**
+   * Return a bounded candidate set. The provider may filter by intent and
+   * explicit availability, but not by the customer's soft criteria: the ranker
+   * needs near matches too.
+   */
+  findCandidates(query: HousingCandidateQuery): Promise<HousingCandidateResult>;
   getDetails(id: string): Promise<HousingOption | null>;
   getTour(id: string): Promise<TourRef | null>;
 }

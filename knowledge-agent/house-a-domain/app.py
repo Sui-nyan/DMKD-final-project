@@ -57,6 +57,24 @@ class Handler(BaseHTTPRequestHandler):
                 return self.send_json({'defaultAnswerMode':'showroom','formal':'active, effective, confirmed with evidence only','showroom':'formal plus project policy, defaults and provisional classification','alwaysWithheld':['pending','unknown','withdrawn','refuted','superseded','notYetEffective','expired']})
             except (ValueError,SyntaxError) as e:return self.send_json({'error':str(e)},400)
             except (ImportError,OSError) as e:return self.send_json({'error':str(e)},503)
+        if parsed.path in {'/api/housing/candidates','/api/housing/listing'}:
+            p=parse_qs(parsed.query);house=p.get('house',['HOUSE-A'])[0]
+            try:
+                from housing import ListingStale,ListingUnavailable,candidates,listing
+            except ImportError as e:
+                return self.send_json({'code':'listing_unavailable','error':'Listing service unavailable: '+str(e)},503)
+            try:
+                if parsed.path=='/api/housing/candidates':
+                    intent=p.get('intent',[None])[0] or None
+                    limit_text=p.get('limit',['200'])[0]
+                    try:limit=int(limit_text)
+                    except ValueError as e:raise ValueError('limit must be an integer') from e
+                    return self.send_json(candidates(house,intent,limit))
+                return self.send_json(listing(house,p.get('id',[''])[0]))
+            except ListingStale as e:return self.send_json({'code':'stale','error':str(e)},409)
+            except ListingUnavailable as e:return self.send_json({'code':'listing_unavailable','error':str(e)},503)
+            except (ValueError,SyntaxError) as e:return self.send_json({'code':'invalid_request','error':str(e)},400)
+            except (ImportError,OSError) as e:return self.send_json({'code':'listing_unavailable','error':'Listing service unavailable: '+str(e)},503)
         if parsed.path in {'/sparql','/api/kg/object','/api/retrieve'}:
             p=parse_qs(parsed.query);house=p.get('house',['HOUSE-A'])[0]
             try:

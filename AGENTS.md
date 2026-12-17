@@ -24,8 +24,8 @@ next-intl 4, AI SDK 7 + Gemini) plus a private Python KG sidecar under
 - `npm run lint` (bare ESLint 9 flat config) · `npm run typecheck` (`tsc --noEmit`)
   · `npm run build`.
 - `npm run test:kg` — KG contract/flow tests (`tsx --test`); `KG_CONTRACT=1` opts
-  into live sidecar tests. No other test runner is configured — don't claim an
-  `npm test`.
+  into live sidecar tests. `npm run test:housing` covers the deterministic
+  recommendation ranker and tool. Don't claim a generic `npm test`.
 - `GOOGLE_GENERATIVE_AI_API_KEY` is read only at request time (`/api/chat` returns
   503 without it), so builds don't need it.
 

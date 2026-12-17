@@ -1,28 +1,37 @@
 import type {
   HousingOption,
-  HousingQuery,
   TourMarker,
   TourPanorama,
 } from "@/lib/housing/port";
+import type {
+  RecommendationCriteria,
+  RecommendationResult,
+} from "@/lib/housing/recommend";
 
 import type {
-  SearchHousingInput,
+  RecommendHousingInput,
+  RecommendHousingOutput,
   ToolHousingOption,
   ToolTourMarker,
   ToolTourPanoramaSummary,
 } from "./schemas";
 
 /**
- * The only place where the model-facing schema meets the provider contract.
+ * The only place where the model-facing schema meets the housing contract.
  * A richer query type can be built here later without changing the tool.
  */
-export function toHousingQuery(input: SearchHousingInput): HousingQuery {
+export function toRecommendationCriteria(
+  input: RecommendHousingInput,
+): RecommendationCriteria {
   return {
     intent: input.intent,
-    budgetMin: input.budgetMin,
-    budgetMax: input.budgetMax,
+    budget: input.budget,
     locations: input.locations,
-    limit: input.limit,
+    minBedrooms: input.minBedrooms,
+    minBathrooms: input.minBathrooms,
+    minAreaSquareFeet: input.minAreaSquareFeet,
+    mustHave: input.mustHave,
+    prefer: input.prefer,
   };
 }
 
@@ -39,6 +48,25 @@ export function toToolHousingOption(option: HousingOption): ToolHousingOption {
     summary: option.summary,
     tourUrl: option.tourUrl,
     attributes: option.attributes,
+  };
+}
+
+export function toToolRecommendations(
+  result: RecommendationResult,
+): RecommendHousingOutput {
+  return {
+    available: true,
+    criteria: result.criteria,
+    items: result.items.map((item) => ({
+      tier: item.tier,
+      rank: item.rank,
+      option: toToolHousingOption(item.option),
+      reasons: item.reasons,
+      ...(item.provenance ? { provenance: item.provenance } : {}),
+    })),
+    totalEligible: result.totalEligible,
+    totalNear: result.totalNear,
+    limited: result.limited,
   };
 }
 

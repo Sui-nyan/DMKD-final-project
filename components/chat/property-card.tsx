@@ -9,7 +9,11 @@ import Typography from "@mui/material/Typography";
 import { useTranslations } from "next-intl";
 
 import type { AppLocale } from "@/i18n/routing";
-import type { ToolHousingOption } from "@/lib/agent/tools/schemas";
+import type {
+  RecommendationReason,
+  ToolHousingOption,
+} from "@/lib/agent/tools/schemas";
+import type { HousingFeature } from "@/lib/housing/port";
 
 import { pickLocalizedText } from "./localized-text";
 
@@ -36,16 +40,101 @@ function formatPrice(
   return price.period === "month" ? `${formatted} ${perMonthLabel}` : formatted;
 }
 
+const featureLabels = {
+  parking: "feature.parking",
+  elevator: "feature.elevator",
+  balcony: "feature.balcony",
+  renovated: "feature.renovated",
+  furnished: "feature.furnished",
+  petFriendly: "feature.petFriendly",
+  nearMrt: "feature.nearMrt",
+} as const satisfies Record<HousingFeature, string>;
+
+const reasonKeys = {
+  availability: {
+    matched: "reason.availability.matched",
+    unmet: "reason.availability.unmet",
+    unverified: "reason.availability.unverified",
+  },
+  intent: {
+    matched: "reason.intent.matched",
+    unmet: "reason.intent.unmet",
+    unverified: "reason.intent.unverified",
+  },
+  budget: {
+    matched: "reason.budget.matched",
+    unmet: "reason.budget.unmet",
+    unverified: "reason.budget.unverified",
+  },
+  location: {
+    matched: "reason.location.matched",
+    unmet: "reason.location.unmet",
+    unverified: "reason.location.unverified",
+  },
+  bedrooms: {
+    matched: "reason.bedrooms.matched",
+    unmet: "reason.bedrooms.unmet",
+    unverified: "reason.bedrooms.unverified",
+  },
+  bathrooms: {
+    matched: "reason.bathrooms.matched",
+    unmet: "reason.bathrooms.unmet",
+    unverified: "reason.bathrooms.unverified",
+  },
+  area: {
+    matched: "reason.area.matched",
+    unmet: "reason.area.unmet",
+    unverified: "reason.area.unverified",
+  },
+} as const;
+
+const featureReasonKeys = {
+  matched: "reason.feature.matched",
+  unmet: "reason.feature.unmet",
+  unverified: "reason.feature.unverified",
+} as const;
+
 export type PropertyCardProps = {
   item: ToolHousingOption;
   locale: AppLocale;
+  rank?: number;
+  rankKind?: "match" | "near";
+  reasons?: RecommendationReason[];
 };
 
-export function PropertyCard({ item, locale }: PropertyCardProps) {
+export function PropertyCard({
+  item,
+  locale,
+  rank,
+  rankKind = "match",
+  reasons,
+}: PropertyCardProps) {
   const t = useTranslations("Chat.tools");
   const title = pickLocalizedText(item.title, locale);
   const price = formatPrice(item.price, locale, t("perMonth"));
   const attributes = Object.entries(item.attributes ?? {}).slice(0, 5);
+  const shownReasons = (() => {
+    const tradeoffs = (reasons ?? []).filter(
+      (reason) => reason.status !== "matched",
+    );
+    const positives = (reasons ?? []).filter(
+      (reason) => reason.status === "matched",
+    );
+    return [...tradeoffs.slice(0, 4), ...positives].slice(0, 6);
+  })();
+
+  function reasonLabel(reason: RecommendationReason) {
+    if (reason.code === "feature") {
+      if (!reason.feature) {
+        return null;
+      }
+      return t(featureReasonKeys[reason.status], {
+        feature: t(featureLabels[reason.feature]),
+      });
+    }
+
+    return t(reasonKeys[reason.code][reason.status]);
+  }
 
   return (
     <Box
@@ -65,9 +154,22 @@ export function PropertyCard({ item, locale }: PropertyCardProps) {
           spacing={1}
           sx={{ alignItems: "flex-start", justifyContent: "space-between" }}
         >
-          <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
-            {title}
-          </Typography>
+          <Stack spacing={0.25} sx={{ minWidth: 0 }}>
+            {rank !== undefined && (
+              <Typography
+                variant="caption"
+                color="text.secondary"
+                sx={{ fontWeight: 600 }}
+              >
+                {rankKind === "near"
+                  ? t("nearRank", { rank })
+                  : t("recommendationRank", { rank })}
+              </Typography>
+            )}
+            <Typography variant="subtitle2" sx={{ fontWeight: 600 }}>
+              {title}
+            </Typography>
+          </Stack>
           {price && (
             <Typography
               variant="subtitle2"
@@ -101,6 +203,33 @@ export function PropertyCard({ item, locale }: PropertyCardProps) {
                 variant="outlined"
               />
             ))}
+          </Stack>
+        )}
+
+        {shownReasons.length > 0 && (
+          <Stack direction="row" useFlexGap spacing={0.75} sx={{ flexWrap: "wrap" }}>
+            {shownReasons.map((reason, index) => {
+              const label = reasonLabel(reason);
+              if (!label) {
+                return null;
+              }
+
+              return (
+                <Chip
+                  key={`${reason.code}-${reason.feature ?? "value"}-${index}`}
+                  label={label}
+                  size="small"
+                  color={
+                    reason.status === "matched"
+                      ? "success"
+                      : reason.status === "unmet"
+                        ? "error"
+                        : "warning"
+                  }
+                  variant="outlined"
+                />
+              );
+            })}
           </Stack>
         )}
 

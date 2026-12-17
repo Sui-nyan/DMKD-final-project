@@ -78,8 +78,93 @@
     "transcriptLabel": "Conversation with the HomeMatch assistant",
     "tools": {
       "resultsLabel": "Matching homes",
+      "bestMatchesLabel": "Best matches",
+      "nearMatchesLabel": "Few exact matches — closest alternatives (trade-offs marked)",
+      "showingMatches": "Showing {shown} of {total} matches",
+      "recommendationRank": "Recommendation {rank}",
+      "nearRank": "Closest alternative {rank}",
+      "recommendationUnavailable": "The recommendation lookup is unavailable.",
+      "recommendationEmpty": "No current listing meets every stated requirement.",
       "viewTour": "View 360° tour",
       "perMonth": "per month",
+      "criteria": {
+        "label": "Based on: {summary}",
+        "empty": "No stated criteria",
+        "intent": {
+          "buy": "Buying",
+          "rent": "Renting"
+        },
+        "budgetRange": "{min} to {max}",
+        "budgetMax": "Up to {max}",
+        "budgetMin": "From {min}",
+        "period": {
+          "month": "per month",
+          "total": "total price"
+        },
+        "includes": "including {items}",
+        "includesItem": {
+          "managementFee": "management fee",
+          "utilities": "utilities",
+          "parking": "parking"
+        },
+        "locations": "Location: {locations}",
+        "bedrooms": "{count}+ bedrooms",
+        "bathrooms": "{count}+ bathrooms",
+        "area": "{area} sq ft+",
+        "mustHave": "Must have: {items}",
+        "prefer": "Prefer: {items}"
+      },
+      "feature": {
+        "parking": "parking",
+        "elevator": "elevator",
+        "balcony": "balcony",
+        "renovated": "renovation",
+        "furnished": "furnishing",
+        "petFriendly": "pet-friendly policy",
+        "nearMrt": "MRT proximity"
+      },
+      "reason": {
+        "availability": {
+          "matched": "Available",
+          "unmet": "Not available",
+          "unverified": "Availability not verified"
+        },
+        "intent": {
+          "matched": "Matches your buy/rent intent",
+          "unmet": "Not the buy/rent type you asked for",
+          "unverified": "Buy/rent type not verified"
+        },
+        "budget": {
+          "matched": "Within your budget",
+          "unmet": "Outside your budget",
+          "unverified": "Budget fit not verified"
+        },
+        "location": {
+          "matched": "In a preferred location",
+          "unmet": "Outside your preferred locations",
+          "unverified": "Location not verified"
+        },
+        "bedrooms": {
+          "matched": "Meets your bedroom requirement",
+          "unmet": "Too few bedrooms",
+          "unverified": "Bedroom count not verified"
+        },
+        "bathrooms": {
+          "matched": "Meets your bathroom requirement",
+          "unmet": "Too few bathrooms",
+          "unverified": "Bathroom count not verified"
+        },
+        "area": {
+          "matched": "Meets your size requirement",
+          "unmet": "Below your size requirement",
+          "unverified": "Floor area not verified"
+        },
+        "feature": {
+          "matched": "Has {feature}",
+          "unmet": "Missing {feature}",
+          "unverified": "{feature} not verified"
+        }
+      },
       "tourLabel": "360° tour",
       "scenesLabel": "Rooms in this tour",
       "markersLabel": "Marked features",
