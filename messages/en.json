@@ -44,7 +44,7 @@
     "disclaimer": "Prototype — listings are sample data, not offers to sell or lease.",
     "carousel": {
       "title": "Explore the showrooms",
-      "subtitle": "Step inside a 360? showroom and ask the assistant about the rooms, materials and details you notice.",
+      "subtitle": "Step inside a 360° showroom and ask the assistant about the rooms, materials and details you notice.",
       "previous": "Previous showroom",
       "next": "Next showroom",
       "label": "Showroom {number}",
@@ -218,7 +218,7 @@
       "translationFailed": "I couldn't safely translate this question, so nothing was sent to the showroom knowledge service. Please try again.",
       "translationUnavailableNotice": "Automatic English translation was unavailable; the original Traditional Chinese answer is shown above."
     },
-    "loadingConversation": "Loading your conversation?",
+    "loadingConversation": "Loading your conversation…",
     "closeAssistant": "Close assistant",
     "tourGreeting": "Ask me about this showroom, or about the room you are exploring.",
     "tourGreetingScene": "You're asking about {scene}. What would you like to know?",
@@ -229,18 +229,18 @@
   },
   "Tour": {
     "metadata": {
-      "title": "{house} ? 360? showroom tour",
+      "title": "{house} · 360° showroom tour",
       "fallbackTitle": "Showroom tour",
-      "description": "Explore the showroom in 360? and ask the HomeMatch assistant about what you see."
+      "description": "Explore the showroom in 360° and ask the HomeMatch assistant about what you see."
     },
     "backHome": "Home",
-    "viewerTitle": "360? tour of {house}",
+    "viewerTitle": "360° tour of {house}",
     "askAssistant": "Ask about this showroom",
     "askingAbout": "Asking about",
     "sceneLabel": "Room you are asking about",
     "wholeShowroom": "Whole showroom",
     "sceneNote": "Choose the room you are exploring. The assistant uses this room when answering.",
-    "loadingChat": "Loading assistant?"
+    "loadingChat": "Loading assistant…"
   },
   "NotFound": {
     "title": "Page not found",

@@ -8,6 +8,15 @@ const nextConfig: NextConfig = {
   // dynamic behaviour rather than opting into Cache Components.
   cacheComponents: false,
   partialPrefetching: false,
+  async rewrites() {
+    return {
+      beforeFiles: [
+        { source: "/", destination: "/en" },
+        { source: "/chat/:path*", destination: "/en/chat/:path*" },
+        { source: "/tour/:path*", destination: "/en/tour/:path*" },
+      ],
+    };
+  },
   turbopack: {
     rules: {
       "*.css": {
