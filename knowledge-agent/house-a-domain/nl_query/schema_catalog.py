@@ -1,4 +1,6 @@
 """Schema catalog extracted from the live RDF store for schema-discovery reasoning."""
+import re
+
 from kg_store import BASE, NamedNode, reader, query_json
 from .domains import (
     DOMAINS,
@@ -12,8 +14,15 @@ from .domains import (
 )
 
 RDF_TYPE = 'http://www.w3.org/1999/02/22-rdf-syntax-ns#type'
+RDFS_LABEL = 'http://www.w3.org/2000/01/rdf-schema#label'
+RDFS_SUBCLASS = 'http://www.w3.org/2000/01/rdf-schema#subClassOf'
 OWL_CLASS = 'http://www.w3.org/2002/07/owl#Class'
 RDFS_CLASS = 'http://www.w3.org/2000/01/rdf-schema#Class'
+STANDARD_PROPERTIES = (
+    (RDF_TYPE, 'property', 'type'),
+    (RDFS_LABEL, 'datatype', 'label'),
+    (RDFS_SUBCLASS, 'object', 'subclass of'),
+)
 PROPERTY_KINDS = {
     'http://www.w3.org/2002/07/owl#ObjectProperty': 'object',
     'http://www.w3.org/2002/07/owl#DatatypeProperty': 'datatype',
@@ -190,6 +199,18 @@ def build_catalog(store=None, house='HOUSE-A', mode='formal'):
                 })
                 entry['graphs'].add(_cell(row, 'g'))
 
+    for iri, kind, label in STANDARD_PROPERTIES:
+        properties.setdefault(iri, {
+            'iri': iri,
+            'kind': kind,
+            'labels': {'en': label},
+            'rdfsDomains': set(),
+            'rdfsRanges': set(),
+            'parents': set(),
+            'graphs': set(),
+            'declared': False,
+        })
+
     class_list = []
     for entry in sorted(classes.values(), key=lambda item: item['iri']):
         entries = sorted(entry['graphs'])
@@ -224,4 +245,91 @@ def build_catalog(store=None, house='HOUSE-A', mode='formal'):
         'prefixes': dict(PREFIXES),
         'classes': class_list,
         'properties': property_list,
+    }
+
+
+def _search_text(question, intent_plan):
+    parts = [question]
+    for entity in intent_plan.get('entities') or []:
+        parts.append(entity.get('text', ''))
+    for relationship in intent_plan.get('relationships') or []:
+        parts.extend([
+            relationship.get('subject', ''),
+            relationship.get('relation', ''),
+            relationship.get('object', ''),
+        ])
+    for constraint in intent_plan.get('constraints') or []:
+        parts.extend([
+            constraint.get('attribute', ''),
+            constraint.get('value', ''),
+        ])
+    return ' '.join(parts).lower()
+
+
+def _term_score(entry, search, intent_domains):
+    score = 0
+    for label in entry.get('labels', {}).values():
+        lowered = label.lower()
+        if len(lowered) >= 2 and lowered in search:
+            score += 20 + len(lowered)
+        for word in re.split(r'[^0-9a-zA-Z\u4e00-\u9fff]+', lowered):
+            if len(word) >= 3 and word in search:
+                score += 3
+    local = re.split(r'[#/]', entry['iri'])[-1]
+    for word in re.split(r'(?=[A-Z])', local):
+        if len(word) >= 3 and word.lower() in search:
+            score += 3
+    domains = set(entry.get('knowledgeDomains') or [])
+    if domains & intent_domains:
+        score += 5
+    if 'energy' in intent_domains and (entry['iri'].startswith('https://example.org/taya/open-data/') or 'Energy' in local):
+        score += 8
+    return score
+
+
+def select_schema_slice(catalog, intent_plan, question, max_classes=60, max_properties=80):
+    search = _search_text(question, intent_plan)
+    intent_domains = set(intent_plan.get('domains') or [])
+    scored_classes = [
+        (_term_score(entry, search, intent_domains), entry)
+        for entry in catalog.get('classes', [])
+    ]
+    scored_classes.sort(key=lambda item: (-item[0], item[1]['iri']))
+    selected_classes = {
+        entry['iri']: entry
+        for score, entry in scored_classes[:max_classes]
+    }
+    baseline_class = next(
+        (entry for score, entry in scored_classes if score > 0), None)
+    if baseline_class:
+        selected_classes.setdefault(baseline_class['iri'], baseline_class)
+
+    by_iri = {entry['iri']: entry for entry in catalog.get('classes', [])}
+    for entry in list(selected_classes.values()):
+        for parent in entry.get('parents', []):
+            if parent in by_iri and len(selected_classes) < max_classes + 10:
+                selected_classes.setdefault(parent, by_iri[parent])
+
+    scored_properties = [
+        (_term_score(entry, search, intent_domains), entry)
+        for entry in catalog.get('properties', [])
+    ]
+    scored_properties.sort(key=lambda item: (-item[0], item[1]['iri']))
+    selected_properties = {
+        entry['iri']: entry
+        for score, entry in scored_properties[:max_properties]
+    }
+    for entry in selected_properties.values():
+        for related in (entry.get('rdfsDomains') or []) + (entry.get('rdfsRanges') or []):
+            if related in by_iri and len(selected_classes) < max_classes + 15:
+                selected_classes.setdefault(related, by_iri[related])
+
+    return {
+        'prefixes': dict(catalog.get('prefixes') or {}),
+        'classes': sorted(selected_classes.values(), key=lambda item: item['iri']),
+        'properties': sorted(selected_properties.values(), key=lambda item: item['iri']),
+        'totals': {
+            'classes': len(catalog.get('classes', [])),
+            'properties': len(catalog.get('properties', [])),
+        },
     }
